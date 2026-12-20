@@ -12,7 +12,7 @@ import {
   type PoisResponse,
   type SystemStatusResponse,
   type Tier1ContextResponse,
-} from '@aeolus/shared-types';
+} from '@aiolus/shared-types';
 
 export interface BoundaryChildrenResponse {
   parentId: string;

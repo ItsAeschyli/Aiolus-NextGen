@@ -15,7 +15,7 @@ import {
   type PointHazardResponse,
   type ProviderHealthStatus,
   type QuantizedCoord,
-} from '@aeolus/shared-types';
+} from '@aiolus/shared-types';
 import type { ICacheStore } from '../cache/cache.js';
 import type { AppConfig } from '../config.js';
 import { computeClimatologyPercentile, type Era5ClimatologyStore } from '../adapters/era5.js';

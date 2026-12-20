@@ -4,7 +4,7 @@ import {
   type OfficialWarning,
   type ProviderHealthStatus,
   type WarningSeverity,
-} from '@aeolus/shared-types';
+} from '@aiolus/shared-types';
 import type { ICacheStore } from '../cache/cache.js';
 import {
   CircuitBreaker,

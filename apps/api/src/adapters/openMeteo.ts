@@ -3,7 +3,7 @@ import type {
   HorizonSeriesPoint,
   ProviderHealthStatus,
   QuantizedCoord,
-} from '@aeolus/shared-types';
+} from '@aiolus/shared-types';
 import type { ICacheStore } from '../cache/cache.js';
 import {
   CircuitBreaker,

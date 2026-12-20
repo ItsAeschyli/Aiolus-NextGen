@@ -5,7 +5,7 @@ import { NodeCacheStore } from './cache/cache.js';
 import { REPO_ROOT, loadConfig } from './config.js';
 import { createLogger } from './logger.js';
 
-// Load repo-root .env first (covers `npm run start -w @aeolus/api` and `npm run dev:api`),
+// Load repo-root .env first (covers `npm run start -w @aiolus/api` and `npm run dev:api`),
 // then fall back to cwd .env without overriding already-defined environment variables.
 dotenv.config({ path: path.resolve(REPO_ROOT, '.env') });
 dotenv.config();
@@ -22,12 +22,12 @@ const server = app.listen(config.PORT, () => {
       env: config.NODE_ENV,
       mgmProxyEnabled: config.ENABLE_MGM_PROXY,
     },
-    'Aeolus API server started',
+    'Aiolus API server started',
   );
 });
 
 function shutdown(signal: string): void {
-  logger.info({ signal }, 'Shutting down Aeolus API server');
+  logger.info({ signal }, 'Shutting down Aiolus API server');
   server.close(() => {
     cache.close();
     process.exit(0);

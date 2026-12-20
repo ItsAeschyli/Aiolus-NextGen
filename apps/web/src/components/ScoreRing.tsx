@@ -1,6 +1,6 @@
 import { useTranslation } from 'react-i18next';
-import type { DataAvailability, RiskLevel } from '@aeolus/shared-types';
-import { scoreToRiskLevel } from '@aeolus/scoring';
+import type { DataAvailability, RiskLevel } from '@aiolus/shared-types';
+import { scoreToRiskLevel } from '@aiolus/scoring';
 import { RiskShapeIcon } from './RiskShapeIcon';
 import './ScoreRing.css';
 

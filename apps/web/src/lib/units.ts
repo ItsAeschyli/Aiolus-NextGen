@@ -1,4 +1,4 @@
-import type { LanguageCode, UnitSystem } from '@aeolus/shared-types';
+import type { LanguageCode, UnitSystem } from '@aiolus/shared-types';
 
 const UNAVAILABLE = '—';
 

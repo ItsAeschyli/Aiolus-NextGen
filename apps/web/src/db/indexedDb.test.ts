@@ -6,7 +6,7 @@ import type {
   SavedPlace,
   SavedPlaceSnapshot,
   TriggeredLocalAlert,
-} from '@aeolus/shared-types';
+} from '@aiolus/shared-types';
 import {
   DB_NAME,
   DB_VERSION,
@@ -379,16 +379,16 @@ describe('apps/web/src/db/indexedDb', () => {
       expect(exported.alertRules).toHaveLength(1);
     });
 
-    it('deleteAllOnDeviceData wipes all 5 stores and clears only aeolus_* localStorage keys', async () => {
+    it('deleteAllOnDeviceData wipes all 5 stores and clears only aiolus_* localStorage keys', async () => {
       await saveProfile(makeProfile('p1', 'GizliAile'));
       await savePlace(makePlace('place-1', 'Ev', 'Çankaya'));
       await saveSnapshot(makeSnapshot('place-1'));
       await saveAlertRule(makeRule('r1', 'p1', 'place-1'));
       await saveTriggeredAlerts([makeAlert('a1', 'r1', 'place-1')]);
 
-      window.localStorage.setItem('aeolus_theme', 'dark');
-      window.localStorage.setItem('aeolus_units', 'imperial');
-      window.localStorage.setItem('aeolus_detail_mode', 'expert');
+      window.localStorage.setItem('aiolus_theme', 'dark');
+      window.localStorage.setItem('aiolus_units', 'imperial');
+      window.localStorage.setItem('aiolus_detail_mode', 'expert');
       window.localStorage.setItem('other_app_key', 'keep-me');
 
       await deleteAllOnDeviceData();
@@ -399,9 +399,9 @@ describe('apps/web/src/db/indexedDb', () => {
       expect(await listAlertRules()).toEqual([]);
       expect(await listTriggeredAlerts()).toEqual([]);
 
-      expect(window.localStorage.getItem('aeolus_theme')).toBeNull();
-      expect(window.localStorage.getItem('aeolus_units')).toBeNull();
-      expect(window.localStorage.getItem('aeolus_detail_mode')).toBeNull();
+      expect(window.localStorage.getItem('aiolus_theme')).toBeNull();
+      expect(window.localStorage.getItem('aiolus_units')).toBeNull();
+      expect(window.localStorage.getItem('aiolus_detail_mode')).toBeNull();
       expect(window.localStorage.getItem('other_app_key')).toBe('keep-me');
     });
 
@@ -416,7 +416,7 @@ describe('apps/web/src/db/indexedDb', () => {
   });
 
   describe('IndexedDB backend path', () => {
-    it('opens aeolus_ondevice_v1 v1 with all 5 object stores and correct keyPaths', async () => {
+    it('opens aiolus_ondevice_v1 v1 with all 5 object stores and correct keyPaths', async () => {
       const mock = createMockIndexedDB();
       Object.defineProperty(globalThis, 'indexedDB', {
         configurable: true,
@@ -451,7 +451,7 @@ describe('apps/web/src/db/indexedDb', () => {
       expect(exported.snapshots).toHaveLength(1);
       expect(exported.alertRules).toHaveLength(1);
 
-      window.localStorage.setItem('aeolus_lang', 'tr');
+      window.localStorage.setItem('aiolus_lang', 'tr');
       await deleteAllOnDeviceData();
 
       expect(await listProfiles()).toEqual([]);
@@ -459,7 +459,7 @@ describe('apps/web/src/db/indexedDb', () => {
       expect(await listSnapshots()).toEqual([]);
       expect(await listAlertRules()).toEqual([]);
       expect(await listTriggeredAlerts()).toEqual([]);
-      expect(window.localStorage.getItem('aeolus_lang')).toBeNull();
+      expect(window.localStorage.getItem('aiolus_lang')).toBeNull();
     });
 
     it('gracefully falls back to memory DB when indexedDB.open throws', async () => {

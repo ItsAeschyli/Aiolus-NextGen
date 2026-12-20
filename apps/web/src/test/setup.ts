@@ -66,7 +66,7 @@ if (typeof window !== 'undefined') {
   }
 
   if (typeof window.URL?.createObjectURL !== 'function') {
-    const createObjectURL = () => 'blob:aeolus-test-object-url';
+    const createObjectURL = () => 'blob:aiolus-test-object-url';
     const revokeObjectURL = () => {};
     Object.defineProperty(window.URL, 'createObjectURL', {
       configurable: true,

@@ -6,8 +6,8 @@ import type {
   OverallRiskResult,
   RiskLevel,
   SavedPlace,
-} from '@aeolus/shared-types';
-import { scoreToRiskLevel } from '@aeolus/scoring';
+} from '@aiolus/shared-types';
+import { scoreToRiskLevel } from '@aiolus/scoring';
 import { evaluateLocalAlerts } from './localAlerts';
 
 function makeHazardResult(hazard: HazardId, score: number | null): HazardScoreResult {

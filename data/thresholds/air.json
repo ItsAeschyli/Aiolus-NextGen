@@ -14,12 +14,12 @@
     }
   ],
   "us_epa_2024_pm25_ug_m3_24h": [
-    { "category": "good", "aqi_min": 0, "aqi_max": 50, "conc_min": 0.0, "conc_max": 9.0, "aeolus_level": 1 },
-    { "category": "moderate", "aqi_min": 51, "aqi_max": 100, "conc_min": 9.1, "conc_max": 35.4, "aeolus_level": 2 },
-    { "category": "unhealthy_for_sensitive_groups", "aqi_min": 101, "aqi_max": 150, "conc_min": 35.5, "conc_max": 55.4, "aeolus_level": 3 },
-    { "category": "unhealthy", "aqi_min": 151, "aqi_max": 200, "conc_min": 55.5, "conc_max": 125.4, "aeolus_level": 4 },
-    { "category": "very_unhealthy", "aqi_min": 201, "aqi_max": 300, "conc_min": 125.5, "conc_max": 225.4, "aeolus_level": 5 },
-    { "category": "hazardous", "aqi_min": 301, "aqi_max": 500, "conc_min": 225.5, "conc_max": 325.4, "aeolus_level": 5 }
+    { "category": "good", "aqi_min": 0, "aqi_max": 50, "conc_min": 0.0, "conc_max": 9.0, "aiolus_level": 1 },
+    { "category": "moderate", "aqi_min": 51, "aqi_max": 100, "conc_min": 9.1, "conc_max": 35.4, "aiolus_level": 2 },
+    { "category": "unhealthy_for_sensitive_groups", "aqi_min": 101, "aqi_max": 150, "conc_min": 35.5, "conc_max": 55.4, "aiolus_level": 3 },
+    { "category": "unhealthy", "aqi_min": 151, "aqi_max": 200, "conc_min": 55.5, "conc_max": 125.4, "aiolus_level": 4 },
+    { "category": "very_unhealthy", "aqi_min": 201, "aqi_max": 300, "conc_min": 125.5, "conc_max": 225.4, "aiolus_level": 5 },
+    { "category": "hazardous", "aqi_min": 301, "aqi_max": 500, "conc_min": 225.5, "conc_max": 325.4, "aiolus_level": 5 }
   ],
   "who_2021_aqg_ug_m3": {
     "pm25": { "avg_24h": 15, "annual": 5 },

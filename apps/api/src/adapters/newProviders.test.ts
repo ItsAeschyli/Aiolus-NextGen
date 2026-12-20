@@ -1,4 +1,4 @@
-import { quantizeCoord } from '@aeolus/shared-types';
+import { quantizeCoord } from '@aiolus/shared-types';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { NodeCacheStore } from '../cache/cache.js';
 import { FIRMS_PUBLIC_ATTRIBUTION, NasaFirmsAdapter } from './firms.js';

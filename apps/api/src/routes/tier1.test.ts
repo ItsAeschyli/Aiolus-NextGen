@@ -1,7 +1,7 @@
 import fs from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
-import type { PoisResponse, Tier1ContextResponse } from '@aeolus/shared-types';
+import type { PoisResponse, Tier1ContextResponse } from '@aiolus/shared-types';
 import request from 'supertest';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { Era5ClimatologyStore } from '../adapters/era5.js';
@@ -26,7 +26,7 @@ describe('M6 Tier-1 Türkiye Context, POIs & Raster Overlay Tiles Routes', () =>
   const caches: NodeCacheStore[] = [];
 
   beforeEach(async () => {
-    tempDir = await fs.mkdtemp(path.join(os.tmpdir(), 'aeolus-tier1-test-'));
+    tempDir = await fs.mkdtemp(path.join(os.tmpdir(), 'aiolus-tier1-test-'));
     tier1Dir = path.join(tempDir, 'tier1-turkey');
     const demTileDir = path.join(tier1Dir, 'tiles', 'dem_slope', '5', '18');
     await fs.mkdir(demTileDir, { recursive: true });
@@ -286,7 +286,7 @@ describe('M6 Tier-1 Türkiye Context, POIs & Raster Overlay Tiles Routes', () =>
   });
 
   describe('GET /api/v1/tiles/raster/:layer/:z/:x/:y.png', () => {
-    it('serves existing PNG tile with image/png, Cache-Control, and X-Aeolus-Generated-At', async () => {
+    it('serves existing PNG tile with image/png, Cache-Control, and X-Aiolus-Generated-At', async () => {
       const { app } = buildApp();
       const res = await request(app)
         .get('/api/v1/tiles/raster/dem_slope/5/18/12.png')
@@ -300,7 +300,7 @@ describe('M6 Tier-1 Türkiye Context, POIs & Raster Overlay Tiles Routes', () =>
       expect(res.status).toBe(200);
       expect(res.headers['content-type']).toBe('image/png');
       expect(res.headers['cache-control']).toBe('public, max-age=86400');
-      expect(res.headers['x-aeolus-generated-at']).toBe(FIXTURE_GENERATED_AT);
+      expect(res.headers['x-aiolus-generated-at']).toBe(FIXTURE_GENERATED_AT);
       expect(Buffer.isBuffer(res.body)).toBe(true);
       expect((res.body as Buffer).subarray(0, 4).toString('hex')).toBe('89504e47');
     });

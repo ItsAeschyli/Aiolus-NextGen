@@ -1,5 +1,5 @@
 /**
- * Pure thermal stress indices for @aeolus/scoring (zero runtime dependencies, zero I/O).
+ * Pure thermal stress indices for @aiolus/scoring (zero runtime dependencies, zero I/O).
  *
  * Citations:
  * - UTCI: Bröde, P., Fiala, D., Błażejczyk, K., Holmér, I., Jendritzky, G., Kampmann, B.,

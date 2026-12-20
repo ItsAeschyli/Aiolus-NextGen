@@ -7,8 +7,8 @@ import type {
   HazardId,
   RiskLevel,
   WarningSeverity,
-} from '@aeolus/shared-types';
-import { scoreToRiskLevel } from '@aeolus/scoring';
+} from '@aiolus/shared-types';
+import { scoreToRiskLevel } from '@aiolus/scoring';
 import { RiskShapeIcon } from './RiskShapeIcon';
 import { Sparkline } from './Sparkline';
 import './HazardCard.css';

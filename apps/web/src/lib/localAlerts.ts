@@ -4,8 +4,8 @@ import type {
   RiskLevel,
   SavedPlace,
   TriggeredLocalAlert,
-} from '@aeolus/shared-types';
-import { scoreToRiskLevel } from '@aeolus/scoring';
+} from '@aiolus/shared-types';
+import { scoreToRiskLevel } from '@aiolus/scoring';
 
 export interface EvaluateLocalAlertsParams {
   places: SavedPlace[];

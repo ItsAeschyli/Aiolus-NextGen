@@ -138,7 +138,7 @@ async function mockHazardEndpoints(page: Page) {
   });
 }
 
-test.describe('Aeolus M5 + M6 + M7 + Regular/Expert Mode & Privacy Audit', () => {
+test.describe('Aiolus M5 + M6 + M7 + Regular/Expert Mode & Privacy Audit', () => {
   test('1. Regular vs Expert mode defaults to clean Regular mode and Expert mode persists across reload', async ({
     page,
   }) => {
@@ -260,7 +260,7 @@ test.describe('Aeolus M5 + M6 + M7 + Regular/Expert Mode & Privacy Audit', () =>
     const downloadPromise = page.waitForEvent('download');
     await page.getByRole('button', { name: 'Verilerimi Dışa Aktar (JSON)' }).click();
     const download = await downloadPromise;
-    expect(download.suggestedFilename()).toMatch(/^aeolus-ondevice-export-.*\.json$/);
+    expect(download.suggestedFilename()).toMatch(/^aiolus-ondevice-export-.*\.json$/);
 
     // Delete everything with confirmation
     await page.getByRole('button', { name: 'Tüm Verileri Sil' }).click();

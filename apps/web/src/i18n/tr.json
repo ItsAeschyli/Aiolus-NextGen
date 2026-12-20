@@ -1,6 +1,6 @@
 {
   "brand": {
-    "name": "Aeolus",
+    "name": "Aiolus",
     "tagline": "Çoklu Tehlike Çevresel Risk Platformu",
     "milestoneBadge": "v1.0"
   },
@@ -91,7 +91,7 @@
     "toggleTo3d": "2D Harita — 3D küre projeksiyonuna geç",
     "resetWorld": "Dünyaya dön",
     "attribution": "OpenFreeMap © OpenMapTiles · © OpenStreetMap contributors",
-    "basemapFallbackNotice": "Dış harita altlığı yüklenemedi; yerel Aeolus sınır katmanları gösteriliyor.",
+    "basemapFallbackNotice": "Dış harita altlığı yüklenemedi; yerel Aiolus sınır katmanları gösteriliyor.",
     "webglUnavailableTitle": "WebGL harita oluşturucu bu cihazda kullanılamıyor",
     "webglUnavailableBody": "Tarayıcınız veya cihazınız 3B/2B WebGL harita çizimini desteklemiyor. Tüm ülke, il ve ilçelere erişilebilir Liste Görünümü üzerinden eksiksiz ulaşabilirsiniz.",
     "switchToListCta": "Liste Görünümüne Geç",
@@ -376,7 +376,7 @@
     "alertsTriggeredLine": "{{place}} · {{hazard}}: {{score}} (eşik ≥ {{threshold}})",
     "alertsClearTriggered": "Uyarıları temizle",
     "privacyHeading": "KVKK ve GDPR Veri ve Gizlilik Bildirimi",
-    "privacyPoint1": "Sağlık, yaş ve konut profiliniz %100 bu cihazdaki IndexedDB deposunda kalır; Aeolus sunucularına, URL'lere veya üçüncü taraflara asla gönderilmez.",
+    "privacyPoint1": "Sağlık, yaş ve konut profiliniz %100 bu cihazdaki IndexedDB deposunda kalır; Aiolus sunucularına, URL'lere veya üçüncü taraflara asla gönderilmez.",
     "privacyPoint2": "Tehlike ve harita sorguları yalnızca ~1–2 km ızgaraya yuvarlanmış koordinatlar (0,015°) kullanır; kesin GPS konumunuz sunucu loglarında tutulmaz.",
     "privacyPoint3": "Tarayıcı konumu yalnızca 'Konumum' düğmesine açıkça tıkladığınızda istenir ve istemci tarafında yuvarlanır.",
     "dataControlHeading": "Veri Taşınabilirliği ve Silme Hakkı",
@@ -391,7 +391,7 @@
   },
   "attribution": {
     "title": "Veri Kaynakları, Atıflar ve Lisanslar",
-    "subtitle": "Aeolus tarafından kullanılan açık veri setleri, meteoroloji/uyarı sağlayıcıları ve açık kaynak yazı tipleri",
+    "subtitle": "Aiolus tarafından kullanılan açık veri setleri, meteoroloji/uyarı sağlayıcıları ve açık kaynak yazı tipleri",
     "backToMap": "Haritaya dön",
     "openMeteoWarningTitle": "Open-Meteo Ticari Olmayan Kullanım Uyarısı (CC BY 4.0)",
     "openMeteoWarningBody": "Open-Meteo ücretsiz API katmanı CC BY 4.0 lisansı kapsamında yalnızca ticari olmayan kullanım içindir; ticari dağıtımlar için Open-Meteo ücretli API lisansı gerekir.",

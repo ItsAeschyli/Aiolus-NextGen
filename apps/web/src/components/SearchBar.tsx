@@ -1,7 +1,7 @@
 import { useEffect, useId, useRef, useState, type KeyboardEvent } from 'react';
 import { useQuery } from '@tanstack/react-query';
 import { useTranslation } from 'react-i18next';
-import type { GeocodeResult } from '@aeolus/shared-types';
+import type { GeocodeResult } from '@aiolus/shared-types';
 import { fetchGeocode } from '../lib/api';
 import { useAppStore } from '../store/useAppStore';
 import './SearchBar.css';

@@ -17,7 +17,7 @@ import { createTier1Router } from './routes/tier1.js';
 import { HazardOrchestrator } from './services/hazardOrchestrator.js';
 import { Tier1Store } from './tier1/store.js';
 
-export const API_SERVICE_NAME = 'aeolus-api';
+export const API_SERVICE_NAME = 'aiolus-api';
 export const API_VERSION = '0.1.0';
 
 export interface CreateAppOptions {
@@ -95,7 +95,7 @@ export function createApp(options: CreateAppOptions = {}): Express {
       },
       methods: ['GET', 'POST', 'HEAD', 'OPTIONS'],
       allowedHeaders: ['Content-Type', 'Accept', 'Range', 'If-None-Match'],
-      exposedHeaders: ['Content-Range', 'Content-Length', 'Accept-Ranges', 'ETag', 'X-Aeolus-Generated-At'],
+      exposedHeaders: ['Content-Range', 'Content-Length', 'Accept-Ranges', 'ETag', 'X-Aiolus-Generated-At'],
       credentials: false,
       optionsSuccessStatus: 204,
     }),

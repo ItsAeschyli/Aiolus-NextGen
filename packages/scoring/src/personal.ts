@@ -11,7 +11,7 @@
  * - Indoor PM2.5  indoorPm25DeltaUgM3 >= 0 (additive for wood/coal indoor heating)
  */
 
-import type { HazardId, PersonalProfile } from '@aeolus/shared-types';
+import type { HazardId, PersonalProfile } from '@aiolus/shared-types';
 
 export interface PersonalRiskFactors {
   /** Personal physiological/social vulnerability multiplier ∈ [1.0, 2.0]. */

@@ -35,7 +35,7 @@ describe('US EPA May 6, 2024 revised PM2.5 AQI breakpoints', () => {
     expect(computeEpa2024Pm25Aqi(450)).toBe(500);
   });
 
-  it('maps breakpoints to correct categories and Aeolus risk levels', () => {
+  it('maps breakpoints to correct categories and Aiolus risk levels', () => {
     expect(getEpa2024Pm25Breakpoint(8.0).category).toBe('good');
     expect(getEpa2024Pm25Breakpoint(10.0).category).toBe('moderate');
     expect(getEpa2024Pm25Breakpoint(45.0).category).toBe('unhealthy_for_sensitive_groups');

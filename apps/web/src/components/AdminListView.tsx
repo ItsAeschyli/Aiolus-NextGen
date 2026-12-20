@@ -1,7 +1,7 @@
 import { useEffect, useId, useMemo, useState } from 'react';
 import { useQuery } from '@tanstack/react-query';
 import { useTranslation } from 'react-i18next';
-import { foldTurkish, type AdminUnitRecord } from '@aeolus/shared-types';
+import { foldTurkish, type AdminUnitRecord } from '@aiolus/shared-types';
 import { fetchBoundaryChildren } from '../lib/api';
 import { useAppStore } from '../store/useAppStore';
 import { EmptyState } from './EmptyState';

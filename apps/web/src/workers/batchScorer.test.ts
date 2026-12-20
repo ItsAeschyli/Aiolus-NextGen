@@ -2,8 +2,8 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import type {
   BatchHazardUnitResult,
   PersonalProfile,
-} from '@aeolus/shared-types';
-import { evaluateAllHazards } from '@aeolus/scoring';
+} from '@aiolus/shared-types';
+import { evaluateAllHazards } from '@aiolus/scoring';
 import {
   WORKER_THRESHOLD,
   resetBatchScorerForTests,

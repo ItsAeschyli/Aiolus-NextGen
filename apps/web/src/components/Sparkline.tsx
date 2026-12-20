@@ -1,4 +1,4 @@
-import type { RiskLevel } from '@aeolus/shared-types';
+import type { RiskLevel } from '@aiolus/shared-types';
 import './Sparkline.css';
 
 export interface SparklineProps {

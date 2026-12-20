@@ -1,6 +1,6 @@
 import type { KeyboardEvent } from 'react';
 import { useTranslation } from 'react-i18next';
-import type { Horizon } from '@aeolus/shared-types';
+import type { Horizon } from '@aiolus/shared-types';
 import './TimeSlider.css';
 
 export const HORIZONS: readonly Horizon[] = ['now', '+6h', '+24h', '+72h', '+7d'] as const;

@@ -2,7 +2,7 @@ import type {
   Horizon,
   ProviderHealthStatus,
   QuantizedCoord,
-} from '@aeolus/shared-types';
+} from '@aiolus/shared-types';
 import type { ICacheStore } from '../cache/cache.js';
 import {
   CircuitBreaker,
@@ -14,7 +14,7 @@ import {
 import { horizonToOffsetHours } from './openMeteo.js';
 
 export const MET_NO_ATTRIBUTION = 'MET Norway (CC BY 4.0)';
-export const MET_NO_USER_AGENT = 'AeolusClimateRisk/1.0 (https://github.com/aeolus-climate)';
+export const MET_NO_USER_AGENT = 'AiolusClimateRisk/1.0 (https://github.com/aiolus-climate)';
 
 export interface MetNoTimeseriesEntry {
   time?: string;

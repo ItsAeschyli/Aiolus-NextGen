@@ -6,7 +6,7 @@ import {
   type QuantizedCoord,
   type WarningSeverity,
   type WarningState,
-} from '@aeolus/shared-types';
+} from '@aiolus/shared-types';
 import type { ICacheStore } from '../cache/cache.js';
 import {
   CircuitBreaker,
@@ -389,7 +389,7 @@ export class WarningsAggregator {
         const payload = await httpFetchJson<NwsAlertsResponse>(this.fetchFn, url, {
           headers: {
             Accept: 'application/geo+json',
-            'User-Agent': 'AeolusRiskPlatform/0.1 (climate-risk-transparency)',
+            'User-Agent': 'AiolusRiskPlatform/0.1 (climate-risk-transparency)',
           },
           signal,
         });

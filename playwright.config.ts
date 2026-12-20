@@ -51,7 +51,7 @@ export default defineConfig({
       },
     },
     {
-      command: 'npm run dev -w @aeolus/web -- --port 5173 --strictPort',
+      command: 'npm run dev -w @aiolus/web -- --port 5173 --strictPort',
       url: 'http://localhost:5173',
       reuseExistingServer: !process.env.CI,
       timeout: 60_000,

@@ -7,7 +7,7 @@ import {
   type GeocodeResponse,
   type GeocodeResult,
   type LanguageCode,
-} from '@aeolus/shared-types';
+} from '@aiolus/shared-types';
 import { z } from 'zod';
 import type { BoundariesStore, LoadedAdminIndex } from '../boundaries/store.js';
 import type { ICacheStore } from '../cache/cache.js';

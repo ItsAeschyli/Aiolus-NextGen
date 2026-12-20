@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import type { HazardId } from '@aeolus/shared-types';
+import type { HazardId } from '@aiolus/shared-types';
 import { exportAllOnDeviceData } from '../db/indexedDb';
 import { useAppStore } from '../store/useAppStore';
 import './SettingsView.css';
@@ -69,7 +69,7 @@ export function SettingsView({
     const url = URL.createObjectURL(blob);
     const link = document.createElement('a');
     link.href = url;
-    link.download = `aeolus-ondevice-export-${new Date().toISOString().slice(0, 10)}.json`;
+    link.download = `aiolus-ondevice-export-${new Date().toISOString().slice(0, 10)}.json`;
     document.body.appendChild(link);
     link.click();
     link.remove();

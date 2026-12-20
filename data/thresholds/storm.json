@@ -14,25 +14,25 @@
     }
   ],
   "wind_gust_kmh": [
-    { "category": "calm_to_fresh", "min": 0, "max": 50, "aeolus_level": 1 },
-    { "category": "strong_breeze", "min": 50, "max": 70, "aeolus_level": 2 },
-    { "category": "gale_force", "min": 70, "max": 93, "aeolus_level": 3 },
-    { "category": "nws_severe_wind", "min": 93, "max": 121, "aeolus_level": 4 },
-    { "category": "significant_severe_destructive", "min": 121, "max": null, "aeolus_level": 5 }
+    { "category": "calm_to_fresh", "min": 0, "max": 50, "aiolus_level": 1 },
+    { "category": "strong_breeze", "min": 50, "max": 70, "aiolus_level": 2 },
+    { "category": "gale_force", "min": 70, "max": 93, "aiolus_level": 3 },
+    { "category": "nws_severe_wind", "min": 93, "max": 121, "aiolus_level": 4 },
+    { "category": "significant_severe_destructive", "min": 121, "max": null, "aiolus_level": 5 }
   ],
   "cape_j_kg": [
-    { "category": "weak", "min": 0, "max": 500, "aeolus_level": 1 },
-    { "category": "marginal", "min": 500, "max": 1000, "aeolus_level": 2 },
-    { "category": "moderate", "min": 1000, "max": 2500, "aeolus_level": 3 },
-    { "category": "strong", "min": 2500, "max": 3500, "aeolus_level": 4 },
-    { "category": "extreme", "min": 3500, "max": null, "aeolus_level": 5 }
+    { "category": "weak", "min": 0, "max": 500, "aiolus_level": 1 },
+    { "category": "marginal", "min": 500, "max": 1000, "aiolus_level": 2 },
+    { "category": "moderate", "min": 1000, "max": 2500, "aiolus_level": 3 },
+    { "category": "strong", "min": 2500, "max": 3500, "aiolus_level": 4 },
+    { "category": "extreme", "min": 3500, "max": null, "aiolus_level": 5 }
   ],
   "lifted_index_celsius": [
-    { "category": "stable", "min": 0, "max": null, "aeolus_level": 1 },
-    { "category": "marginally_unstable", "min": -3, "max": 0, "aeolus_level": 2 },
-    { "category": "moderately_unstable", "min": -6, "max": -3, "aeolus_level": 3 },
-    { "category": "very_unstable", "min": -9, "max": -6, "aeolus_level": 4 },
-    { "category": "extremely_unstable", "min": null, "max": -9, "aeolus_level": 5 }
+    { "category": "stable", "min": 0, "max": null, "aiolus_level": 1 },
+    { "category": "marginally_unstable", "min": -3, "max": 0, "aiolus_level": 2 },
+    { "category": "moderately_unstable", "min": -6, "max": -3, "aiolus_level": 3 },
+    { "category": "very_unstable", "min": -9, "max": -6, "aiolus_level": 4 },
+    { "category": "extremely_unstable", "min": null, "max": -9, "aiolus_level": 5 }
   ],
   "cin_j_kg": {
     "weak_cap_min": -25,

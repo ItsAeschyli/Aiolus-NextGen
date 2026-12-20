@@ -8,7 +8,7 @@ import {
   type PoiCategory,
   type PoisResponse,
   type Tier1ContextResponse,
-} from '@aeolus/shared-types';
+} from '@aiolus/shared-types';
 import { z } from 'zod';
 import { haversineKm } from '../adapters/base.js';
 import type { ICacheStore } from '../cache/cache.js';
@@ -522,7 +522,7 @@ export function createTier1Router(options: CreateTier1RouterOptions): Router {
       res.setHeader('Content-Type', 'image/png');
       res.setHeader('Content-Length', String(stat.size));
       res.setHeader('Cache-Control', 'public, max-age=86400');
-      res.setHeader('X-Aeolus-Generated-At', generatedAt);
+      res.setHeader('X-Aiolus-Generated-At', generatedAt);
 
       if (req.method === 'HEAD') {
         res.end();

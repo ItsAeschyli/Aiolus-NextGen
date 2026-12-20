@@ -1,5 +1,5 @@
 import { Router, type NextFunction, type Request, type Response } from 'express';
-import type { SystemStatusResponse } from '@aeolus/shared-types';
+import type { SystemStatusResponse } from '@aiolus/shared-types';
 import type { Era5ClimatologyStore } from '../adapters/era5.js';
 import type { BoundariesStore } from '../boundaries/store.js';
 import type { ICacheStore } from '../cache/cache.js';

@@ -4,7 +4,7 @@ import type {
   AdminUnitDetailResponse,
   AdminUnitRecord,
   BoundariesManifest,
-} from '@aeolus/shared-types';
+} from '@aiolus/shared-types';
 
 export interface LoadedAdminIndex {
   units: AdminUnitRecord[];

@@ -1,7 +1,7 @@
 import fs from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
-import type { AdminUnitRecord, BoundariesManifest } from '@aeolus/shared-types';
+import type { AdminUnitRecord, BoundariesManifest } from '@aiolus/shared-types';
 import request from 'supertest';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import { createApp } from '../app.js';
@@ -130,7 +130,7 @@ describe('Boundaries & PMTiles Byte-Range Routes', () => {
   const caches: NodeCacheStore[] = [];
 
   beforeEach(async () => {
-    tempDataDir = await fs.mkdtemp(path.join(os.tmpdir(), 'aeolus-boundaries-test-'));
+    tempDataDir = await fs.mkdtemp(path.join(os.tmpdir(), 'aiolus-boundaries-test-'));
     boundariesDir = path.join(tempDataDir, 'boundaries');
     await fs.mkdir(boundariesDir, { recursive: true });
 

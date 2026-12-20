@@ -11,7 +11,7 @@ import type {
   LanguageCode,
   PersonalProfile,
   RiskLevel,
-} from '@aeolus/shared-types';
+} from '@aiolus/shared-types';
 
 export interface HazardAdviceResult {
   items: string[];

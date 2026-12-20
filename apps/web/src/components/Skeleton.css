@@ -31,7 +31,7 @@
 .skeleton__pill {
   background-color: var(--surface-2);
   border: 1px solid var(--border-subtle);
-  animation: aeolus-skeleton-pulse 1.5s var(--ease-standard) infinite;
+  animation: aiolus-skeleton-pulse 1.5s var(--ease-standard) infinite;
 }
 
 .skeleton__circle {
@@ -68,7 +68,7 @@
   width: 5rem;
 }
 
-@keyframes aeolus-skeleton-pulse {
+@keyframes aiolus-skeleton-pulse {
   0%,
   100% {
     opacity: 1;

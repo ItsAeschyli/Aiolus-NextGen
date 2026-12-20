@@ -3,8 +3,8 @@ import type {
   LanguageCode,
   OverallRiskResult,
   PersonalProfile,
-} from '@aeolus/shared-types';
-import { evaluateAllHazards } from '@aeolus/scoring';
+} from '@aiolus/shared-types';
+import { evaluateAllHazards } from '@aiolus/scoring';
 import type { ScoringWorkerRequest, ScoringWorkerResponse } from './scoring.worker';
 
 export const WORKER_THRESHOLD = 50;
@@ -112,7 +112,7 @@ function dispatchToWorker(
 ): Promise<Record<string, OverallRiskResult>> {
   const worker = getOrCreateWorker();
   requestCounter += 1;
-  const requestId = `aeolus-batch-${requestCounter}`;
+  const requestId = `aiolus-batch-${requestCounter}`;
 
   const message: ScoringWorkerRequest = {
     requestId,

@@ -1,7 +1,7 @@
 import fs from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
-import { quantizeCoord } from '@aeolus/shared-types';
+import { quantizeCoord } from '@aiolus/shared-types';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { NodeCacheStore } from '../cache/cache.js';
 import { Era5ClimatologyStore, computeClimatologyPercentile } from './era5.js';
@@ -486,7 +486,7 @@ describe('M3 Provider Adapters (Recorded Fixtures)', () => {
     });
 
     it('loads pre-baked ERA5 climatology lazily, matches within 180 km, returns null outside radius, and brackets percentiles', async () => {
-      const tmpDir = await fs.mkdtemp(path.join(os.tmpdir(), 'aeolus-era5-test-'));
+      const tmpDir = await fs.mkdtemp(path.join(os.tmpdir(), 'aiolus-era5-test-'));
       tempDirs.push(tmpDir);
 
       await fs.writeFile(

@@ -1,8 +1,8 @@
 /**
- * @aeolus/scoring — Pure, deterministic, zero-runtime-dependency multi-hazard risk engine.
+ * @aiolus/scoring — Pure, deterministic, zero-runtime-dependency multi-hazard risk engine.
  *
  * Zero runtime dependencies, zero I/O — executes identically in browser, Web Worker, and Node/Vitest.
- * Uses type-only `import type` from `@aeolus/shared-types`.
+ * Uses type-only `import type` from `@aiolus/shared-types`.
  */
 
 import type {
@@ -17,7 +17,7 @@ import type {
   RiskLevel,
   WarningSeverity,
   WarningState,
-} from '@aeolus/shared-types';
+} from '@aiolus/shared-types';
 
 import { getEmergencyDisclaimer } from './advice.js';
 import { scoreAir, scoreFlood, scoreHeat, scoreStorm } from './hazards.js';
@@ -158,7 +158,7 @@ function summarizeScores(scoreMap: Record<HazardId, number | null>): {
 
 /**
  * Evaluates all four hazards (heat, flood, air, storm) and aggregates them into
- * a unified `OverallRiskResult` enforcing all 4 Aeolus safety invariants:
+ * a unified `OverallRiskResult` enforcing all 4 Aiolus safety invariants:
  *
  * 1. Protective factors (`X < 1, A > 0`) lower personal score by at most ONE level below `R_general`.
  * 2. Active official warnings enforce minimum level floors (`yellow >= 20`, `orange >= 40`, `red >= 60`).

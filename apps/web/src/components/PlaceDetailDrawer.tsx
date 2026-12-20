@@ -16,7 +16,7 @@ import {
   type Tier1ContextResponse,
   type UnitSystem,
   type WarningSeverity,
-} from '@aeolus/shared-types';
+} from '@aiolus/shared-types';
 import { extractHazardSeries } from '../hooks/useHazardData';
 import { formatDistance, formatMetricValue } from '../lib/units';
 import { useAppStore, type SelectedPoint } from '../store/useAppStore';

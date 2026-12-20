@@ -42,7 +42,7 @@ export function createLogger(options: CreateLoggerOptions = {}): Logger {
 
   const pinoOptions: LoggerOptions = {
     level,
-    base: { service: 'aeolus-api' },
+    base: { service: 'aiolus-api' },
     redact: {
       paths: [...REDACT_PATHS],
       censor: '[REDACTED]',

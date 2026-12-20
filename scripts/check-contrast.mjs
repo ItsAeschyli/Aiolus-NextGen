@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Aeolus WCAG 2.2 AA Contrast & Design-Token CI Gate
+ * Aiolus WCAG 2.2 AA Contrast & Design-Token CI Gate
  *
  * Pure Node.js ESM script (zero npm dependencies):
  * 1. Parses apps/web/src/styles/tokens.css directly for Light and Dark themes.
@@ -318,7 +318,7 @@ function main() {
   }
 
   // Print formatted WCAG contrast table
-  console.log('\nAeolus WCAG 2.2 AA Contrast Check (apps/web/src/styles/tokens.css)');
+  console.log('\nAiolus WCAG 2.2 AA Contrast Check (apps/web/src/styles/tokens.css)');
   console.log('='.repeat(94));
   console.log(
     `${pad('Theme', 7)} | ${pad('Token Pair', 34)} | ${pad('FG', 9)} | ${pad('BG', 9)} | ${pad('Ratio', 8)} | ${pad('Min', 6)} | Status`,

@@ -3,8 +3,8 @@ import type {
   LanguageCode,
   OverallRiskResult,
   PersonalProfile,
-} from '@aeolus/shared-types';
-import { evaluateAllHazards } from '@aeolus/scoring';
+} from '@aiolus/shared-types';
+import { evaluateAllHazards } from '@aiolus/scoring';
 
 export interface ScoringWorkerRequest {
   requestId: string;

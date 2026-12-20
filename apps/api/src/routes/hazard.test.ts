@@ -1,7 +1,7 @@
 import fs from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
-import type { PointHazardResponse, BatchHazardResponse } from '@aeolus/shared-types';
+import type { PointHazardResponse, BatchHazardResponse } from '@aiolus/shared-types';
 import request from 'supertest';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { Era5ClimatologyStore } from '../adapters/era5.js';
@@ -50,7 +50,7 @@ describe('M3 Hazard Point, Hazard Batch & Live Status Routes', () => {
   const caches: NodeCacheStore[] = [];
 
   beforeEach(async () => {
-    tempDir = await fs.mkdtemp(path.join(os.tmpdir(), 'aeolus-m3-routes-'));
+    tempDir = await fs.mkdtemp(path.join(os.tmpdir(), 'aiolus-m3-routes-'));
     await fs.mkdir(path.join(tempDir, 'era5'), { recursive: true });
     await fs.mkdir(path.join(tempDir, 'boundaries'), { recursive: true });
 

@@ -1,7 +1,7 @@
 import { expect, test } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 
-test.describe('Aeolus M2 Navigation, Globe/Map & Accessibility', () => {
+test.describe('Aiolus M2 Navigation, Globe/Map & Accessibility', () => {
   test('1. Light <-> Dark theme toggle persists with zero flash across reload', async ({ page }) => {
     await page.goto('/');
 
@@ -12,7 +12,7 @@ test.describe('Aeolus M2 Navigation, Globe/Map & Accessibility', () => {
     await page.getByRole('button', { name: 'Koyu temaya geç' }).click();
     await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
 
-    const storedDark = await page.evaluate(() => window.localStorage.getItem('aeolus_theme'));
+    const storedDark = await page.evaluate(() => window.localStorage.getItem('aiolus_theme'));
     expect(storedDark).toBe('dark');
 
     // Verify inline head script sets data-theme="dark" before first paint on reload

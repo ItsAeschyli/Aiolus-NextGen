@@ -1,6 +1,6 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
-import type { ClimatologySummary } from '@aeolus/shared-types';
+import type { ClimatologySummary } from '@aiolus/shared-types';
 import { haversineKm } from './base.js';
 
 export interface Era5MonthlyPercentiles {

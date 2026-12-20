@@ -1,6 +1,6 @@
 {
   "brand": {
-    "name": "Aeolus",
+    "name": "Aiolus",
     "tagline": "Multi-Hazard Environmental Risk Platform",
     "milestoneBadge": "v1.0"
   },
@@ -91,7 +91,7 @@
     "toggleTo3d": "2D Map — Switch to 3D globe projection",
     "resetWorld": "Reset to World",
     "attribution": "OpenFreeMap © OpenMapTiles · © OpenStreetMap contributors",
-    "basemapFallbackNotice": "External basemap style unavailable; displaying local Aeolus boundary layers.",
+    "basemapFallbackNotice": "External basemap style unavailable; displaying local Aiolus boundary layers.",
     "webglUnavailableTitle": "WebGL map renderer is unavailable on this device",
     "webglUnavailableBody": "Your browser or device cannot initialize a WebGL context. You can explore every country, province, and district seamlessly in the accessible List View.",
     "switchToListCta": "Switch to List View",
@@ -376,7 +376,7 @@
     "alertsTriggeredLine": "{{place}} · {{hazard}}: {{score}} (threshold ≥ {{threshold}})",
     "alertsClearTriggered": "Clear alerts",
     "privacyHeading": "KVKK & GDPR Data & Privacy Disclosure",
-    "privacyPoint1": "Your health, age, and housing profile stays 100% on-device in IndexedDB and is never sent to Aeolus servers, URLs, or third parties.",
+    "privacyPoint1": "Your health, age, and housing profile stays 100% on-device in IndexedDB and is never sent to Aiolus servers, URLs, or third parties.",
     "privacyPoint2": "Hazard and map requests only send coordinates snapped to a ~1–2 km grid (0.015°); exact GPS coordinates are never stored in server logs.",
     "privacyPoint3": "Browser geolocation is strictly opt-in when you click 'My location' and is quantized client-side.",
     "dataControlHeading": "Data Portability & Erasure",
@@ -391,7 +391,7 @@
   },
   "attribution": {
     "title": "Data Sources, Attributions & Licenses",
-    "subtitle": "Open datasets, meteorological/warning providers, and self-hosted fonts used by Aeolus",
+    "subtitle": "Open datasets, meteorological/warning providers, and self-hosted fonts used by Aiolus",
     "backToMap": "Back to map",
     "openMeteoWarningTitle": "Open-Meteo Non-Commercial Free Tier Notice (CC BY 4.0)",
     "openMeteoWarningBody": "Open-Meteo's free API tier is licensed under CC BY 4.0 for non-commercial use only; commercial deployments require a paid Open-Meteo API plan.",

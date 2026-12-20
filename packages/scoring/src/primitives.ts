@@ -4,7 +4,7 @@
  * Re-exported from `index.ts` to preserve 100% backward compatibility with M1 exports.
  */
 
-import type { HazardId, RiskLevel, WarningSeverity } from '@aeolus/shared-types';
+import type { HazardId, RiskLevel, WarningSeverity } from '@aiolus/shared-types';
 
 export const COMPOUND_THRESHOLD = 40;
 export const COMPOUND_BUMP_CAP = 15;

@@ -1,4 +1,4 @@
-import type { ProviderHealthStatus, ProviderState } from '@aeolus/shared-types';
+import type { ProviderHealthStatus, ProviderState } from '@aiolus/shared-types';
 import type { ICacheStore } from '../cache/cache.js';
 
 export type CircuitState = 'closed' | 'open' | 'half_open';

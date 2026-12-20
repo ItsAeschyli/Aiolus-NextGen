@@ -175,7 +175,7 @@ async function interceptPointHazard(page: Page) {
   });
 }
 
-test.describe('Aeolus M3 + M4 Live Scoring, Explainability, Horizon Honesty & Status', () => {
+test.describe('Aiolus M3 + M4 Live Scoring, Explainability, Horizon Honesty & Status', () => {
   test('1. Selecting Çankaya renders Overall + 4 Hazard Cards, sparklines, warning banner & 112 disclaimer', async ({
     page,
   }) => {

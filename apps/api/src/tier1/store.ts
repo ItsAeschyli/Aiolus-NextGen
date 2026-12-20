@@ -4,7 +4,7 @@ import type {
   CoolingPoi,
   PoiCategory,
   Tier1LayerStatus,
-} from '@aeolus/shared-types';
+} from '@aiolus/shared-types';
 import { haversineKm } from '../adapters/base.js';
 
 export const TURKEY_TIER1_BOUNDS: readonly [number, number, number, number] = [

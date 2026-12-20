@@ -1,10 +1,10 @@
 import i18n from 'i18next';
 import { initReactI18next } from 'react-i18next';
-import type { LanguageCode } from '@aeolus/shared-types';
+import type { LanguageCode } from '@aiolus/shared-types';
 import tr from './tr.json';
 import en from './en.json';
 
-const LANG_STORAGE_KEY = 'aeolus_lang';
+const LANG_STORAGE_KEY = 'aiolus_lang';
 
 export function getInitialLanguage(): LanguageCode {
   try {

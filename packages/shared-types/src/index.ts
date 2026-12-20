@@ -3,7 +3,7 @@ import type { QuantizedCoord } from './coords.js';
 export { DEFAULT_GRID_DEG, quantizeCoord, type QuantizedCoord } from './coords.js';
 export { foldTurkish, normalizeSearchQuery } from './turkish.js';
 
-/** Core environmental hazards modeled by Aeolus. */
+/** Core environmental hazards modeled by Aiolus. */
 export type HazardId = 'heat' | 'flood' | 'air' | 'storm';
 
 /** Discrete 1–5 risk band mapped from 0–100 scores. */
@@ -549,7 +549,7 @@ export type DetailMode = 'regular' | 'expert';
 export type SavedPlaceCategory = 'home' | 'work' | 'school' | 'other';
 
 /**
- * User-saved place stored strictly on-device in IndexedDB (`aeolus_ondevice_v1`).
+ * User-saved place stored strictly on-device in IndexedDB (`aiolus_ondevice_v1`).
  * Coordinates are snapped via `quantizeCoord` before any network request.
  */
 export interface SavedPlace {

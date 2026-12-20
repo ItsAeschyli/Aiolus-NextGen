@@ -1,4 +1,4 @@
-import { quantizeCoord } from '@aeolus/shared-types';
+import { quantizeCoord } from '@aiolus/shared-types';
 import request from 'supertest';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { createApp } from './app.js';
@@ -99,7 +99,7 @@ function createHermeticFetch(): typeof fetch {
   }) as unknown as typeof fetch;
 }
 
-describe('Aeolus API core routes, security headers, and privacy redaction', () => {
+describe('Aiolus API core routes, security headers, and privacy redaction', () => {
   const caches: NodeCacheStore[] = [];
 
   function buildTestApp(envOverrides: NodeJS.ProcessEnv = {}) {
@@ -138,7 +138,7 @@ describe('Aeolus API core routes, security headers, and privacy redaction', () =
       expect(res.status).toBe(200);
       expect(res.body).toMatchObject({
         status: 'ok',
-        service: 'aeolus-api',
+        service: 'aiolus-api',
         version: '0.1.0',
       });
       expect(typeof res.body.timestamp).toBe('string');

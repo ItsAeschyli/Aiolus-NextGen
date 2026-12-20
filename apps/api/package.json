@@ -1,5 +1,5 @@
 {
-  "name": "@aeolus/api",
+  "name": "@aiolus/api",
   "version": "0.1.0",
   "private": true,
   "type": "module",
@@ -11,7 +11,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@aeolus/shared-types": "*",
+    "@aiolus/shared-types": "*",
     "cors": "^2.8.5",
     "dotenv": "^16.4.7",
     "express": "^4.21.2",

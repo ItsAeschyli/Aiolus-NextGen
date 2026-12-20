@@ -17,7 +17,7 @@ import type {
   PersonalProfile,
   RiskLevel,
   WarningSeverity,
-} from '@aeolus/shared-types';
+} from '@aiolus/shared-types';
 import {
   EMERGENCY_DISCLAIMER,
   WARNING_FLOOR_SCORES,

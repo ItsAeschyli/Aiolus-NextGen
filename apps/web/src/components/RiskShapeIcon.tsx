@@ -1,4 +1,4 @@
-import type { RiskLevel } from '@aeolus/shared-types';
+import type { RiskLevel } from '@aiolus/shared-types';
 
 export interface RiskShapeIconProps {
   level: RiskLevel | 'unavailable';

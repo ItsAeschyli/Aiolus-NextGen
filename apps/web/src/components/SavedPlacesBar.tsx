@@ -1,5 +1,5 @@
 import { useTranslation } from 'react-i18next';
-import type { SavedPlace, TriggeredLocalAlert } from '@aeolus/shared-types';
+import type { SavedPlace, TriggeredLocalAlert } from '@aiolus/shared-types';
 import './SavedPlacesBar.css';
 
 export interface SavedPlacesBarProps {

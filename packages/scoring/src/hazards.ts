@@ -1,8 +1,8 @@
 /**
  * Multi-hazard physical risk scorers (Heat, Flood, Air Quality, Storm/Tornado)
- * for @aeolus/scoring — strictly pure TypeScript, zero runtime dependencies, zero I/O.
+ * for @aiolus/scoring — strictly pure TypeScript, zero runtime dependencies, zero I/O.
  *
- * Enforces all Aeolus safety and data-honesty invariants:
+ * Enforces all Aiolus safety and data-honesty invariants:
  * 1. Protective factors (X < 1, A > 0) lower personal risk by at most ONE level below general R.
  * 2. Active official warnings enforce minimum floors (yellow >= 20, orange >= 40, red >= 60).
  * 3. Missing primary metrics NEVER coerce to 0 (return score: null, level: null);
@@ -22,7 +22,7 @@ import type {
   OfficialWarning,
   PersonalProfile,
   WarningSeverity,
-} from '@aeolus/shared-types';
+} from '@aiolus/shared-types';
 import { getEmergencyDisclaimer, getHazardAdvice } from './advice.js';
 import { computeEpa2024Pm25Aqi, computeWho2021Exceedance } from './aqi.js';
 import { computePersonalFactors } from './personal.js';

@@ -7,7 +7,7 @@ import type {
   OverallRiskResult,
   SavedPlace,
   SavedPlaceCategory,
-} from '@aeolus/shared-types';
+} from '@aiolus/shared-types';
 import {
   AdminListView,
   AttributionView,
@@ -635,7 +635,7 @@ export function App() {
     tier1Context?.layers ?? systemStatusMeta?.artifacts.tier1Layers ?? [];
 
   return (
-    <div className="aeolus-app">
+    <div className="aiolus-app">
       <a className="skip-link" href="#main-content">
         {t('a11y.skipToMain')}
       </a>
@@ -975,7 +975,7 @@ export function App() {
             >
               {t('header.footerStatusLink')}
             </button>
-            <span className="app-footer__meta tabular-nums">Aeolus · v1.0</span>
+            <span className="app-footer__meta tabular-nums">Aiolus · v1.0</span>
           </div>
         </div>
       </footer>

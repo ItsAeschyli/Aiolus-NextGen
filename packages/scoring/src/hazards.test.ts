@@ -4,7 +4,7 @@ import type {
   NormalizedHazardInput,
   OfficialWarning,
   PersonalProfile,
-} from '@aeolus/shared-types';
+} from '@aiolus/shared-types';
 import {
   EMERGENCY_DISCLAIMER,
   computeIndoorPm25Delta,

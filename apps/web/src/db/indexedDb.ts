@@ -4,9 +4,9 @@ import type {
   SavedPlace,
   SavedPlaceSnapshot,
   TriggeredLocalAlert,
-} from '@aeolus/shared-types';
+} from '@aiolus/shared-types';
 
-export const DB_NAME = 'aeolus_ondevice_v1';
+export const DB_NAME = 'aiolus_ondevice_v1';
 export const DB_VERSION = 1;
 
 export const STORE_NAMES = [
@@ -250,7 +250,7 @@ function normalizeProfileRecord(profile: PersonalProfile): PersonalProfile & { i
   };
 }
 
-function clearAeolusLocalStorageKeys(): void {
+function clearAiolusLocalStorageKeys(): void {
   try {
     const storage =
       typeof window !== 'undefined' && window.localStorage
@@ -266,7 +266,7 @@ function clearAeolusLocalStorageKeys(): void {
     const keysToRemove: string[] = [];
     for (let i = 0; i < storage.length; i += 1) {
       const key = storage.key(i);
-      if (key && key.startsWith('aeolus_')) {
+      if (key && key.startsWith('aiolus_')) {
         keysToRemove.push(key);
       }
     }
@@ -527,7 +527,7 @@ export async function deleteAllOnDeviceData(): Promise<void> {
   memoryDb.alertRules.clear();
   memoryDb.triggeredAlerts.clear();
 
-  clearAeolusLocalStorageKeys();
+  clearAiolusLocalStorageKeys();
 }
 
 export function resetMemoryDbForTests(): void {

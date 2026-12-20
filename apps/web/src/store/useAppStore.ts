@@ -14,7 +14,7 @@ import {
   type Tier1LayerId,
   type TriggeredLocalAlert,
   type UnitSystem,
-} from '@aeolus/shared-types';
+} from '@aiolus/shared-types';
 import {
   clearTriggeredAlerts,
   deleteAlertRule,
@@ -33,12 +33,12 @@ import {
 import i18n, { getInitialLanguage, persistLanguage } from '../i18n';
 import { parseUrlState, type UrlHierarchyState, type ViewMode } from '../lib/urlState';
 
-export const THEME_STORAGE_KEY = 'aeolus_theme';
-export const PROJECTION_STORAGE_KEY = 'aeolus_projection';
-export const DETAIL_MODE_STORAGE_KEY = 'aeolus_detail_mode';
-export const UNITS_STORAGE_KEY = 'aeolus_units';
-export const ACTIVE_PROFILE_STORAGE_KEY = 'aeolus_active_profile';
-export const ONBOARDING_DISMISSED_KEY = 'aeolus_onboarding_dismissed';
+export const THEME_STORAGE_KEY = 'aiolus_theme';
+export const PROJECTION_STORAGE_KEY = 'aiolus_projection';
+export const DETAIL_MODE_STORAGE_KEY = 'aiolus_detail_mode';
+export const UNITS_STORAGE_KEY = 'aiolus_units';
+export const ACTIVE_PROFILE_STORAGE_KEY = 'aiolus_active_profile';
+export const ONBOARDING_DISMISSED_KEY = 'aiolus_onboarding_dismissed';
 
 export type ActiveHazard = 'overall' | HazardId;
 export type ScoreMode = 'general' | 'personal';
@@ -595,7 +595,7 @@ export const useAppStore = create<AppState>((set, get) => ({
 
   addToast: (toast) => {
     toastCounter += 1;
-    const id = `aeolus-toast-${toastCounter}`;
+    const id = `aiolus-toast-${toastCounter}`;
     set((state) => ({
       toasts: [...state.toasts.slice(-3), { ...toast, id }],
     }));

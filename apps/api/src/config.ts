@@ -87,7 +87,7 @@ export function parseAllowedOrigins(corsOrigin: string): string[] {
 
 /**
  * Resolves DATA_DIR reliably whether the API is launched from the monorepo root
- * or from apps/api/ via `npm run start -w @aeolus/api`.
+ * or from apps/api/ via `npm run start -w @aiolus/api`.
  * Absolute paths are returned verbatim (so missing-artifact tests remain deterministic).
  */
 export function resolveDataDir(dataDir: string): string {

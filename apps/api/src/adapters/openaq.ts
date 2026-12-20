@@ -1,4 +1,4 @@
-import type { ProviderHealthStatus, QuantizedCoord } from '@aeolus/shared-types';
+import type { ProviderHealthStatus, QuantizedCoord } from '@aiolus/shared-types';
 import type { ICacheStore } from '../cache/cache.js';
 import {
   CircuitBreaker,

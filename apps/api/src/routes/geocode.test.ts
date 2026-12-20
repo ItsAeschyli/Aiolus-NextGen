@@ -1,7 +1,7 @@
 import fs from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
-import type { AdminUnitRecord, GeocodeResult } from '@aeolus/shared-types';
+import type { AdminUnitRecord, GeocodeResult } from '@aiolus/shared-types';
 import request from 'supertest';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { createApp } from '../app.js';
@@ -98,7 +98,7 @@ describe('GET /api/v1/geocode (Turkish-Aware Search + Open-Meteo Fallback)', () 
   const caches: NodeCacheStore[] = [];
 
   beforeEach(async () => {
-    tempDataDir = await fs.mkdtemp(path.join(os.tmpdir(), 'aeolus-geocode-test-'));
+    tempDataDir = await fs.mkdtemp(path.join(os.tmpdir(), 'aiolus-geocode-test-'));
     const boundariesDir = path.join(tempDataDir, 'boundaries');
     await fs.mkdir(boundariesDir, { recursive: true });
     await fs.writeFile(

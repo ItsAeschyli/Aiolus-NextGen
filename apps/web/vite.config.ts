@@ -16,8 +16,8 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['pwa-icon.svg', 'pwa-192x192.png', 'pwa-512x512.png'],
       manifest: {
-        name: 'Aeolus',
-        short_name: 'Aeolus',
+        name: 'Aiolus',
+        short_name: 'Aiolus',
         description: 'Çoklu Tehlike Çevresel Risk Platformu / Multi-Hazard Environmental Risk Platform',
         theme_color: '#185195',
         background_color: '#F4F7FA',

@@ -27,7 +27,7 @@ function renderApp() {
   );
 }
 
-describe('Aeolus M2–M7 Web UI', () => {
+describe('Aiolus M2–M7 Web UI', () => {
   beforeEach(async () => {
     window.localStorage.clear();
     resetMemoryDbForTests();
@@ -69,11 +69,11 @@ describe('Aeolus M2–M7 Web UI', () => {
     cleanup();
   });
 
-  it('renders in Turkish by default with Aeolus brand, World breadcrumb, and 112 disclaimer', () => {
+  it('renders in Turkish by default with Aiolus brand, World breadcrumb, and 112 disclaimer', () => {
     renderApp();
 
     expect(document.documentElement.lang).toBe('tr');
-    expect(screen.getByText('Aeolus')).toBeInTheDocument();
+    expect(screen.getByText('Aiolus')).toBeInTheDocument();
     expect(screen.getByText('Dünya')).toBeInTheDocument();
     expect(
       screen.getAllByText(/Tıbbi tavsiye değildir; acil durumlarda 112'yi/i).length

@@ -1,5 +1,5 @@
 import { useTranslation } from 'react-i18next';
-import type { LanguageCode, ProviderHealthStatus } from '@aeolus/shared-types';
+import type { LanguageCode, ProviderHealthStatus } from '@aiolus/shared-types';
 import { useSystemStatus } from '../hooks/useHazardData';
 import { useAppStore } from '../store/useAppStore';
 import { EmptyState } from './EmptyState';

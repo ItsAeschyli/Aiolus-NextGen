@@ -1,4 +1,4 @@
-# Multi-stage build for Aeolus monorepo (shared packages + API + Web)
+# Multi-stage build for Aiolus monorepo (shared packages + API + Web)
 
 FROM node:22-alpine AS base
 WORKDIR /app
@@ -48,4 +48,4 @@ COPY --from=builder /app/apps/web/package.json ./apps/web/package.json
 COPY --from=builder /app/apps/web/vite.config.ts ./apps/web/vite.config.ts
 COPY --from=builder /app/apps/web/dist ./apps/web/dist
 EXPOSE 5173
-CMD ["npm", "run", "preview", "-w", "@aeolus/web", "--", "--host", "0.0.0.0", "--port", "5173"]
+CMD ["npm", "run", "preview", "-w", "@aiolus/web", "--", "--host", "0.0.0.0", "--port", "5173"]

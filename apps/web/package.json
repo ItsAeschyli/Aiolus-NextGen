@@ -1,5 +1,5 @@
 {
-  "name": "@aeolus/web",
+  "name": "@aiolus/web",
   "version": "0.1.0",
   "private": true,
   "type": "module",
@@ -12,8 +12,8 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@aeolus/scoring": "*",
-    "@aeolus/shared-types": "*",
+    "@aiolus/scoring": "*",
+    "@aiolus/shared-types": "*",
     "@fontsource-variable/google-sans-flex": "^5.2.0",
     "@fontsource-variable/inter": "^5.2.5",
     "@fontsource-variable/jetbrains-mono": "^5.2.5",

@@ -9,7 +9,7 @@ import type {
   HeatingFuel,
   InsulationQuality,
   PersonalProfile,
-} from '@aeolus/shared-types';
+} from '@aiolus/shared-types';
 import { useAppStore } from '../store/useAppStore';
 import './ProfileModal.css';
 

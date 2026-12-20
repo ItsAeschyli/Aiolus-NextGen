@@ -15,7 +15,7 @@ import type {
   ThemeMode,
   Tier1LayerId,
   Tier1LayerStatus,
-} from '@aeolus/shared-types';
+} from '@aiolus/shared-types';
 import type { UnitRiskScoreSummary } from '../hooks/useHazardData';
 import type { SelectedPoint } from '../store/useAppStore';
 import { EmptyState } from './EmptyState';
@@ -72,11 +72,11 @@ function createInlineFallbackStyle(): StyleSpecification {
   const bgColor = readTokenColor('--bg') || 'canvas';
   return {
     version: 8,
-    name: 'Aeolus Local Token Fallback',
+    name: 'Aiolus Local Token Fallback',
     sources: {},
     layers: [
       {
-        id: 'aeolus-background',
+        id: 'aiolus-background',
         type: 'background',
         paint: {
           'background-color': bgColor,
@@ -118,27 +118,27 @@ async function resolveMapStyle(theme: ThemeMode, signal: AbortSignal): Promise<{
   }
 }
 
-const ADM0_SOURCE = 'aeolus-adm0';
-const ADM1_SOURCE = 'aeolus-adm1';
-const ADM2_SOURCE = 'aeolus-adm2-tr';
-const POINT_SOURCE = 'aeolus-selected-point';
-const RASTER_DEM_SOURCE = 'aeolus-raster-dem-slope';
-const RASTER_GIBS_SOURCE = 'aeolus-raster-nasa-gibs-lst';
-const RASTER_S3_SOURCE = 'aeolus-raster-sentinel3-lst';
+const ADM0_SOURCE = 'aiolus-adm0';
+const ADM1_SOURCE = 'aiolus-adm1';
+const ADM2_SOURCE = 'aiolus-adm2-tr';
+const POINT_SOURCE = 'aiolus-selected-point';
+const RASTER_DEM_SOURCE = 'aiolus-raster-dem-slope';
+const RASTER_GIBS_SOURCE = 'aiolus-raster-nasa-gibs-lst';
+const RASTER_S3_SOURCE = 'aiolus-raster-sentinel3-lst';
 
-const ADM0_FILL = 'aeolus-adm0-fill';
-const ADM0_LINE = 'aeolus-adm0-line';
-const ADM0_SELECTED_LINE = 'aeolus-adm0-selected-line';
-const ADM1_FILL = 'aeolus-adm1-fill';
-const ADM1_LINE = 'aeolus-adm1-line';
-const ADM1_SELECTED_LINE = 'aeolus-adm1-selected-line';
-const ADM2_FILL = 'aeolus-adm2-fill';
-const ADM2_LINE = 'aeolus-adm2-line';
-const ADM2_SELECTED_LINE = 'aeolus-adm2-selected-line';
-const POINT_LAYER = 'aeolus-selected-point-circle';
-const RASTER_DEM_LAYER = 'aeolus-raster-dem-slope-layer';
-const RASTER_GIBS_LAYER = 'aeolus-raster-nasa-gibs-lst-layer';
-const RASTER_S3_LAYER = 'aeolus-raster-sentinel3-lst-layer';
+const ADM0_FILL = 'aiolus-adm0-fill';
+const ADM0_LINE = 'aiolus-adm0-line';
+const ADM0_SELECTED_LINE = 'aiolus-adm0-selected-line';
+const ADM1_FILL = 'aiolus-adm1-fill';
+const ADM1_LINE = 'aiolus-adm1-line';
+const ADM1_SELECTED_LINE = 'aiolus-adm1-selected-line';
+const ADM2_FILL = 'aiolus-adm2-fill';
+const ADM2_LINE = 'aiolus-adm2-line';
+const ADM2_SELECTED_LINE = 'aiolus-adm2-selected-line';
+const POINT_LAYER = 'aiolus-selected-point-circle';
+const RASTER_DEM_LAYER = 'aiolus-raster-dem-slope-layer';
+const RASTER_GIBS_LAYER = 'aiolus-raster-nasa-gibs-lst-layer';
+const RASTER_S3_LAYER = 'aiolus-raster-sentinel3-lst-layer';
 
 function getYesterdayUtcIsoDate(): string {
   const d = new Date(Date.now() - 86_400_000);

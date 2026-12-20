@@ -12,8 +12,8 @@ import {
   type PointHazardResponse,
   type RiskLevel,
   type SavedPlaceSnapshot,
-} from '@aeolus/shared-types';
-import { evaluateAllHazards } from '@aeolus/scoring';
+} from '@aiolus/shared-types';
+import { evaluateAllHazards } from '@aiolus/scoring';
 import { getSnapshot, saveSnapshot } from '../db/indexedDb';
 import {
   fetchBatchHazard,
