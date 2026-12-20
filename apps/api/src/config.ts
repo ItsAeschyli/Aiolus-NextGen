@@ -56,6 +56,8 @@ export const envSchema = z.object({
     (value) => (typeof value === 'string' && value.trim().length > 0 ? value.trim() : './data/generated'),
     z.string().min(1),
   ),
+  SERVE_WEB: booleanFromEnv(true),
+  WEB_DIST_DIR: optionalNonEmptyString,
   LOG_LEVEL: z.enum(['fatal', 'error', 'warn', 'info', 'debug', 'trace', 'silent']).optional(),
   // Optional server-side provider keys — NEVER expose in API responses or logs.
   OWM_API_KEY: optionalNonEmptyString,

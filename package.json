@@ -11,6 +11,8 @@
     "node": ">=22.0.0"
   },
   "scripts": {
+    "start": "npm run build && npm run serve",
+    "serve": "npm run start -w @aiolus/api",
     "build": "npm run build -w @aiolus/shared-types && npm run build -w @aiolus/scoring && npm run build -w @aiolus/api && npm run build -w @aiolus/web",
     "test": "npm run test -w @aiolus/shared-types && npm run test -w @aiolus/scoring && npm run test -w @aiolus/api && npm run test -w @aiolus/web",
     "test:e2e": "playwright test",
