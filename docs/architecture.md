@@ -8,6 +8,7 @@ Aiolus is a privacy-first, multi-hazard environmental risk intelligence platform
 aiolus-anka/
 ├── apps/
 │   ├── api/                 # @aiolus/api — Express + Zod + Pino + Redis-ready cache proxy
+│   ├── desktop/             # @aiolus/desktop — Electron one-click shell bundling the unified local server
 │   └── web/                 # @aiolus/web — React 19 + Vite 6 + Zustand + PWA + MapLibre SPA
 ├── packages/
 │   ├── shared-types/        # @aiolus/shared-types — Domain contracts, Turkish folding & coord quantization

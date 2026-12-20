@@ -134,7 +134,7 @@
 
 ---
 
-## Running Locally & Self-Hosting (One Command, Docker & Free Cloud)
+## Running Locally & Self-Hosting (Desktop App, One Command, Docker & Free Cloud)
 
 ### Prerequisites
 
@@ -182,7 +182,21 @@ Open **`http://localhost:5173`** for the live-reloading web app.
 
 ---
 
-### 2. Docker Compose (One Container, One Port)
+### 2. Desktop App (One-Click Installer)
+
+Aiolus also ships as a native **Electron desktop app** that bundles its own local API server, built PWA frontend, and `data/generated/` artifacts — no terminal, Node.js install, or browser tab needed.
+
+- **Download & install (Windows):** Download `Aiolus-Setup-<version>.exe` from [GitHub Releases](https://github.com/ItsAeschyli/Aiolus-NextGen/releases), double-click it, and Aiolus opens as a standalone window. A no-install `Aiolus-Portable-<version>.exe` is also produced.
+- **macOS / Linux builds:** The electron-builder configuration includes `.dmg` (x64/arm64), `.AppImage`, and `.deb` targets. Build them on the matching OS with `npm run build && npm run dist:mac -w @aiolus/desktop` or `npm run build && npm run dist:linux -w @aiolus/desktop`.
+- **Run from source:** `npm run desktop` builds the web/API workspaces and launches the desktop shell.
+- **Build a Windows installer locally:** `npm run desktop:dist:win` writes installers and the portable executable to `apps/desktop/release/`.
+- **How it works:** The Electron main process starts the unified Express + PWA server on fixed loopback port **`127.0.0.1:41730`** and opens it in an isolated window. The fixed port intentionally keeps the browser storage origin stable so profiles, saved places, and offline snapshots persist across app restarts and updates. User data lives under `%APPDATA%\Aiolus` on Windows (standard `app.getPath('userData')` elsewhere).
+- **Optional API keys:** Set system environment variables, or place a `.env` file beside the executable or in the Aiolus app data folder (`%APPDATA%\Aiolus\.env` on Windows). All keyless providers work without it.
+- **Unsigned builds:** Local/CI installers are not code-signed, so Windows SmartScreen may show a "More info → Run anyway" prompt and macOS may require right-click → Open on first launch.
+
+---
+
+### 3. Docker Compose (One Container, One Port)
 
 The Docker image bundles the API, built PWA frontend, and committed `data/generated/` artifacts into a single runtime container:
 
@@ -194,7 +208,7 @@ Open **`http://localhost:3001`**. `.env` is optional; `docker compose` passes th
 
 ---
 
-### 3. Deploy Free on Render (Cloud)
+### 4. Deploy Free on Render (Cloud)
 
 A [`render.yaml`](render.yaml) Blueprint is included for a **free Render Web Service** (Docker runtime, no credit card required):
 
@@ -211,7 +225,7 @@ A [`render.yaml`](render.yaml) Blueprint is included for a **free Render Web Ser
 
 ---
 
-### 4. Accessing from a Phone or Tablet on the Same Wi-Fi / LAN
+### 5. Accessing from a Phone or Tablet on the Same Wi-Fi / LAN
 
 Because the unified server serves the frontend and API from the same origin, LAN access needs no CORS changes:
 
@@ -226,7 +240,7 @@ Because the unified server serves the frontend and API from the same origin, LAN
 
 ---
 
-### 5. Keyless Mode vs. Optional `.env` API Keys
+### 6. Keyless Mode vs. Optional `.env` API Keys
 
 Aiolus works **out of the box with zero API keys** using open, keyless scientific feeds:
 
@@ -240,7 +254,7 @@ Aiolus works **out of the box with zero API keys** using open, keyless scientifi
 
 ---
 
-### 6. Regenerating Offline Data Pipelines (Optional)
+### 7. Regenerating Offline Data Pipelines (Optional)
 
 Pre-built geospatial/climatological artifacts under `data/generated/` (approximately 3.7 MB) are **committed to the repository** so local runs and cloud deployments work immediately. If you want to regenerate them (for example after changing thresholds or extending coverage), run the three offline pipelines **in this exact order** (each downstream step reads `data/generated/boundaries/admin-index.json`):
 
@@ -263,7 +277,7 @@ python pipelines/tier1-turkey/build_tier1.py --verify
 
 ---
 
-### 7. Verification Commands
+### 8. Verification Commands
 
 ```bash
 # Build all workspaces (shared-types -> scoring -> api -> web)
