@@ -10,6 +10,9 @@ COPY packages/shared-types/package.json ./packages/shared-types/
 COPY packages/scoring/package.json ./packages/scoring/
 COPY apps/api/package.json ./apps/api/
 COPY apps/web/package.json ./apps/web/
+COPY apps/desktop/package.json ./apps/desktop/
+# The container build never packages Electron; skip downloading its binary.
+ENV ELECTRON_SKIP_BINARY_DOWNLOAD=1
 RUN npm ci
 
 # 2. Build stage (shared-types -> scoring -> api -> web)

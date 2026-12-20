@@ -24,5 +24,6 @@ npm-debug.log*
 coverage/
 playwright-report/
 test-results/
+apps/desktop/release/
 
 # Unified server should keep the committed generated artifacts in data/generated.

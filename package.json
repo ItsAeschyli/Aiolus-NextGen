@@ -13,11 +13,14 @@
   "scripts": {
     "start": "npm run build && npm run serve",
     "serve": "npm run start -w @aiolus/api",
+    "desktop": "npm run build && npm run build -w @aiolus/desktop && npm run start -w @aiolus/desktop",
+    "desktop:dist": "npm run build && npm run dist -w @aiolus/desktop",
+    "desktop:dist:win": "npm run build && npm run dist:win -w @aiolus/desktop",
     "build": "npm run build -w @aiolus/shared-types && npm run build -w @aiolus/scoring && npm run build -w @aiolus/api && npm run build -w @aiolus/web",
     "test": "npm run test -w @aiolus/shared-types && npm run test -w @aiolus/scoring && npm run test -w @aiolus/api && npm run test -w @aiolus/web",
     "test:e2e": "playwright test",
     "lint": "npm run typecheck && npm run check:contrast",
-    "typecheck": "npm run typecheck -w @aiolus/shared-types --if-present && npm run typecheck -w @aiolus/scoring --if-present && npm run typecheck -w @aiolus/api --if-present && npm run typecheck -w @aiolus/web --if-present",
+    "typecheck": "npm run typecheck -w @aiolus/shared-types --if-present && npm run typecheck -w @aiolus/scoring --if-present && npm run typecheck -w @aiolus/api --if-present && npm run typecheck -w @aiolus/web --if-present && npm run typecheck -w @aiolus/desktop --if-present",
     "check:contrast": "node scripts/check-contrast.mjs",
     "dev:api": "npm run dev -w @aiolus/api",
     "dev:web": "npm run dev -w @aiolus/web"
