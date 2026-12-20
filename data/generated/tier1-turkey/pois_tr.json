@@ -1,0 +1,6293 @@
+{
+  "generatedAt": "2026-12-20T06:43:06Z",
+  "source": "OpenStreetMap contributors (ODbL)",
+  "items": [
+    {
+      "id": "osm:node/8147891777",
+      "name": "Hacettepe Üniversitesi Hastaneleri",
+      "category": "hospital",
+      "lat": 39.93069,
+      "lon": 32.86241,
+      "city": "Ankara (Çankaya)"
+    },
+    {
+      "id": "osm:node/247208522",
+      "name": "Özel Biltaş Böbrek Taşı Kırma Merkezi",
+      "category": "hospital",
+      "lat": 39.90939,
+      "lon": 32.85987,
+      "city": "Ankara (Çankaya)"
+    },
+    {
+      "id": "osm:node/4333122824",
+      "name": "Özel Koru Kavaklıdere Hastanesi",
+      "category": "hospital",
+      "lat": 39.90647,
+      "lon": 32.86351,
+      "city": "Ankara (Çankaya)"
+    },
+    {
+      "id": "osm:node/75319365",
+      "name": "Özel Çankaya Hastanesi",
+      "category": "hospital",
+      "lat": 39.9048,
+      "lon": 32.86332,
+      "city": "Ankara (Çankaya)"
+    },
+    {
+      "id": "osm:node/312779099",
+      "name": "Özel Denge İç Hastalıkları Merkezi",
+      "category": "hospital",
+      "lat": 39.90433,
+      "lon": 32.86647,
+      "city": "Ankara (Çankaya)"
+    },
+    {
+      "id": "osm:way/458424437",
+      "name": "Hrs Kadın Hastanesi",
+      "category": "hospital",
+      "lat": 39.89925,
+      "lon": 32.8571,
+      "city": "Ankara (Çankaya)",
+      "address": "Güneş Sokak No:14"
+    },
+    {
+      "id": "osm:way/417670214",
+      "name": "Atatürk Eğitim Ve Araştırma Hastanesi Semt Polikliniği",
+      "category": "hospital",
+      "lat": 39.91175,
+      "lon": 32.82582,
+      "city": "Ankara (Çankaya)"
+    },
+    {
+      "id": "osm:way/461619040",
+      "name": "Beştepe Devlet Hastanesi",
+      "category": "hospital",
+      "lat": 39.92954,
+      "lon": 32.81539,
+      "city": "Ankara (Çankaya)"
+    },
+    {
+      "id": "osm:node/6943887471",
+      "name": "Ayrancı Eczanesi",
+      "category": "pharmacy",
+      "lat": 39.90603,
+      "lon": 32.85307,
+      "city": "Ankara (Çankaya)",
+      "address": "Güvenlik Cd., Çankaya"
+    },
+    {
+      "id": "osm:node/3152117151",
+      "name": "Şimşek Eczanesi",
+      "category": "pharmacy",
+      "lat": 39.90502,
+      "lon": 32.85384,
+      "city": "Ankara (Çankaya)",
+      "address": "Şimşek Sk."
+    },
+    {
+      "id": "osm:node/4497195290",
+      "name": "Oyman Eczanesi",
+      "category": "pharmacy",
+      "lat": 39.90384,
+      "lon": 32.85288,
+      "city": "Ankara (Çankaya)",
+      "address": "Güvenlik Cd., Remzi Oğuz Arık, Çankaya"
+    },
+    {
+      "id": "osm:node/14350218986",
+      "name": "Canbeyli Eczanesi",
+      "category": "pharmacy",
+      "lat": 39.90388,
+      "lon": 32.8514,
+      "city": "Ankara (Çankaya)",
+      "address": "Yaylagül Sokak No:8, Ayrancı Mahallesi, Çankaya"
+    },
+    {
+      "id": "osm:node/529107619",
+      "name": "İpeğim Eczanesi",
+      "category": "pharmacy",
+      "lat": 39.90293,
+      "lon": 32.85271,
+      "city": "Ankara (Çankaya)"
+    },
+    {
+      "id": "osm:node/529107610",
+      "name": "Sevim Ünal Eczanesi",
+      "category": "pharmacy",
+      "lat": 39.9023,
+      "lon": 32.8532,
+      "city": "Ankara (Çankaya)"
+    },
+    {
+      "id": "osm:node/4482545990",
+      "name": "Gülsevin Eczanesi",
+      "category": "pharmacy",
+      "lat": 39.90298,
+      "lon": 32.84698,
+      "city": "Ankara (Çankaya)",
+      "address": "Elçi Sokak"
+    },
+    {
+      "id": "osm:node/4446188589",
+      "name": "Alaçam Eczanesi",
+      "category": "pharmacy",
+      "lat": 39.9016,
+      "lon": 32.85307,
+      "city": "Ankara (Çankaya)",
+      "address": "Güvenlik Caddesi No:32/B"
+    },
+    {
+      "id": "osm:node/12625876729",
+      "name": "Umut Parkı",
+      "category": "park",
+      "lat": 39.92572,
+      "lon": 32.84399,
+      "city": "Ankara (Çankaya)",
+      "address": "Süleymanbey Sokak No:12, Maltepe, Çankaya"
+    },
+    {
+      "id": "osm:node/9843922086",
+      "name": "Kurtuluş Parkı",
+      "category": "park",
+      "lat": 39.92676,
+      "lon": 32.86366,
+      "city": "Ankara (Çankaya)"
+    },
+    {
+      "id": "osm:node/12625876730",
+      "name": "Ördekli Park",
+      "category": "park",
+      "lat": 39.92688,
+      "lon": 32.84318,
+      "city": "Ankara (Çankaya)",
+      "address": "Süleymanbey Sokak No:8, Maltepe Mahallesi, Çankaya"
+    },
+    {
+      "id": "osm:node/12662266390",
+      "name": "Meclis Başkanları Parkı",
+      "category": "park",
+      "lat": 39.90561,
+      "lon": 32.84985,
+      "city": "Ankara (Çankaya)"
+    },
+    {
+      "id": "osm:node/12625831936",
+      "name": "Hadiye Tuncer Parkı",
+      "category": "park",
+      "lat": 39.93305,
+      "lon": 32.83687,
+      "city": "Ankara (Çankaya)",
+      "address": "Turgut Reis Caddesi No:16, Mebusevleri Mahallesi, Çankaya"
+    },
+    {
+      "id": "osm:way/1112452874",
+      "name": "Ahmet Yılmaz Parkı",
+      "category": "park",
+      "lat": 39.92357,
+      "lon": 32.81868,
+      "city": "Ankara (Çankaya)"
+    },
+    {
+      "id": "osm:way/68714260",
+      "name": "Yunus Emre Parkı",
+      "category": "park",
+      "lat": 39.92897,
+      "lon": 32.81908,
+      "city": "Ankara (Çankaya)"
+    },
+    {
+      "id": "osm:way/232172653",
+      "name": "Bedri Koraman Parkı",
+      "category": "park",
+      "lat": 39.92462,
+      "lon": 32.81618,
+      "city": "Ankara (Çankaya)"
+    },
+    {
+      "id": "osm:node/11360338214",
+      "name": "Cahil Kütüphane",
+      "category": "library",
+      "lat": 39.92156,
+      "lon": 32.85666,
+      "city": "Ankara (Çankaya)"
+    },
+    {
+      "id": "osm:node/14399723401",
+      "name": "Adnan Ötüken İl Halk Kütüphanesi",
+      "category": "library",
+      "lat": 39.91962,
+      "lon": 32.85079,
+      "city": "Ankara (Çankaya)"
+    },
+    {
+      "id": "osm:node/11360199369",
+      "name": "Entegre Kütüphane Kafe",
+      "category": "library",
+      "lat": 39.91651,
+      "lon": 32.85579,
+      "city": "Ankara (Çankaya)"
+    },
+    {
+      "id": "osm:node/4333122653",
+      "name": "CerModern Kütüphane",
+      "category": "library",
+      "lat": 39.93159,
+      "lon": 32.84942,
+      "city": "Ankara (Çankaya)",
+      "address": "Altınsoy Caddesi No:3"
+    },
+    {
+      "id": "osm:node/2726254474",
+      "name": "Anıtkabir Kitaplığı",
+      "category": "library",
+      "lat": 39.92505,
+      "lon": 32.83607,
+      "city": "Ankara (Çankaya)"
+    },
+    {
+      "id": "osm:node/13760962001",
+      "name": "Meet N Study",
+      "category": "library",
+      "lat": 39.91945,
+      "lon": 32.82978,
+      "city": "Ankara (Çankaya)",
+      "address": "Şehit Mehmet Aras Sokak"
+    },
+    {
+      "id": "osm:node/13825489201",
+      "name": "Fidan diyanet gençlik merkezi",
+      "category": "library",
+      "lat": 39.93417,
+      "lon": 32.87121,
+      "city": "Ankara (Çankaya)",
+      "address": "Talatpaşa Bulvarı"
+    },
+    {
+      "id": "osm:node/11360349552",
+      "name": "Uyanık Kütüphane Bahçelievler",
+      "category": "library",
+      "lat": 39.92536,
+      "lon": 32.82504,
+      "city": "Ankara (Çankaya)"
+    },
+    {
+      "id": "osm:node/6420538086",
+      "name": "Limon Bazaar",
+      "category": "mall",
+      "lat": 39.91923,
+      "lon": 32.85558,
+      "city": "Ankara (Çankaya)"
+    },
+    {
+      "id": "osm:node/8147301794",
+      "name": "İtfaiye Meydanı",
+      "category": "mall",
+      "lat": 39.93489,
+      "lon": 32.85766,
+      "city": "Ankara (Çankaya)"
+    },
+    {
+      "id": "osm:node/247208696",
+      "name": "Aynalı Çarşı",
+      "category": "mall",
+      "lat": 39.9062,
+      "lon": 32.86104,
+      "city": "Ankara (Çankaya)"
+    },
+    {
+      "id": "osm:node/4617717384",
+      "name": "Çelikler İş Merkezi",
+      "category": "mall",
+      "lat": 39.90601,
+      "lon": 32.86099,
+      "city": "Ankara (Çankaya)"
+    },
+    {
+      "id": "osm:node/247208709",
+      "name": "Tunalı Pasajı",
+      "category": "mall",
+      "lat": 39.90563,
+      "lon": 32.86082,
+      "city": "Ankara (Çankaya)"
+    },
+    {
+      "id": "osm:node/75316307",
+      "name": "Kozlar Çarşısı",
+      "category": "mall",
+      "lat": 39.90261,
+      "lon": 32.86143,
+      "city": "Ankara (Çankaya)"
+    },
+    {
+      "id": "osm:node/3969830707",
+      "name": "Eser İşhanı ve Çarşısı",
+      "category": "mall",
+      "lat": 39.94354,
+      "lon": 32.85143,
+      "city": "Ankara (Çankaya)"
+    },
+    {
+      "id": "osm:way/246515286",
+      "name": "Next Level AVM",
+      "category": "mall",
+      "lat": 39.91107,
+      "lon": 32.81268,
+      "city": "Ankara (Çankaya)"
+    },
+    {
+      "id": "osm:node/14017876223",
+      "name": "İçme Suyu Çeşmesi (Ankara (Çankaya))",
+      "category": "drinking_water",
+      "lat": 39.92065,
+      "lon": 32.8533,
+      "city": "Ankara (Çankaya)"
+    },
+    {
+      "id": "osm:node/14017846851",
+      "name": "İçme Suyu Çeşmesi (Ankara (Çankaya))",
+      "category": "drinking_water",
+      "lat": 39.91969,
+      "lon": 32.85307,
+      "city": "Ankara (Çankaya)"
+    },
+    {
+      "id": "osm:node/10961441481",
+      "name": "Çeşme",
+      "category": "drinking_water",
+      "lat": 39.92728,
+      "lon": 32.86271,
+      "city": "Ankara (Çankaya)"
+    },
+    {
+      "id": "osm:node/10961441482",
+      "name": "Çeşme",
+      "category": "drinking_water",
+      "lat": 39.92794,
+      "lon": 32.86492,
+      "city": "Ankara (Çankaya)"
+    },
+    {
+      "id": "osm:node/13052439002",
+      "name": "İçme Suyu Çeşmesi (Ankara (Çankaya))",
+      "category": "drinking_water",
+      "lat": 39.93021,
+      "lon": 32.83503,
+      "city": "Ankara (Çankaya)"
+    },
+    {
+      "id": "osm:node/14017848880",
+      "name": "İçme Suyu Çeşmesi (Ankara (Çankaya))",
+      "category": "drinking_water",
+      "lat": 39.9413,
+      "lon": 32.85402,
+      "city": "Ankara (Çankaya)"
+    },
+    {
+      "id": "osm:node/11901199978",
+      "name": "İçme Suyu Çeşmesi (Ankara (Çankaya))",
+      "category": "drinking_water",
+      "lat": 39.94305,
+      "lon": 32.85844,
+      "city": "Ankara (Çankaya)"
+    },
+    {
+      "id": "osm:node/13052445702",
+      "name": "İçme Suyu Çeşmesi (Ankara (Çankaya))",
+      "category": "drinking_water",
+      "lat": 39.94482,
+      "lon": 32.85823,
+      "city": "Ankara (Çankaya)"
+    },
+    {
+      "id": "osm:node/13121525831",
+      "name": "Acil Toplanma Alanı / Sığınak (Ankara (Çankaya))",
+      "category": "shelter",
+      "lat": 39.91698,
+      "lon": 32.82984,
+      "city": "Ankara (Çankaya)"
+    },
+    {
+      "id": "osm:node/13121551066",
+      "name": "Acil Toplanma Alanı / Sığınak (Ankara (Çankaya))",
+      "category": "shelter",
+      "lat": 39.91701,
+      "lon": 32.82979,
+      "city": "Ankara (Çankaya)"
+    },
+    {
+      "id": "osm:node/13121549119",
+      "name": "Acil Toplanma Alanı / Sığınak (Ankara (Çankaya))",
+      "category": "shelter",
+      "lat": 39.91714,
+      "lon": 32.82964,
+      "city": "Ankara (Çankaya)"
+    },
+    {
+      "id": "osm:node/12536075004",
+      "name": "Acil Toplanma Alanı / Sığınak (Ankara (Çankaya))",
+      "category": "shelter",
+      "lat": 39.91779,
+      "lon": 32.82257,
+      "city": "Ankara (Çankaya)"
+    },
+    {
+      "id": "osm:node/12536075003",
+      "name": "Acil Toplanma Alanı / Sığınak (Ankara (Çankaya))",
+      "category": "shelter",
+      "lat": 39.91814,
+      "lon": 32.82234,
+      "city": "Ankara (Çankaya)"
+    },
+    {
+      "id": "osm:node/13534266455",
+      "name": "Acil Toplanma Alanı / Sığınak (Ankara (Çankaya))",
+      "category": "shelter",
+      "lat": 39.91873,
+      "lon": 32.82069,
+      "city": "Ankara (Çankaya)"
+    },
+    {
+      "id": "osm:node/14273374329",
+      "name": "Acil Toplanma Alanı / Sığınak (Ankara (Çankaya))",
+      "category": "shelter",
+      "lat": 39.8872,
+      "lon": 32.85755,
+      "city": "Ankara (Çankaya)"
+    },
+    {
+      "id": "osm:node/6508749731",
+      "name": "Acil Toplanma Alanı / Sığınak (Ankara (Çankaya))",
+      "category": "shelter",
+      "lat": 39.90349,
+      "lon": 32.80827,
+      "city": "Ankara (Çankaya)"
+    },
+    {
+      "id": "osm:node/8138461845",
+      "name": "Özel Avusturya Sen Jorj Hastanesi",
+      "category": "hospital",
+      "lat": 41.02429,
+      "lon": 28.97431,
+      "city": "İstanbul",
+      "address": "Felek Sokağı No:12/A, Bereketzade Mahallesi, Beyoğlu"
+    },
+    {
+      "id": "osm:node/4842613051",
+      "name": "Beyoğlu Göz Hastanesi",
+      "category": "hospital",
+      "lat": 41.02457,
+      "lon": 28.9742,
+      "city": "İstanbul"
+    },
+    {
+      "id": "osm:node/4926916937",
+      "name": "Beyoglu",
+      "category": "hospital",
+      "lat": 41.03145,
+      "lon": 28.97491,
+      "city": "İstanbul"
+    },
+    {
+      "id": "osm:node/3282963282",
+      "name": "Kasım Paşa Eski Deniz Hastanesi",
+      "category": "hospital",
+      "lat": 41.03278,
+      "lon": 28.96402,
+      "city": "İstanbul"
+    },
+    {
+      "id": "osm:node/5081274091",
+      "name": "Özel Fatih Hastanesi",
+      "category": "hospital",
+      "lat": 41.01568,
+      "lon": 28.95077,
+      "city": "İstanbul",
+      "address": "Kıztaşı Caddesi, Fatih"
+    },
+    {
+      "id": "osm:node/14232424535",
+      "name": "Biruni Hastanesi",
+      "category": "hospital",
+      "lat": 41.01489,
+      "lon": 28.95087,
+      "city": "İstanbul"
+    },
+    {
+      "id": "osm:node/5113599515",
+      "name": "istanbul Eğitim ve Araştırma Hastanesi Poliklinikleri",
+      "category": "hospital",
+      "lat": 41.00925,
+      "lon": 28.9458,
+      "city": "İstanbul",
+      "address": "Doktor Adnan Adıvar Caddesi, Fatih"
+    },
+    {
+      "id": "osm:node/5113599727",
+      "name": "İstanbul Üniversitesi Kardiyoloji enistitusu",
+      "category": "hospital",
+      "lat": 41.00915,
+      "lon": 28.94324,
+      "city": "İstanbul",
+      "address": "Haseki Caddesi, Fatih"
+    },
+    {
+      "id": "osm:node/4286601011",
+      "name": "Merkez Eczanesi",
+      "category": "pharmacy",
+      "lat": 41.00893,
+      "lon": 28.95271,
+      "city": "İstanbul"
+    },
+    {
+      "id": "osm:node/5112834089",
+      "name": "Aksaray Merkez Eczanesi",
+      "category": "pharmacy",
+      "lat": 41.00895,
+      "lon": 28.95266,
+      "city": "İstanbul",
+      "address": "Teceddüt sokağı No:7, Aksaray, Fatih"
+    },
+    {
+      "id": "osm:node/4828993443",
+      "name": "Nurtane Eczanesi",
+      "category": "pharmacy",
+      "lat": 41.0083,
+      "lon": 28.95298,
+      "city": "İstanbul",
+      "address": "İnkılap Caddesi No:4/A, Aksaray, Fatih"
+    },
+    {
+      "id": "osm:node/14141822667",
+      "name": "Ecva Eczanesi",
+      "category": "pharmacy",
+      "lat": 41.00896,
+      "lon": 28.95206,
+      "city": "İstanbul",
+      "address": "Teceddüt Sokağı No:29/1, Aksaray"
+    },
+    {
+      "id": "osm:node/4828993438",
+      "name": "Miray Eczanesi",
+      "category": "pharmacy",
+      "lat": 41.011,
+      "lon": 28.95061,
+      "city": "İstanbul",
+      "address": "İmam Murat Sokak No:2/A, İskenderpaşa, Fatih"
+    },
+    {
+      "id": "osm:node/4828993444",
+      "name": "Yenikapı Sarim Eczanesi",
+      "category": "pharmacy",
+      "lat": 41.00697,
+      "lon": 28.95298,
+      "city": "İstanbul"
+    },
+    {
+      "id": "osm:node/5112834058",
+      "name": "Güler eczanesi",
+      "category": "pharmacy",
+      "lat": 41.00815,
+      "lon": 28.95199,
+      "city": "İstanbul",
+      "address": "İnkilap caddesi, Fatih"
+    },
+    {
+      "id": "osm:node/4828993442",
+      "name": "Güler Eczanesi",
+      "category": "pharmacy",
+      "lat": 41.00815,
+      "lon": 28.95199,
+      "city": "İstanbul"
+    },
+    {
+      "id": "osm:node/14437063620",
+      "name": "İBB Sarayburnu Parkı",
+      "category": "park",
+      "lat": 41.01668,
+      "lon": 28.98634,
+      "city": "İstanbul"
+    },
+    {
+      "id": "osm:node/8735018410",
+      "name": "Mehmet Akif Ersoy Parkı",
+      "category": "park",
+      "lat": 41.00777,
+      "lon": 28.97545,
+      "city": "İstanbul"
+    },
+    {
+      "id": "osm:node/11839408844",
+      "name": "the site",
+      "category": "park",
+      "lat": 41.03181,
+      "lon": 28.97435,
+      "city": "İstanbul"
+    },
+    {
+      "id": "osm:node/13530207351",
+      "name": "Hoca Ahmet Yesevi Parkı",
+      "category": "park",
+      "lat": 41.00286,
+      "lon": 28.97139,
+      "city": "İstanbul"
+    },
+    {
+      "id": "osm:node/8145881589",
+      "name": "Harem-Üsküdar Arası Sahil Parkları",
+      "category": "park",
+      "lat": 41.02,
+      "lon": 29.00769,
+      "city": "İstanbul"
+    },
+    {
+      "id": "osm:node/10127887983",
+      "name": "Keyci Hatun Parkı",
+      "category": "park",
+      "lat": 41.00775,
+      "lon": 28.94282,
+      "city": "İstanbul"
+    },
+    {
+      "id": "osm:way/440300607",
+      "name": "Yenikapı Şehir Parkı",
+      "category": "park",
+      "lat": 40.99911,
+      "lon": 28.94578,
+      "city": "İstanbul"
+    },
+    {
+      "id": "osm:node/5112749750",
+      "name": "Tekfur Sarayı Parkı",
+      "category": "park",
+      "lat": 41.03345,
+      "lon": 28.94034,
+      "city": "İstanbul",
+      "address": "Hekim Çelebi Ar., Fatih"
+    },
+    {
+      "id": "osm:node/9161145426",
+      "name": "Fatih Merkez Kütüphanesi",
+      "category": "library",
+      "lat": 41.01756,
+      "lon": 28.94036,
+      "city": "İstanbul",
+      "address": "Akşemsettin Mah., Fatih"
+    },
+    {
+      "id": "osm:node/10206857392",
+      "name": "İBB Ahmet Kabaklı Kütüphanesi",
+      "category": "library",
+      "lat": 41.01961,
+      "lon": 28.93987,
+      "city": "İstanbul",
+      "address": "Akşemsettin Caddesi No:66/3, Hırka-i Şerif Mahallesi, Fatih"
+    },
+    {
+      "id": "osm:node/5106132754",
+      "name": "Nobel Tıp Kitabevleri",
+      "category": "library",
+      "lat": 41.01452,
+      "lon": 28.93428,
+      "city": "İstanbul",
+      "address": "Turgut Özal Millet Caddesi, Fatih"
+    },
+    {
+      "id": "osm:node/5088190916",
+      "name": "Merih Matbaacılık",
+      "category": "library",
+      "lat": 41.00347,
+      "lon": 28.93646,
+      "city": "İstanbul",
+      "address": "Etyemez Tekkesi Sokak, Fatih"
+    },
+    {
+      "id": "osm:node/5109654707",
+      "name": "Istanbul Tıp Kitabevi",
+      "category": "library",
+      "lat": 41.01565,
+      "lon": 28.93164,
+      "city": "İstanbul",
+      "address": "Börekçi Veli Sokağı, Fatih"
+    },
+    {
+      "id": "osm:node/5106134545",
+      "name": "Gezgin Kırtasiye",
+      "category": "library",
+      "lat": 41.01556,
+      "lon": 28.92717,
+      "city": "İstanbul",
+      "address": "Onbaşı Sokağı, Fatih"
+    },
+    {
+      "id": "osm:node/7925217807",
+      "name": "Fatih Belediyesi Topkapı Kütüphanesi",
+      "category": "library",
+      "lat": 41.01964,
+      "lon": 28.92531,
+      "city": "İstanbul"
+    },
+    {
+      "id": "osm:node/5112723914",
+      "name": "Kerimoğlu Kurtasiye",
+      "category": "library",
+      "lat": 41.00166,
+      "lon": 28.92981,
+      "city": "İstanbul",
+      "address": "Hacı Kadın Caddesi, Fatih"
+    },
+    {
+      "id": "osm:node/5244809905",
+      "name": "mytopuk",
+      "category": "mall",
+      "lat": 41.00797,
+      "lon": 28.9665,
+      "city": "İstanbul",
+      "address": "Yahya Paşa Sokak, Fatih"
+    },
+    {
+      "id": "osm:node/5244809907",
+      "name": "Sözen Center",
+      "category": "mall",
+      "lat": 41.00795,
+      "lon": 28.96599,
+      "city": "İstanbul",
+      "address": "Yahya Paşa Sokak, Fatih"
+    },
+    {
+      "id": "osm:node/5244810633",
+      "name": "Kent Center",
+      "category": "mall",
+      "lat": 41.0072,
+      "lon": 28.96671,
+      "city": "İstanbul",
+      "address": "Gedik Paşa Caddesi, Fatih"
+    },
+    {
+      "id": "osm:node/5115505421",
+      "name": "Babaman Center",
+      "category": "mall",
+      "lat": 41.00899,
+      "lon": 28.95649,
+      "city": "İstanbul",
+      "address": "Laleli Caddesi, Fatih"
+    },
+    {
+      "id": "osm:node/5113128021",
+      "name": "Kalvi Center",
+      "category": "mall",
+      "lat": 41.00799,
+      "lon": 28.95604,
+      "city": "İstanbul",
+      "address": "Laleli Caddesi, Fatih"
+    },
+    {
+      "id": "osm:node/5130434852",
+      "name": "Hakan Bazaar",
+      "category": "mall",
+      "lat": 41.00719,
+      "lon": 28.95583,
+      "city": "İstanbul",
+      "address": "Hayriye Tüccarı Caddesi, Fatih"
+    },
+    {
+      "id": "osm:node/5130434261",
+      "name": "İstanbul Bazaar",
+      "category": "mall",
+      "lat": 41.0089,
+      "lon": 28.95385,
+      "city": "İstanbul",
+      "address": "Saitefendi Sokağı, Fatih"
+    },
+    {
+      "id": "osm:node/5115505467",
+      "name": "Aksa İş Merkez",
+      "category": "mall",
+      "lat": 41.00819,
+      "lon": 28.95404,
+      "city": "İstanbul",
+      "address": "Mesihpaşa Caddesi, Fatih"
+    },
+    {
+      "id": "osm:node/12919310506",
+      "name": "İçme Suyu Çeşmesi (İstanbul)",
+      "category": "drinking_water",
+      "lat": 41.01513,
+      "lon": 28.9637,
+      "city": "İstanbul"
+    },
+    {
+      "id": "osm:node/12919297052",
+      "name": "İçme Suyu Çeşmesi (İstanbul)",
+      "category": "drinking_water",
+      "lat": 41.01377,
+      "lon": 28.96259,
+      "city": "İstanbul"
+    },
+    {
+      "id": "osm:node/2369445538",
+      "name": "İçme Suyu Çeşmesi (İstanbul)",
+      "category": "drinking_water",
+      "lat": 41.01343,
+      "lon": 28.96125,
+      "city": "İstanbul"
+    },
+    {
+      "id": "osm:node/12919296456",
+      "name": "İçme Suyu Çeşmesi (İstanbul)",
+      "category": "drinking_water",
+      "lat": 41.00445,
+      "lon": 28.96673,
+      "city": "İstanbul"
+    },
+    {
+      "id": "osm:node/12007229469",
+      "name": "İçme Suyu Çeşmesi (İstanbul)",
+      "category": "drinking_water",
+      "lat": 41.0152,
+      "lon": 28.95397,
+      "city": "İstanbul"
+    },
+    {
+      "id": "osm:node/11182615181",
+      "name": "İçme Suyu Çeşmesi (İstanbul)",
+      "category": "drinking_water",
+      "lat": 41.00394,
+      "lon": 28.96059,
+      "city": "İstanbul"
+    },
+    {
+      "id": "osm:node/13972081216",
+      "name": "İçme Suyu Çeşmesi (İstanbul)",
+      "category": "drinking_water",
+      "lat": 41.00903,
+      "lon": 28.94362,
+      "city": "İstanbul"
+    },
+    {
+      "id": "osm:node/13972038997",
+      "name": "İçme Suyu Çeşmesi (İstanbul)",
+      "category": "drinking_water",
+      "lat": 41.00874,
+      "lon": 28.94141,
+      "city": "İstanbul"
+    },
+    {
+      "id": "osm:node/12723110418",
+      "name": "Acil Toplanma Alanı / Sığınak (İstanbul)",
+      "category": "shelter",
+      "lat": 41.00747,
+      "lon": 28.92298,
+      "city": "İstanbul"
+    },
+    {
+      "id": "osm:node/12723110417",
+      "name": "Acil Toplanma Alanı / Sığınak (İstanbul)",
+      "category": "shelter",
+      "lat": 41.00749,
+      "lon": 28.92289,
+      "city": "İstanbul"
+    },
+    {
+      "id": "osm:node/12723110420",
+      "name": "Acil Toplanma Alanı / Sığınak (İstanbul)",
+      "category": "shelter",
+      "lat": 41.00725,
+      "lon": 28.92286,
+      "city": "İstanbul"
+    },
+    {
+      "id": "osm:node/12723110419",
+      "name": "Acil Toplanma Alanı / Sığınak (İstanbul)",
+      "category": "shelter",
+      "lat": 41.00727,
+      "lon": 28.92277,
+      "city": "İstanbul"
+    },
+    {
+      "id": "osm:node/12723110430",
+      "name": "Acil Toplanma Alanı / Sığınak (İstanbul)",
+      "category": "shelter",
+      "lat": 41.007,
+      "lon": 28.92273,
+      "city": "İstanbul"
+    },
+    {
+      "id": "osm:node/12723110424",
+      "name": "Acil Toplanma Alanı / Sığınak (İstanbul)",
+      "category": "shelter",
+      "lat": 41.00738,
+      "lon": 28.92258,
+      "city": "İstanbul"
+    },
+    {
+      "id": "osm:node/12723110421",
+      "name": "Acil Toplanma Alanı / Sığınak (İstanbul)",
+      "category": "shelter",
+      "lat": 41.00727,
+      "lon": 28.92254,
+      "city": "İstanbul"
+    },
+    {
+      "id": "osm:node/12723110429",
+      "name": "Acil Toplanma Alanı / Sığınak (İstanbul)",
+      "category": "shelter",
+      "lat": 41.00703,
+      "lon": 28.92262,
+      "city": "İstanbul"
+    },
+    {
+      "id": "osm:way/542205536",
+      "name": "Medicana Kadıköy",
+      "category": "hospital",
+      "lat": 40.98532,
+      "lon": 29.03817,
+      "city": "İstanbul (Kadıköy)",
+      "address": "Recep Peker Caddesi No:11, Zühtüpaşa Mah., Kadıköy"
+    },
+    {
+      "id": "osm:way/148460526",
+      "name": "SBÜ Sultan Abdülhamid Han Eğitim ve Araştırma Hastanesi",
+      "category": "hospital",
+      "lat": 41.0011,
+      "lon": 29.02071,
+      "city": "İstanbul (Kadıköy)"
+    },
+    {
+      "id": "osm:node/7468612173",
+      "name": "Hasanpaşa Aile Sağlığı Merkezi",
+      "category": "hospital",
+      "lat": 40.9974,
+      "lon": 29.04286,
+      "city": "İstanbul (Kadıköy)",
+      "address": "Uhuvvet Sokak No:2, Hasanpaşa Mahallesi, Kadiköy"
+    },
+    {
+      "id": "osm:way/235463554",
+      "name": "Florence Nightingale Hastanesi",
+      "category": "hospital",
+      "lat": 40.98163,
+      "lon": 29.04171,
+      "city": "İstanbul (Kadıköy)",
+      "address": "Bağdat Caddesi No:63, Feneryolu Mahallesi, Kadıköy"
+    },
+    {
+      "id": "osm:way/1096352283",
+      "name": "Kadıköy Florence Nightingale Tıp Merkezi",
+      "category": "hospital",
+      "lat": 40.98099,
+      "lon": 29.04241,
+      "city": "İstanbul (Kadıköy)",
+      "address": "Bağdat Caddesi No:69, Feneryolu Mahallesi, Kadıköy"
+    },
+    {
+      "id": "osm:node/6069332186",
+      "name": "Haydarpaşa Numune Eğitim ve Araştırma Hastanesi Tıbbiye Binası",
+      "category": "hospital",
+      "lat": 41.00435,
+      "lon": 29.02575,
+      "city": "İstanbul (Kadıköy)"
+    },
+    {
+      "id": "osm:node/6669804333",
+      "name": "Haydarpaşa Numune Hastanesi",
+      "category": "hospital",
+      "lat": 41.00445,
+      "lon": 29.02276,
+      "city": "İstanbul (Kadıköy)"
+    },
+    {
+      "id": "osm:node/14159204696",
+      "name": "T.C. Sağlık Bakanlığı Fenerbahçe Aile Sağlığı Merkezi",
+      "category": "hospital",
+      "lat": 40.97243,
+      "lon": 29.04057,
+      "city": "İstanbul (Kadıköy)"
+    },
+    {
+      "id": "osm:node/9263249117",
+      "name": "Birsu Eczanesi",
+      "category": "pharmacy",
+      "lat": 40.98751,
+      "lon": 29.02531,
+      "city": "İstanbul (Kadıköy)",
+      "address": "Moda Caddesi No:50/B, Caferağa, Kadıköy"
+    },
+    {
+      "id": "osm:node/6525503129",
+      "name": "Moda Eczanesi",
+      "category": "pharmacy",
+      "lat": 40.98573,
+      "lon": 29.02533,
+      "city": "İstanbul (Kadıköy)",
+      "address": "Moda Caddesi No:83/B, Caferağa, Kadıköy"
+    },
+    {
+      "id": "osm:node/4952006524",
+      "name": "Kaptan Eczanesi",
+      "category": "pharmacy",
+      "lat": 40.98567,
+      "lon": 29.02546,
+      "city": "İstanbul (Kadıköy)",
+      "address": "Ressam Şeref Akdik Sokağı No:3/A, Caferağa, Kadıköy"
+    },
+    {
+      "id": "osm:node/4952006523",
+      "name": "Trend Eczanesi",
+      "category": "pharmacy",
+      "lat": 40.98569,
+      "lon": 29.02504,
+      "city": "İstanbul (Kadıköy)",
+      "address": "Moda Caddesi No:92/B, Caferağa, Kadıköy"
+    },
+    {
+      "id": "osm:node/4952006721",
+      "name": "Ertem Eczanesi",
+      "category": "pharmacy",
+      "lat": 40.98481,
+      "lon": 29.02457,
+      "city": "İstanbul (Kadıköy)",
+      "address": "Moda Caddesi No:112/B, Caferağa, Kadıköy"
+    },
+    {
+      "id": "osm:node/4952006522",
+      "name": "Birol Eczanesi",
+      "category": "pharmacy",
+      "lat": 40.98427,
+      "lon": 29.02443,
+      "city": "İstanbul (Kadıköy)",
+      "address": "Moda Caddesi No:113/A, Caferağa, Kadıköy"
+    },
+    {
+      "id": "osm:node/4952006621",
+      "name": "Moda Zırhlıoğlu Eczanesi",
+      "category": "pharmacy",
+      "lat": 40.98412,
+      "lon": 29.02434,
+      "city": "İstanbul (Kadıköy)",
+      "address": "Moda Caddesi No:115/A, Caferağa, Kadıköy"
+    },
+    {
+      "id": "osm:node/4952006422",
+      "name": "Moda Sahil Eczanesi",
+      "category": "pharmacy",
+      "lat": 40.98128,
+      "lon": 29.02273,
+      "city": "İstanbul (Kadıköy)",
+      "address": "Ferit Tek Sokağı No:60/C, Caferağa, Kadıköy"
+    },
+    {
+      "id": "osm:way/478454051",
+      "name": "Mehmet Ayvalıtaş Parkı",
+      "category": "park",
+      "lat": 40.98451,
+      "lon": 29.02727,
+      "city": "İstanbul (Kadıköy)"
+    },
+    {
+      "id": "osm:way/66320567",
+      "name": "Yoğurtçu Parkı",
+      "category": "park",
+      "lat": 40.98529,
+      "lon": 29.03371,
+      "city": "İstanbul (Kadıköy)"
+    },
+    {
+      "id": "osm:way/900043245",
+      "name": "23 nisan çocuk parkı",
+      "category": "park",
+      "lat": 40.98909,
+      "lon": 29.03851,
+      "city": "İstanbul (Kadıköy)"
+    },
+    {
+      "id": "osm:way/743549129",
+      "name": "Moda İnceburun Parkı",
+      "category": "park",
+      "lat": 40.98692,
+      "lon": 29.01928,
+      "city": "İstanbul (Kadıköy)"
+    },
+    {
+      "id": "osm:way/1462853435",
+      "name": "Kurbağalıdere Parkı",
+      "category": "park",
+      "lat": 40.98199,
+      "lon": 29.03242,
+      "city": "İstanbul (Kadıköy)"
+    },
+    {
+      "id": "osm:way/66320564",
+      "name": "Moda Sahil Parkı",
+      "category": "park",
+      "lat": 40.9802,
+      "lon": 29.02808,
+      "city": "İstanbul (Kadıköy)"
+    },
+    {
+      "id": "osm:way/583794968",
+      "name": "Moda Sahil Park",
+      "category": "park",
+      "lat": 40.98084,
+      "lon": 29.02198,
+      "city": "İstanbul (Kadıköy)"
+    },
+    {
+      "id": "osm:way/1202390879",
+      "name": "Moda Parkı",
+      "category": "park",
+      "lat": 40.98096,
+      "lon": 29.02129,
+      "city": "İstanbul (Kadıköy)"
+    },
+    {
+      "id": "osm:node/10080605529",
+      "name": "Tarih Edebiyat Sanat Kütüphanesi Ve Kültür Merkezi TESAK",
+      "category": "library",
+      "lat": 40.99072,
+      "lon": 29.02225,
+      "city": "İstanbul (Kadıköy)",
+      "address": "Caferağa Mahallesi, Kadıköy"
+    },
+    {
+      "id": "osm:node/12768414669",
+      "name": "İBB Kadıköy İskele Kütüphanesi",
+      "category": "library",
+      "lat": 40.99177,
+      "lon": 29.02162,
+      "city": "İstanbul (Kadıköy)"
+    },
+    {
+      "id": "osm:way/694653950",
+      "name": "İBB Özgen Berkol Doğan Kütüphanesi",
+      "category": "library",
+      "lat": 40.9841,
+      "lon": 29.03081,
+      "city": "İstanbul (Kadıköy)",
+      "address": "Safa Sokağı No:20, Caferağa Mahallesi, Kadıköy"
+    },
+    {
+      "id": "osm:node/10285753734",
+      "name": "İBB Moda İskelesi Kütüphanesi",
+      "category": "library",
+      "lat": 40.97894,
+      "lon": 29.0251,
+      "city": "İstanbul (Kadıköy)"
+    },
+    {
+      "id": "osm:node/6673797105",
+      "name": "İbrahim Hakkı Konyalı Kütüphanesi",
+      "category": "library",
+      "lat": 41.0098,
+      "lon": 29.01653,
+      "city": "İstanbul (Kadıköy)"
+    },
+    {
+      "id": "osm:node/9272508099",
+      "name": "Haluk Dursun Kütüphanesi",
+      "category": "library",
+      "lat": 41.02051,
+      "lon": 29.02009,
+      "city": "İstanbul (Kadıköy)",
+      "address": "Çavuşdere Caddesi No:35, Mimar Sinan, Üsküdar"
+    },
+    {
+      "id": "osm:node/8520268925",
+      "name": "İstanbul Medeniyet Üniversitesi Ziraat Bankası Kütüphanesi",
+      "category": "library",
+      "lat": 40.99501,
+      "lon": 29.07009,
+      "city": "İstanbul (Kadıköy)"
+    },
+    {
+      "id": "osm:node/1690847728",
+      "name": "Göztepe Soyak Kütüphanesi",
+      "category": "library",
+      "lat": 40.99994,
+      "lon": 29.07241,
+      "city": "İstanbul (Kadıköy)"
+    },
+    {
+      "id": "osm:way/694706435",
+      "name": "Opera Onur Çarşısı",
+      "category": "mall",
+      "lat": 40.98881,
+      "lon": 29.0292,
+      "city": "İstanbul (Kadıköy)"
+    },
+    {
+      "id": "osm:way/694706434",
+      "name": "Hak İş Hanı ve Pasajı",
+      "category": "mall",
+      "lat": 40.98869,
+      "lon": 29.02898,
+      "city": "İstanbul (Kadıköy)",
+      "address": "General Asım Gündüz Caddesi No:19"
+    },
+    {
+      "id": "osm:way/237058787",
+      "name": "Çetinkaya",
+      "category": "mall",
+      "lat": 40.98937,
+      "lon": 29.03173,
+      "city": "İstanbul (Kadıköy)"
+    },
+    {
+      "id": "osm:way/236994816",
+      "name": "Emintaş İş Merkezi",
+      "category": "mall",
+      "lat": 40.99219,
+      "lon": 29.02552,
+      "city": "İstanbul (Kadıköy)",
+      "address": "Başçavuş Sokak No:3, Osmanağa Mah."
+    },
+    {
+      "id": "osm:way/179197293",
+      "name": "Fırat Pasajı",
+      "category": "mall",
+      "lat": 40.99039,
+      "lon": 29.02439,
+      "city": "İstanbul (Kadıköy)",
+      "address": "Mühürdar Caddesi No:20"
+    },
+    {
+      "id": "osm:way/236502542",
+      "name": "Kadıköy Çarşısı",
+      "category": "mall",
+      "lat": 40.99016,
+      "lon": 29.02337,
+      "city": "İstanbul (Kadıköy)"
+    },
+    {
+      "id": "osm:way/451340432",
+      "name": "Yolaç plaza",
+      "category": "mall",
+      "lat": 40.98348,
+      "lon": 29.0396,
+      "city": "İstanbul (Kadıköy)",
+      "address": "Bağdat Caddesi No:32, Zühtüpaşa Mahallesi, Kadıköy"
+    },
+    {
+      "id": "osm:node/13084313243",
+      "name": "Emaar Square AVM",
+      "category": "mall",
+      "lat": 41.0031,
+      "lon": 29.07086,
+      "city": "İstanbul (Kadıköy)"
+    },
+    {
+      "id": "osm:node/14110695749",
+      "name": "İçme Suyu Çeşmesi (İstanbul (Kadıköy))",
+      "category": "drinking_water",
+      "lat": 40.98363,
+      "lon": 29.03326,
+      "city": "İstanbul (Kadıköy)"
+    },
+    {
+      "id": "osm:node/14188870256",
+      "name": "İçme Suyu Çeşmesi (İstanbul (Kadıköy))",
+      "category": "drinking_water",
+      "lat": 41.0122,
+      "lon": 29.01975,
+      "city": "İstanbul (Kadıköy)"
+    },
+    {
+      "id": "osm:node/11978636718",
+      "name": "Kayışdağı Suyu Çeşmesi",
+      "category": "drinking_water",
+      "lat": 40.9803,
+      "lon": 29.07737,
+      "city": "İstanbul (Kadıköy)"
+    },
+    {
+      "id": "osm:node/5478771669",
+      "name": "Nakşıdil Valide Sultan Çeşmesi",
+      "category": "drinking_water",
+      "lat": 41.00616,
+      "lon": 28.98028,
+      "city": "İstanbul (Kadıköy)"
+    },
+    {
+      "id": "osm:way/1088322844",
+      "name": "Acil Toplanma Alanı / Sığınak (İstanbul (Kadıköy))",
+      "category": "shelter",
+      "lat": 40.99209,
+      "lon": 29.03723,
+      "city": "İstanbul (Kadıköy)"
+    },
+    {
+      "id": "osm:way/1088291206",
+      "name": "Acil Toplanma Alanı / Sığınak (İstanbul (Kadıköy))",
+      "category": "shelter",
+      "lat": 40.99176,
+      "lon": 29.03751,
+      "city": "İstanbul (Kadıköy)"
+    },
+    {
+      "id": "osm:way/1020362421",
+      "name": "Acil Toplanma Alanı / Sığınak (İstanbul (Kadıköy))",
+      "category": "shelter",
+      "lat": 40.98658,
+      "lon": 29.05097,
+      "city": "İstanbul (Kadıköy)"
+    },
+    {
+      "id": "osm:node/4192471289",
+      "name": "Acil Toplanma Alanı / Sığınak (İstanbul (Kadıköy))",
+      "category": "shelter",
+      "lat": 41.00804,
+      "lon": 29.03697,
+      "city": "İstanbul (Kadıköy)"
+    },
+    {
+      "id": "osm:way/662162597",
+      "name": "Acil Toplanma Alanı / Sığınak (İstanbul (Kadıköy))",
+      "category": "shelter",
+      "lat": 41.01322,
+      "lon": 29.02086,
+      "city": "İstanbul (Kadıköy)"
+    },
+    {
+      "id": "osm:node/6240631140",
+      "name": "Acil Toplanma Alanı / Sığınak (İstanbul (Kadıköy))",
+      "category": "shelter",
+      "lat": 41.01472,
+      "lon": 29.04992,
+      "city": "İstanbul (Kadıköy)"
+    },
+    {
+      "id": "osm:node/4486328289",
+      "name": "Acil Toplanma Alanı / Sığınak (İstanbul (Kadıköy))",
+      "category": "shelter",
+      "lat": 41.01936,
+      "lon": 29.02037,
+      "city": "İstanbul (Kadıköy)"
+    },
+    {
+      "id": "osm:node/11897557087",
+      "name": "Acil Durum Toplanma Bölgesi",
+      "category": "shelter",
+      "lat": 41.02233,
+      "lon": 29.01682,
+      "city": "İstanbul (Kadıköy)"
+    },
+    {
+      "id": "osm:node/5287381414",
+      "name": "ozel kent",
+      "category": "hospital",
+      "lat": 38.44046,
+      "lon": 27.14327,
+      "city": "İzmir",
+      "address": "1479. Sokak No:hospital"
+    },
+    {
+      "id": "osm:node/2824451871",
+      "name": "Kaşkaloğlu Göz Hastanesi",
+      "category": "hospital",
+      "lat": 38.43202,
+      "lon": 27.14735,
+      "city": "İzmir"
+    },
+    {
+      "id": "osm:way/865968487",
+      "name": "Alsancak Nevvar - Salih İşgören Devlet Hastanesi",
+      "category": "hospital",
+      "lat": 38.43408,
+      "lon": 27.14309,
+      "city": "İzmir",
+      "address": "Ali Çetinkaya Bulvarı No:26, Alsancak, Konak"
+    },
+    {
+      "id": "osm:way/1454956920",
+      "name": "Gazi Hastanesi",
+      "category": "hospital",
+      "lat": 38.42938,
+      "lon": 27.15177,
+      "city": "İzmir",
+      "address": "Nevzat Güzelırmak Sokak No:29"
+    },
+    {
+      "id": "osm:way/703795069",
+      "name": "Medicana İnternational İzmir Hastanesi",
+      "category": "hospital",
+      "lat": 38.42964,
+      "lon": 27.15728,
+      "city": "İzmir"
+    },
+    {
+      "id": "osm:way/868433518",
+      "name": "Özel İzmir Ege Laboratuarı",
+      "category": "hospital",
+      "lat": 38.42527,
+      "lon": 27.14856,
+      "city": "İzmir",
+      "address": "1397. Sokak, Kahramanlar Mahallesi, Konak"
+    },
+    {
+      "id": "osm:way/868433525",
+      "name": "Özel Medical Park İzmir Hastanesi",
+      "category": "hospital",
+      "lat": 38.42501,
+      "lon": 27.14977,
+      "city": "İzmir",
+      "address": "1397. Sokak No:1, Kahramanlar Mahallesi, Konak"
+    },
+    {
+      "id": "osm:way/37372194",
+      "name": "Eşrefpaşa Hastanesi",
+      "category": "hospital",
+      "lat": 38.42428,
+      "lon": 27.16039,
+      "city": "İzmir"
+    },
+    {
+      "id": "osm:node/11436603478",
+      "name": "Özgür Eczanesi",
+      "category": "pharmacy",
+      "lat": 38.42406,
+      "lon": 27.13611,
+      "city": "İzmir"
+    },
+    {
+      "id": "osm:node/11436601380",
+      "name": "Marmara Eczanesi",
+      "category": "pharmacy",
+      "lat": 38.42324,
+      "lon": 27.1375,
+      "city": "İzmir"
+    },
+    {
+      "id": "osm:node/11436601383",
+      "name": "Derin Deniz Eczanesi",
+      "category": "pharmacy",
+      "lat": 38.42565,
+      "lon": 27.13363,
+      "city": "İzmir"
+    },
+    {
+      "id": "osm:node/11436603477",
+      "name": "Beyaz Eczanesi",
+      "category": "pharmacy",
+      "lat": 38.42277,
+      "lon": 27.13744,
+      "city": "İzmir"
+    },
+    {
+      "id": "osm:node/11436601372",
+      "name": "Küçük Ozan Eczanesi",
+      "category": "pharmacy",
+      "lat": 38.41909,
+      "lon": 27.15669,
+      "city": "İzmir"
+    },
+    {
+      "id": "osm:node/11436601381",
+      "name": "Elif Eczanesi",
+      "category": "pharmacy",
+      "lat": 38.42102,
+      "lon": 27.13695,
+      "city": "İzmir"
+    },
+    {
+      "id": "osm:node/9981849802",
+      "name": "Yeni Gülemre Eczanesi",
+      "category": "pharmacy",
+      "lat": 38.4235,
+      "lon": 27.1323,
+      "city": "İzmir"
+    },
+    {
+      "id": "osm:node/11436603479",
+      "name": "Yenişehir Eczanesi",
+      "category": "pharmacy",
+      "lat": 38.42263,
+      "lon": 27.13336,
+      "city": "İzmir"
+    },
+    {
+      "id": "osm:way/527635721",
+      "name": "Asteğmen Besim Bey Parkı",
+      "category": "park",
+      "lat": 38.43995,
+      "lon": 27.14768,
+      "city": "İzmir"
+    },
+    {
+      "id": "osm:way/1557908258",
+      "name": "Mahmut Esat Parkı",
+      "category": "park",
+      "lat": 38.43668,
+      "lon": 27.14684,
+      "city": "İzmir"
+    },
+    {
+      "id": "osm:way/528135427",
+      "name": "Kıbrıs Şehitleri Parkı",
+      "category": "park",
+      "lat": 38.43862,
+      "lon": 27.14333,
+      "city": "İzmir"
+    },
+    {
+      "id": "osm:way/1116368165",
+      "name": "Şht. Teğ. Ali Kamil Özdemir Parkı",
+      "category": "park",
+      "lat": 38.43241,
+      "lon": 27.15018,
+      "city": "İzmir"
+    },
+    {
+      "id": "osm:way/1557908295",
+      "name": "Turan Güneş Parkı",
+      "category": "park",
+      "lat": 38.43436,
+      "lon": 27.14235,
+      "city": "İzmir",
+      "address": "Talatpaşa Bulvarı, Kültür Mahallesi"
+    },
+    {
+      "id": "osm:way/1424056266",
+      "name": "Gazeteci Hasan Süleyman Alasya Parkı",
+      "category": "park",
+      "lat": 38.43014,
+      "lon": 27.15211,
+      "city": "İzmir"
+    },
+    {
+      "id": "osm:way/93204922",
+      "name": "Kordonboyu",
+      "category": "park",
+      "lat": 38.43635,
+      "lon": 27.13899,
+      "city": "İzmir"
+    },
+    {
+      "id": "osm:way/555908291",
+      "name": "Kültürpark",
+      "category": "park",
+      "lat": 38.42784,
+      "lon": 27.14548,
+      "city": "İzmir",
+      "address": "Mimar Sinan"
+    },
+    {
+      "id": "osm:node/8157548911",
+      "name": "İzmir Kent Kütüphanesi",
+      "category": "library",
+      "lat": 38.43805,
+      "lon": 27.14733,
+      "city": "İzmir"
+    },
+    {
+      "id": "osm:way/866443930",
+      "name": "İlber Ortaylı Kütüphanesi",
+      "category": "library",
+      "lat": 38.42869,
+      "lon": 27.14391,
+      "city": "İzmir"
+    },
+    {
+      "id": "osm:way/865765270",
+      "name": "Hasan Âli Yücel Kütüphanesi",
+      "category": "library",
+      "lat": 38.42749,
+      "lon": 27.14262,
+      "city": "İzmir",
+      "address": "Mimar Sinan Mahallesi, Konak"
+    },
+    {
+      "id": "osm:node/14073045828",
+      "name": "Bornova Belediyesi Zerrin Gençtürk Ek Hizmet Binası ve Şehircilik Kütüphanesi",
+      "category": "library",
+      "lat": 38.43572,
+      "lon": 27.18106,
+      "city": "İzmir"
+    },
+    {
+      "id": "osm:node/8440636436",
+      "name": "İzmir Millî Kütüphane",
+      "category": "library",
+      "lat": 38.41636,
+      "lon": 27.12943,
+      "city": "İzmir",
+      "address": "Konak"
+    },
+    {
+      "id": "osm:way/1423063072",
+      "name": "Bergama Vapuru",
+      "category": "library",
+      "lat": 38.41849,
+      "lon": 27.12546,
+      "city": "İzmir"
+    },
+    {
+      "id": "osm:node/6356583062",
+      "name": "Adalet Mahallesi Kütüphanesi",
+      "category": "library",
+      "lat": 38.45654,
+      "lon": 27.17953,
+      "city": "İzmir"
+    },
+    {
+      "id": "osm:way/1064934236",
+      "name": "İzmir Atatürk İl Halk Kütüphanesi",
+      "category": "library",
+      "lat": 38.41457,
+      "lon": 27.12492,
+      "city": "İzmir",
+      "address": "Mithatpaşa Caddesi No:45, Yeşiltepe Mahallesi"
+    },
+    {
+      "id": "osm:node/5287380922",
+      "name": "Mektup",
+      "category": "mall",
+      "lat": 38.43916,
+      "lon": 27.14371,
+      "city": "İzmir"
+    },
+    {
+      "id": "osm:way/25524337",
+      "name": "Pirinç Center",
+      "category": "mall",
+      "lat": 38.42128,
+      "lon": 27.13168,
+      "city": "İzmir",
+      "address": "860. Sokak No:14A, Konak"
+    },
+    {
+      "id": "osm:way/1360403892",
+      "name": "Konak Pier",
+      "category": "mall",
+      "lat": 38.42287,
+      "lon": 27.12921,
+      "city": "İzmir",
+      "address": "Atatürk Caddesi No:19, Konak"
+    },
+    {
+      "id": "osm:node/8090774071",
+      "name": "Yurtsever İşhanı",
+      "category": "mall",
+      "lat": 38.41885,
+      "lon": 27.13132,
+      "city": "İzmir",
+      "address": "866. Sokak, Konak"
+    },
+    {
+      "id": "osm:way/859049564",
+      "name": "İzmirPARK AVM",
+      "category": "mall",
+      "lat": 38.40343,
+      "lon": 27.12872,
+      "city": "İzmir"
+    },
+    {
+      "id": "osm:node/10132462818",
+      "name": "İçme Suyu Çeşmesi (İzmir)",
+      "category": "drinking_water",
+      "lat": 38.42774,
+      "lon": 27.14198,
+      "city": "İzmir"
+    },
+    {
+      "id": "osm:node/13103370746",
+      "name": "İçme Suyu Çeşmesi (İzmir)",
+      "category": "drinking_water",
+      "lat": 38.42047,
+      "lon": 27.13788,
+      "city": "İzmir"
+    },
+    {
+      "id": "osm:way/1123420747",
+      "name": "Acil Toplanma Alanı / Sığınak (İzmir)",
+      "category": "shelter",
+      "lat": 38.4638,
+      "lon": 27.17306,
+      "city": "İzmir"
+    },
+    {
+      "id": "osm:node/12810978076",
+      "name": "Karşıyaka Belediyesi",
+      "category": "shelter",
+      "lat": 38.45963,
+      "lon": 27.1144,
+      "city": "İzmir"
+    },
+    {
+      "id": "osm:way/368282383",
+      "name": "Antalya Atatürk Devlet Hastanesi",
+      "category": "hospital",
+      "lat": 36.89824,
+      "lon": 30.69181,
+      "city": "Antalya"
+    },
+    {
+      "id": "osm:way/659893759",
+      "name": "Opera Yaşam Hastanesi",
+      "category": "hospital",
+      "lat": 36.90174,
+      "lon": 30.69874,
+      "city": "Antalya",
+      "address": "Muratpaşa"
+    },
+    {
+      "id": "osm:way/660437601",
+      "name": "Medstar Antalya Hastanesi",
+      "category": "hospital",
+      "lat": 36.89413,
+      "lon": 30.68486,
+      "city": "Antalya",
+      "address": "Muratpaşa"
+    },
+    {
+      "id": "osm:way/321804048",
+      "name": "Antalya Eğitim Ve Araştırma Hastanesi",
+      "category": "hospital",
+      "lat": 36.89017,
+      "lon": 30.67789,
+      "city": "Antalya",
+      "address": "Kazım Karabekir Caddesi, Muratpaşa"
+    },
+    {
+      "id": "osm:way/368453329",
+      "name": "Özel Antalya Anadolu Hastanesi",
+      "category": "hospital",
+      "lat": 36.88707,
+      "lon": 30.71895,
+      "city": "Antalya",
+      "address": "1352. Sokak No:No: 8"
+    },
+    {
+      "id": "osm:node/8878549158",
+      "name": "Çallı Meydan Tıp Merkezi",
+      "category": "hospital",
+      "lat": 36.90696,
+      "lon": 30.68637,
+      "city": "Antalya"
+    },
+    {
+      "id": "osm:way/1185677148",
+      "name": "Atatürk Devlet Hastanesi Semt Polikliniği",
+      "category": "hospital",
+      "lat": 36.89546,
+      "lon": 30.72461,
+      "city": "Antalya"
+    },
+    {
+      "id": "osm:way/659849318",
+      "name": "ASV Yaşam Hastanesi",
+      "category": "hospital",
+      "lat": 36.8993,
+      "lon": 30.72456,
+      "city": "Antalya",
+      "address": "1115. Sokak No:4, Gebizli Mahallesi, Muratpaşa"
+    },
+    {
+      "id": "osm:node/12404566005",
+      "name": "Avdanlıoğlu Eczanesi",
+      "category": "pharmacy",
+      "lat": 36.886,
+      "lon": 30.69574,
+      "city": "Antalya"
+    },
+    {
+      "id": "osm:node/12404574103",
+      "name": "Şifa Eczanesi",
+      "category": "pharmacy",
+      "lat": 36.88577,
+      "lon": 30.69676,
+      "city": "Antalya"
+    },
+    {
+      "id": "osm:node/12404574102",
+      "name": "Doğuş Eczanesi",
+      "category": "pharmacy",
+      "lat": 36.88567,
+      "lon": 30.69668,
+      "city": "Antalya"
+    },
+    {
+      "id": "osm:node/12404566002",
+      "name": "Uçan Eczanesi",
+      "category": "pharmacy",
+      "lat": 36.88671,
+      "lon": 30.68937,
+      "city": "Antalya"
+    },
+    {
+      "id": "osm:node/6078917885",
+      "name": "Kaycan Eczanesi",
+      "category": "pharmacy",
+      "lat": 36.88625,
+      "lon": 30.68718,
+      "city": "Antalya"
+    },
+    {
+      "id": "osm:node/3721101706",
+      "name": "Nokta Eczanesi",
+      "category": "pharmacy",
+      "lat": 36.89205,
+      "lon": 30.68023,
+      "city": "Antalya",
+      "address": "Kazım Karabekir Caddesi"
+    },
+    {
+      "id": "osm:node/3285822689",
+      "name": "Yeni Nil Eczanesi",
+      "category": "pharmacy",
+      "lat": 36.89062,
+      "lon": 30.6801,
+      "city": "Antalya",
+      "address": "Eğitim Araştırma Hastanesi Karşısı"
+    },
+    {
+      "id": "osm:node/3285822690",
+      "name": "Yeni Elmalı Eczanesi",
+      "category": "pharmacy",
+      "lat": 36.89053,
+      "lon": 30.6801,
+      "city": "Antalya",
+      "address": "Eğitim Araştırma Hastanesi Acil Karşısı"
+    },
+    {
+      "id": "osm:way/220938561",
+      "name": "Beşşehitler Parkı",
+      "category": "park",
+      "lat": 36.89421,
+      "lon": 30.69413,
+      "city": "Antalya"
+    },
+    {
+      "id": "osm:node/8073409395",
+      "name": "Yavuz Özcan Parkı",
+      "category": "park",
+      "lat": 36.88537,
+      "lon": 30.69708,
+      "city": "Antalya"
+    },
+    {
+      "id": "osm:way/159082501",
+      "name": "Antalya Eczacı Odası Tıbbi Bitkiler Bahçesi",
+      "category": "park",
+      "lat": 36.88499,
+      "lon": 30.69666,
+      "city": "Antalya"
+    },
+    {
+      "id": "osm:way/158998669",
+      "name": "Akide Parkı",
+      "category": "park",
+      "lat": 36.88558,
+      "lon": 30.69382,
+      "city": "Antalya"
+    },
+    {
+      "id": "osm:way/159082483",
+      "name": "Atatürk Parkı",
+      "category": "park",
+      "lat": 36.88431,
+      "lon": 30.68619,
+      "city": "Antalya"
+    },
+    {
+      "id": "osm:node/13246205780",
+      "name": "Dog Park",
+      "category": "park",
+      "lat": 36.88024,
+      "lon": 30.70473,
+      "city": "Antalya"
+    },
+    {
+      "id": "osm:way/26938317",
+      "name": "Karaalioğlu Parkı Millet Bahçesi",
+      "category": "park",
+      "lat": 36.87853,
+      "lon": 30.70806,
+      "city": "Antalya"
+    },
+    {
+      "id": "osm:way/1090876254",
+      "name": "Millet Bahçesi",
+      "category": "park",
+      "lat": 36.88894,
+      "lon": 30.67577,
+      "city": "Antalya"
+    },
+    {
+      "id": "osm:way/368286442",
+      "name": "İl Halk Kütüphanesi",
+      "category": "library",
+      "lat": 36.89787,
+      "lon": 30.69316,
+      "city": "Antalya",
+      "address": "Sokullu Caddesi"
+    },
+    {
+      "id": "osm:node/8452446644",
+      "name": "Cumhuriyet Kütüphanesi",
+      "category": "library",
+      "lat": 36.90473,
+      "lon": 30.69707,
+      "city": "Antalya"
+    },
+    {
+      "id": "osm:node/13563618301",
+      "name": "Uyanık kütüphane",
+      "category": "library",
+      "lat": 36.88832,
+      "lon": 30.72026,
+      "city": "Antalya"
+    },
+    {
+      "id": "osm:way/1291506159",
+      "name": "Antalya Kütüphanesi",
+      "category": "library",
+      "lat": 36.90244,
+      "lon": 30.6496,
+      "city": "Antalya"
+    },
+    {
+      "id": "osm:way/1152366389",
+      "name": "MarkAntalya",
+      "category": "mall",
+      "lat": 36.89291,
+      "lon": 30.70415,
+      "city": "Antalya",
+      "address": "Şarampol Caddesi No:84, Muratpaşa"
+    },
+    {
+      "id": "osm:way/220938566",
+      "name": "Selekler Çarşısı",
+      "category": "mall",
+      "lat": 36.8864,
+      "lon": 30.6981,
+      "city": "Antalya"
+    },
+    {
+      "id": "osm:node/1260187795",
+      "name": "Antalya 2000",
+      "category": "mall",
+      "lat": 36.8858,
+      "lon": 30.71106,
+      "city": "Antalya"
+    },
+    {
+      "id": "osm:way/1090877687",
+      "name": "Doğu Garajı Kültür ve Ticaret Merkezi",
+      "category": "mall",
+      "lat": 36.88815,
+      "lon": 30.71275,
+      "city": "Antalya",
+      "address": "Yüksekalan, Muratpaşa"
+    },
+    {
+      "id": "osm:way/220067296",
+      "name": "5M Migros Antalya",
+      "category": "mall",
+      "lat": 36.8826,
+      "lon": 30.65973,
+      "city": "Antalya"
+    },
+    {
+      "id": "osm:way/431526065",
+      "name": "YAKUT",
+      "category": "mall",
+      "lat": 36.89862,
+      "lon": 30.65302,
+      "city": "Antalya"
+    },
+    {
+      "id": "osm:way/748815728",
+      "name": "CEYPARK",
+      "category": "mall",
+      "lat": 36.89164,
+      "lon": 30.64167,
+      "city": "Antalya",
+      "address": "Pınarbaşı, Konyaaltı"
+    },
+    {
+      "id": "osm:node/14370880902",
+      "name": "İçme Suyu Çeşmesi (Antalya)",
+      "category": "drinking_water",
+      "lat": 36.88932,
+      "lon": 30.69662,
+      "city": "Antalya"
+    },
+    {
+      "id": "osm:node/9934964176",
+      "name": "İçme Suyu Çeşmesi (Antalya)",
+      "category": "drinking_water",
+      "lat": 36.89101,
+      "lon": 30.69384,
+      "city": "Antalya"
+    },
+    {
+      "id": "osm:node/6511690828",
+      "name": "İçme Suyu Çeşmesi (Antalya)",
+      "category": "drinking_water",
+      "lat": 36.88035,
+      "lon": 30.70641,
+      "city": "Antalya"
+    },
+    {
+      "id": "osm:node/14108029973",
+      "name": "İçme Suyu Çeşmesi (Antalya)",
+      "category": "drinking_water",
+      "lat": 36.88804,
+      "lon": 30.67646,
+      "city": "Antalya"
+    },
+    {
+      "id": "osm:node/6049573496",
+      "name": "İçme Suyu Çeşmesi (Antalya)",
+      "category": "drinking_water",
+      "lat": 36.88399,
+      "lon": 30.67768,
+      "city": "Antalya"
+    },
+    {
+      "id": "osm:node/6022471820",
+      "name": "İçme Suyu Çeşmesi (Antalya)",
+      "category": "drinking_water",
+      "lat": 36.88463,
+      "lon": 30.67218,
+      "city": "Antalya"
+    },
+    {
+      "id": "osm:node/13950644801",
+      "name": "İçme Suyu Çeşmesi (Antalya)",
+      "category": "drinking_water",
+      "lat": 36.88237,
+      "lon": 30.67268,
+      "city": "Antalya"
+    },
+    {
+      "id": "osm:node/4427680457",
+      "name": "İçme Suyu Çeşmesi (Antalya)",
+      "category": "drinking_water",
+      "lat": 36.88289,
+      "lon": 30.66775,
+      "city": "Antalya"
+    },
+    {
+      "id": "osm:node/12255683500",
+      "name": "Acil Toplanma Alanı / Sığınak (Antalya)",
+      "category": "shelter",
+      "lat": 36.89471,
+      "lon": 30.72074,
+      "city": "Antalya"
+    },
+    {
+      "id": "osm:node/11553447970",
+      "name": "Acil Toplanma Alanı / Sığınak (Antalya)",
+      "category": "shelter",
+      "lat": 36.91119,
+      "lon": 30.67722,
+      "city": "Antalya"
+    },
+    {
+      "id": "osm:way/1136967111",
+      "name": "Acil Toplanma Alanı / Sığınak (Antalya)",
+      "category": "shelter",
+      "lat": 36.90156,
+      "lon": 30.66771,
+      "city": "Antalya"
+    },
+    {
+      "id": "osm:node/12455556096",
+      "name": "Acil Toplanma Alanı / Sığınak (Antalya)",
+      "category": "shelter",
+      "lat": 36.90772,
+      "lon": 30.672,
+      "city": "Antalya"
+    },
+    {
+      "id": "osm:node/12455556097",
+      "name": "Acil Toplanma Alanı / Sığınak (Antalya)",
+      "category": "shelter",
+      "lat": 36.90781,
+      "lon": 30.67195,
+      "city": "Antalya"
+    },
+    {
+      "id": "osm:node/12455556095",
+      "name": "Acil Toplanma Alanı / Sığınak (Antalya)",
+      "category": "shelter",
+      "lat": 36.9079,
+      "lon": 30.67189,
+      "city": "Antalya"
+    },
+    {
+      "id": "osm:node/12455556094",
+      "name": "Acil Toplanma Alanı / Sığınak (Antalya)",
+      "category": "shelter",
+      "lat": 36.90798,
+      "lon": 30.67184,
+      "city": "Antalya"
+    },
+    {
+      "id": "osm:node/12253899856",
+      "name": "Acil Toplanma Alanı / Sığınak (Antalya)",
+      "category": "shelter",
+      "lat": 36.87204,
+      "lon": 30.73108,
+      "city": "Antalya"
+    },
+    {
+      "id": "osm:way/411659382",
+      "name": "VM Medical Park",
+      "category": "hospital",
+      "lat": 40.19351,
+      "lon": 29.06048,
+      "city": "Bursa"
+    },
+    {
+      "id": "osm:way/432789919",
+      "name": "Bursa Devlet Hastanesi",
+      "category": "hospital",
+      "lat": 40.19579,
+      "lon": 29.05598,
+      "city": "Bursa"
+    },
+    {
+      "id": "osm:way/1148944004",
+      "name": "Özel Hayat Hastanesi",
+      "category": "hospital",
+      "lat": 40.19183,
+      "lon": 29.07709,
+      "city": "Bursa",
+      "address": "1. Atan Sokak, Elmasbahçeler, Osmangazi"
+    },
+    {
+      "id": "osm:node/13836159666",
+      "name": "Bursa Dr. Ayten Bozkaya Spastik Çocuklar Hastanesi Ve Rehabilitasyon Merkezi",
+      "category": "hospital",
+      "lat": 40.21469,
+      "lon": 29.06754,
+      "city": "Bursa",
+      "address": "2. Altınova Sk, Altınova, Osmangazi"
+    },
+    {
+      "id": "osm:way/349996095",
+      "name": "Bursa Devlet Hastanesi",
+      "category": "hospital",
+      "lat": 40.18715,
+      "lon": 29.05215,
+      "city": "Bursa"
+    },
+    {
+      "id": "osm:way/455513895",
+      "name": "Doruk Tıp Merkezi",
+      "category": "hospital",
+      "lat": 40.19184,
+      "lon": 29.10942,
+      "city": "Bursa"
+    },
+    {
+      "id": "osm:way/455513894",
+      "name": "Doruk Yıldırım Hastanesi",
+      "category": "hospital",
+      "lat": 40.19196,
+      "lon": 29.1099,
+      "city": "Bursa"
+    },
+    {
+      "id": "osm:way/534271451",
+      "name": "Çocuk Hastanesi",
+      "category": "hospital",
+      "lat": 40.20529,
+      "lon": 29.0216,
+      "city": "Bursa"
+    },
+    {
+      "id": "osm:node/11757813480",
+      "name": "Özmen Eczanesi",
+      "category": "pharmacy",
+      "lat": 40.18885,
+      "lon": 29.05706,
+      "city": "Bursa"
+    },
+    {
+      "id": "osm:node/11758037572",
+      "name": "Uşun Eczanesi",
+      "category": "pharmacy",
+      "lat": 40.18637,
+      "lon": 29.05744,
+      "city": "Bursa"
+    },
+    {
+      "id": "osm:node/11760287074",
+      "name": "Engin Eczanesi",
+      "category": "pharmacy",
+      "lat": 40.20289,
+      "lon": 29.04473,
+      "city": "Bursa"
+    },
+    {
+      "id": "osm:node/10098039868",
+      "name": "Tokoğlu Eczanesi",
+      "category": "pharmacy",
+      "lat": 40.18641,
+      "lon": 29.05331,
+      "city": "Bursa"
+    },
+    {
+      "id": "osm:node/10098039867",
+      "name": "Merkez Sağlık Eczanesi",
+      "category": "pharmacy",
+      "lat": 40.18606,
+      "lon": 29.05359,
+      "city": "Bursa"
+    },
+    {
+      "id": "osm:node/11380887579",
+      "name": "Zeynep Eczanesi",
+      "category": "pharmacy",
+      "lat": 40.18611,
+      "lon": 29.05325,
+      "city": "Bursa"
+    },
+    {
+      "id": "osm:node/11760287075",
+      "name": "Cemal Eczanesi",
+      "category": "pharmacy",
+      "lat": 40.2013,
+      "lon": 29.04242,
+      "city": "Bursa"
+    },
+    {
+      "id": "osm:node/11760324269",
+      "name": "Soğanlı Bulvar Eczanesi",
+      "category": "pharmacy",
+      "lat": 40.2116,
+      "lon": 29.04509,
+      "city": "Bursa"
+    },
+    {
+      "id": "osm:node/12244359202",
+      "name": "Ulufeli Çocuk Parkı",
+      "category": "park",
+      "lat": 40.19891,
+      "lon": 29.06864,
+      "city": "Bursa"
+    },
+    {
+      "id": "osm:node/14400765152",
+      "name": "Yeşilova medyanı",
+      "category": "park",
+      "lat": 40.20943,
+      "lon": 29.06551,
+      "city": "Bursa"
+    },
+    {
+      "id": "osm:node/14181545401",
+      "name": "Kelebek parkı",
+      "category": "park",
+      "lat": 40.21365,
+      "lon": 29.06827,
+      "city": "Bursa"
+    },
+    {
+      "id": "osm:node/14184890301",
+      "name": "Remzi dikenci Çocuk Parkı",
+      "category": "park",
+      "lat": 40.21455,
+      "lon": 29.06358,
+      "city": "Bursa"
+    },
+    {
+      "id": "osm:way/26434141",
+      "name": "Reşat Oyal Kültür Parkı",
+      "category": "park",
+      "lat": 40.19565,
+      "lon": 29.04338,
+      "city": "Bursa"
+    },
+    {
+      "id": "osm:way/696126874",
+      "name": "Muradiye Dinlenme ve Çocuk Parkı",
+      "category": "park",
+      "lat": 40.18984,
+      "lon": 29.04634,
+      "city": "Bursa"
+    },
+    {
+      "id": "osm:way/1051932084",
+      "name": "Soğanlı Millet Bahçesi",
+      "category": "park",
+      "lat": 40.2159,
+      "lon": 29.04596,
+      "city": "Bursa",
+      "address": "1. Nilüfer Caddesi, Soğanlı Mahallesi"
+    },
+    {
+      "id": "osm:way/254396913",
+      "name": "Temenyeri Parkı",
+      "category": "park",
+      "lat": 40.17721,
+      "lon": 29.06507,
+      "city": "Bursa"
+    },
+    {
+      "id": "osm:way/1326278429",
+      "name": "Hasan Alim Yücel Kütüphanesi",
+      "category": "library",
+      "lat": 40.19693,
+      "lon": 29.05759,
+      "city": "Bursa"
+    },
+    {
+      "id": "osm:way/1134430311",
+      "name": "Atatürk Stadyumu Kütüphanesi",
+      "category": "library",
+      "lat": 40.19201,
+      "lon": 29.04876,
+      "city": "Bursa"
+    },
+    {
+      "id": "osm:way/1229254886",
+      "name": "Mümine Şeremet Uyumayan Kütüphane",
+      "category": "library",
+      "lat": 40.19035,
+      "lon": 29.08788,
+      "city": "Bursa"
+    },
+    {
+      "id": "osm:way/26475386",
+      "name": "Şehir Kütüphanesi",
+      "category": "library",
+      "lat": 40.181,
+      "lon": 29.07002,
+      "city": "Bursa"
+    },
+    {
+      "id": "osm:way/1351755472",
+      "name": "Kediler Tekkesi  Kütüphanesi (Mir-i Büdela Tekkesi)",
+      "category": "library",
+      "lat": 40.18839,
+      "lon": 29.04614,
+      "city": "Bursa",
+      "address": "2. Hızalan Sokak No:8, Kocanaip, Osmangazi"
+    },
+    {
+      "id": "osm:way/1170508713",
+      "name": "Kent Meydanı AVM",
+      "category": "mall",
+      "lat": 40.19658,
+      "lon": 29.06051,
+      "city": "Bursa"
+    },
+    {
+      "id": "osm:way/167270524",
+      "name": "Kent Meydanı AVM",
+      "category": "mall",
+      "lat": 40.19655,
+      "lon": 29.05974,
+      "city": "Bursa",
+      "address": "Kıbrıs Şehitleri Caddesi"
+    },
+    {
+      "id": "osm:way/26470681",
+      "name": "Zafer Plaza",
+      "category": "mall",
+      "lat": 40.18758,
+      "lon": 29.05951,
+      "city": "Bursa"
+    },
+    {
+      "id": "osm:way/762326604",
+      "name": "Meridyen AVM",
+      "category": "mall",
+      "lat": 40.18285,
+      "lon": 29.06894,
+      "city": "Bursa"
+    },
+    {
+      "id": "osm:way/529736724",
+      "name": "Pembe Çarşı",
+      "category": "mall",
+      "lat": 40.20876,
+      "lon": 29.02357,
+      "city": "Bursa"
+    },
+    {
+      "id": "osm:way/845376783",
+      "name": "Prestij Optimum AVM",
+      "category": "mall",
+      "lat": 40.24457,
+      "lon": 29.08835,
+      "city": "Bursa"
+    },
+    {
+      "id": "osm:node/9632996433",
+      "name": "İçme Suyu Çeşmesi (Bursa)",
+      "category": "drinking_water",
+      "lat": 40.17465,
+      "lon": 29.06089,
+      "city": "Bursa"
+    },
+    {
+      "id": "osm:node/9297358163",
+      "name": "İçme Suyu Çeşmesi (Bursa)",
+      "category": "drinking_water",
+      "lat": 40.17454,
+      "lon": 29.04504,
+      "city": "Bursa"
+    },
+    {
+      "id": "osm:node/9178492019",
+      "name": "Somuncu Baba Çeşmesi",
+      "category": "drinking_water",
+      "lat": 40.16827,
+      "lon": 29.05866,
+      "city": "Bursa"
+    },
+    {
+      "id": "osm:node/9197754389",
+      "name": "İçme Suyu Çeşmesi (Bursa)",
+      "category": "drinking_water",
+      "lat": 40.1682,
+      "lon": 29.07808,
+      "city": "Bursa"
+    },
+    {
+      "id": "osm:node/9321523307",
+      "name": "İçme Suyu Çeşmesi (Bursa)",
+      "category": "drinking_water",
+      "lat": 40.1753,
+      "lon": 29.03843,
+      "city": "Bursa"
+    },
+    {
+      "id": "osm:node/9248796645",
+      "name": "İçme Suyu Çeşmesi (Bursa)",
+      "category": "drinking_water",
+      "lat": 40.17132,
+      "lon": 29.04575,
+      "city": "Bursa"
+    },
+    {
+      "id": "osm:node/9178492020",
+      "name": "Osmanbey Çeşmesi",
+      "category": "drinking_water",
+      "lat": 40.16801,
+      "lon": 29.05602,
+      "city": "Bursa"
+    },
+    {
+      "id": "osm:node/9197754368",
+      "name": "Aşıklar Çesmeşı",
+      "category": "drinking_water",
+      "lat": 40.16571,
+      "lon": 29.0735,
+      "city": "Bursa"
+    },
+    {
+      "id": "osm:node/11659800739",
+      "name": "Acil Toplanma Alanı / Sığınak (Bursa)",
+      "category": "shelter",
+      "lat": 40.21852,
+      "lon": 29.0469,
+      "city": "Bursa"
+    },
+    {
+      "id": "osm:node/11659802092",
+      "name": "Acil Durum Toplanma Alanı",
+      "category": "shelter",
+      "lat": 40.22026,
+      "lon": 29.04409,
+      "city": "Bursa"
+    },
+    {
+      "id": "osm:way/1492523060",
+      "name": "Acil Toplanma Alanı / Sığınak (Bursa)",
+      "category": "shelter",
+      "lat": 40.20199,
+      "lon": 29.02331,
+      "city": "Bursa"
+    },
+    {
+      "id": "osm:node/13304476133",
+      "name": "Doğumevi Dolmuş Durağı",
+      "category": "shelter",
+      "lat": 40.20794,
+      "lon": 29.01981,
+      "city": "Bursa"
+    },
+    {
+      "id": "osm:node/10743145297",
+      "name": "Numune Hastanesi Fatma Kemal Timucin Kalp Merkezi",
+      "category": "hospital",
+      "lat": 36.99974,
+      "lon": 35.31928,
+      "city": "Adana",
+      "address": "Adana"
+    },
+    {
+      "id": "osm:way/368767875",
+      "name": "Acıbadem Adana Hastanesi",
+      "category": "hospital",
+      "lat": 36.99549,
+      "lon": 35.3145,
+      "city": "Adana",
+      "address": "Cumhuriyet Caddesi No:66, Seyhan"
+    },
+    {
+      "id": "osm:node/4567435304",
+      "name": "Özel Adana Hastanesi",
+      "category": "hospital",
+      "lat": 36.9939,
+      "lon": 35.32432,
+      "city": "Adana"
+    },
+    {
+      "id": "osm:way/368767874",
+      "name": "Seyhan Devlet Hastanesi | Marsa Kadın Hastalıkları ve Doğum Ek Hizmet Binası",
+      "category": "hospital",
+      "lat": 36.99669,
+      "lon": 35.31051,
+      "city": "Adana"
+    },
+    {
+      "id": "osm:way/368883341",
+      "name": "Adana Kadın Doğum ve Çocuk Hastalıkları Hastanesi",
+      "category": "hospital",
+      "lat": 36.98697,
+      "lon": 35.31557,
+      "city": "Adana"
+    },
+    {
+      "id": "osm:node/10728276713",
+      "name": "Baskent Universitesi Seyhan Hastanesi",
+      "category": "hospital",
+      "lat": 37.00795,
+      "lon": 35.32369,
+      "city": "Adana",
+      "address": "Adana"
+    },
+    {
+      "id": "osm:node/4284101191",
+      "name": "Hacetepeliler Cerrahi Tıp Merkezi",
+      "category": "hospital",
+      "lat": 36.987,
+      "lon": 35.30759,
+      "city": "Adana"
+    },
+    {
+      "id": "osm:node/10712400127",
+      "name": "Özel Nobel Toros Hastanesi",
+      "category": "hospital",
+      "lat": 37.01619,
+      "lon": 35.32047,
+      "city": "Adana",
+      "address": "Adana"
+    },
+    {
+      "id": "osm:node/10177721022",
+      "name": "Handenaz Eczanesi",
+      "category": "pharmacy",
+      "lat": 36.9871,
+      "lon": 35.30822,
+      "city": "Adana"
+    },
+    {
+      "id": "osm:node/10694210739",
+      "name": "Camu Eczanesi",
+      "category": "pharmacy",
+      "lat": 36.98524,
+      "lon": 35.30689,
+      "city": "Adana",
+      "address": "Adana"
+    },
+    {
+      "id": "osm:node/10177721218",
+      "name": "Nihan Eczanesi",
+      "category": "pharmacy",
+      "lat": 36.98354,
+      "lon": 35.31026,
+      "city": "Adana"
+    },
+    {
+      "id": "osm:node/10177720919",
+      "name": "Esin Eczanesi",
+      "category": "pharmacy",
+      "lat": 36.98355,
+      "lon": 35.31002,
+      "city": "Adana"
+    },
+    {
+      "id": "osm:node/10177720920",
+      "name": "Bahar Eczanesi",
+      "category": "pharmacy",
+      "lat": 36.98353,
+      "lon": 35.30982,
+      "city": "Adana"
+    },
+    {
+      "id": "osm:node/10177721219",
+      "name": "Doğa Eczanesi",
+      "category": "pharmacy",
+      "lat": 36.98338,
+      "lon": 35.30978,
+      "city": "Adana"
+    },
+    {
+      "id": "osm:node/10694470308",
+      "name": "Gulpınar Eczanesi",
+      "category": "pharmacy",
+      "lat": 36.9834,
+      "lon": 35.3097,
+      "city": "Adana",
+      "address": "Adana"
+    },
+    {
+      "id": "osm:node/10692679631",
+      "name": "Sokun Eczanesi",
+      "category": "pharmacy",
+      "lat": 36.98721,
+      "lon": 35.3024,
+      "city": "Adana",
+      "address": "Adana"
+    },
+    {
+      "id": "osm:way/680766460",
+      "name": "Meydan Parkı",
+      "category": "park",
+      "lat": 36.98658,
+      "lon": 35.30346,
+      "city": "Adana"
+    },
+    {
+      "id": "osm:way/510928318",
+      "name": "Kuva-i Milliye Parkı",
+      "category": "park",
+      "lat": 36.99174,
+      "lon": 35.33798,
+      "city": "Adana"
+    },
+    {
+      "id": "osm:node/10128114234",
+      "name": "Eren Park",
+      "category": "park",
+      "lat": 37.01769,
+      "lon": 35.31415,
+      "city": "Adana",
+      "address": "1 No:1, Seyhan"
+    },
+    {
+      "id": "osm:node/10125752192",
+      "name": "Yusuf Park",
+      "category": "park",
+      "lat": 36.99884,
+      "lon": 35.34454,
+      "city": "Adana",
+      "address": "1 No:1, Yavuzlar Mahallesi, Yüreğir"
+    },
+    {
+      "id": "osm:way/1303370521",
+      "name": "Mestanzade Mahallesi Çocuk ve Dinlenme Parkı",
+      "category": "park",
+      "lat": 36.97896,
+      "lon": 35.3342,
+      "city": "Adana"
+    },
+    {
+      "id": "osm:way/1582470626",
+      "name": "Regülatör Park",
+      "category": "park",
+      "lat": 36.97887,
+      "lon": 35.33635,
+      "city": "Adana",
+      "address": "Regülat, Türkocağı Mahallesi"
+    },
+    {
+      "id": "osm:way/1303370565",
+      "name": "Şakirpaşa 1 Nolu Çocuk Ve Dinlenme Parkı",
+      "category": "park",
+      "lat": 36.99222,
+      "lon": 35.28782,
+      "city": "Adana"
+    },
+    {
+      "id": "osm:way/1303370564",
+      "name": "Şehit Onb. Sevet Gökdeniz Parkı",
+      "category": "park",
+      "lat": 36.99168,
+      "lon": 35.28653,
+      "city": "Adana"
+    },
+    {
+      "id": "osm:way/120586688",
+      "name": "Adana İl Müftülüğü Kütüphanesi",
+      "category": "library",
+      "lat": 36.99163,
+      "lon": 35.33333,
+      "city": "Adana"
+    },
+    {
+      "id": "osm:node/10694591471",
+      "name": "Mustafa Rıfat Gülek Kütüphanesi",
+      "category": "library",
+      "lat": 36.98628,
+      "lon": 35.33153,
+      "city": "Adana",
+      "address": "Adana"
+    },
+    {
+      "id": "osm:way/1303370518",
+      "name": "Karacaoğlan Edebiyat Müze Kütüphanesi",
+      "category": "library",
+      "lat": 36.97976,
+      "lon": 35.32956,
+      "city": "Adana"
+    },
+    {
+      "id": "osm:node/14245540101",
+      "name": "İNCE MEMED HALK KÜTÜPHANESİ",
+      "category": "library",
+      "lat": 37.03581,
+      "lon": 35.31228,
+      "city": "Adana"
+    },
+    {
+      "id": "osm:way/1106598288",
+      "name": "Cebesoy",
+      "category": "mall",
+      "lat": 37.00241,
+      "lon": 35.31826,
+      "city": "Adana"
+    },
+    {
+      "id": "osm:node/4570960853",
+      "name": "C&A",
+      "category": "mall",
+      "lat": 37.0,
+      "lon": 35.32438,
+      "city": "Adana"
+    },
+    {
+      "id": "osm:node/9835499885",
+      "name": "Gizerler AVM",
+      "category": "mall",
+      "lat": 36.99259,
+      "lon": 35.32373,
+      "city": "Adana"
+    },
+    {
+      "id": "osm:way/1093560784",
+      "name": "Esas 01 Burda AVM",
+      "category": "mall",
+      "lat": 36.99385,
+      "lon": 35.30741,
+      "city": "Adana"
+    },
+    {
+      "id": "osm:way/461219593",
+      "name": "Çakmak Plaza Alışveriş Merkezi",
+      "category": "mall",
+      "lat": 36.98906,
+      "lon": 35.32496,
+      "city": "Adana"
+    },
+    {
+      "id": "osm:node/4567553486",
+      "name": "Ender",
+      "category": "mall",
+      "lat": 36.98886,
+      "lon": 35.32549,
+      "city": "Adana"
+    },
+    {
+      "id": "osm:way/184407326",
+      "name": "Optimum AVM",
+      "category": "mall",
+      "lat": 36.99081,
+      "lon": 35.34042,
+      "city": "Adana",
+      "address": "Hacı Sabancı bulvarı No:28, Sinanpaşa, Yüreğir"
+    },
+    {
+      "id": "osm:node/7418471293",
+      "name": "Boğalar Alışveriş Merkezi",
+      "category": "mall",
+      "lat": 37.02761,
+      "lon": 35.31419,
+      "city": "Adana"
+    },
+    {
+      "id": "osm:node/6833683134",
+      "name": "İçme Suyu Çeşmesi (Adana)",
+      "category": "drinking_water",
+      "lat": 37.02181,
+      "lon": 35.28951,
+      "city": "Adana"
+    },
+    {
+      "id": "osm:node/6996885683",
+      "name": "İçme Suyu Çeşmesi (Adana)",
+      "category": "drinking_water",
+      "lat": 37.02179,
+      "lon": 35.28934,
+      "city": "Adana"
+    },
+    {
+      "id": "osm:node/14140086289",
+      "name": "İçme Suyu Çeşmesi (Adana)",
+      "category": "drinking_water",
+      "lat": 37.03641,
+      "lon": 35.31604,
+      "city": "Adana"
+    },
+    {
+      "id": "osm:node/4697671389",
+      "name": "Acil Toplanma Alanı / Sığınak (Adana)",
+      "category": "shelter",
+      "lat": 36.98838,
+      "lon": 35.32305,
+      "city": "Adana"
+    },
+    {
+      "id": "osm:way/1505064593",
+      "name": "Acil Toplanma Alanı / Sığınak (Adana)",
+      "category": "shelter",
+      "lat": 37.03441,
+      "lon": 35.30805,
+      "city": "Adana"
+    },
+    {
+      "id": "osm:way/1505064594",
+      "name": "Acil Toplanma Alanı / Sığınak (Adana)",
+      "category": "shelter",
+      "lat": 37.03442,
+      "lon": 35.30775,
+      "city": "Adana"
+    },
+    {
+      "id": "osm:node/5112715821",
+      "name": "Özel Büyükşehir Hastanesi",
+      "category": "hospital",
+      "lat": 37.87801,
+      "lon": 32.4889,
+      "city": "Konya"
+    },
+    {
+      "id": "osm:node/5112704523",
+      "name": "Özel Selçuklu Hastanesi",
+      "category": "hospital",
+      "lat": 37.87784,
+      "lon": 32.48908,
+      "city": "Konya"
+    },
+    {
+      "id": "osm:way/387155972",
+      "name": "Konya Numune Hastanesi",
+      "category": "hospital",
+      "lat": 37.87943,
+      "lon": 32.4901,
+      "city": "Konya",
+      "address": "Hastane Caddesi No:22, Ferhuniye Mahallesi, Selçuklu"
+    },
+    {
+      "id": "osm:node/12372531566",
+      "name": "Konya Numune Hastanesi Acil",
+      "category": "hospital",
+      "lat": 37.88042,
+      "lon": 32.49107,
+      "city": "Konya",
+      "address": "Ulaşbaba Caddesi, Ferhuniye Mahallesi"
+    },
+    {
+      "id": "osm:way/366309738",
+      "name": "Başkent Üniversitesi Hastanesi",
+      "category": "hospital",
+      "lat": 37.88406,
+      "lon": 32.45634,
+      "city": "Konya",
+      "address": "Çevre Yolu Caddesi"
+    },
+    {
+      "id": "osm:way/365299035",
+      "name": "Anıt Hastanesi",
+      "category": "hospital",
+      "lat": 37.86648,
+      "lon": 32.48743,
+      "city": "Konya",
+      "address": "Kemha Sokak No:1"
+    },
+    {
+      "id": "osm:way/366450675",
+      "name": "Konya Hospital",
+      "category": "hospital",
+      "lat": 37.87701,
+      "lon": 32.49429,
+      "city": "Konya",
+      "address": "Şemsettin Caddesi No:95"
+    },
+    {
+      "id": "osm:way/264414100",
+      "name": "Akademi Hastanesi",
+      "category": "hospital",
+      "lat": 37.86576,
+      "lon": 32.4912,
+      "city": "Konya",
+      "address": "Furkan Dede Caddesi No:12"
+    },
+    {
+      "id": "osm:node/10303842711",
+      "name": "Berat Eczanesi",
+      "category": "pharmacy",
+      "lat": 37.86632,
+      "lon": 32.47807,
+      "city": "Konya"
+    },
+    {
+      "id": "osm:node/10301886409",
+      "name": "Naltekin Eczanesi",
+      "category": "pharmacy",
+      "lat": 37.86534,
+      "lon": 32.4781,
+      "city": "Konya"
+    },
+    {
+      "id": "osm:node/3692938915",
+      "name": "Gökmenoğlu Eczanesi",
+      "category": "pharmacy",
+      "lat": 37.86729,
+      "lon": 32.48319,
+      "city": "Konya",
+      "address": "Ferit Paşa Caddesi No:22/A"
+    },
+    {
+      "id": "osm:node/10777840268",
+      "name": "Eczane Havzan",
+      "category": "pharmacy",
+      "lat": 37.86479,
+      "lon": 32.46662,
+      "city": "Konya",
+      "address": "Havzan, Meram"
+    },
+    {
+      "id": "osm:node/10284878309",
+      "name": "Çiğdem Eczanesi",
+      "category": "pharmacy",
+      "lat": 37.86784,
+      "lon": 32.45481,
+      "city": "Konya"
+    },
+    {
+      "id": "osm:node/10303842411",
+      "name": "Ulusan Eczanesi",
+      "category": "pharmacy",
+      "lat": 37.86074,
+      "lon": 32.48339,
+      "city": "Konya"
+    },
+    {
+      "id": "osm:node/10303842710",
+      "name": "Önder Eczanesi",
+      "category": "pharmacy",
+      "lat": 37.85959,
+      "lon": 32.48243,
+      "city": "Konya"
+    },
+    {
+      "id": "osm:node/10301886309",
+      "name": "Öncü Eczanesi",
+      "category": "pharmacy",
+      "lat": 37.85959,
+      "lon": 32.48254,
+      "city": "Konya"
+    },
+    {
+      "id": "osm:way/321085061",
+      "name": "Meşe Parkı",
+      "category": "park",
+      "lat": 37.87586,
+      "lon": 32.47867,
+      "city": "Konya"
+    },
+    {
+      "id": "osm:way/321085060",
+      "name": "Park",
+      "category": "park",
+      "lat": 37.86865,
+      "lon": 32.4736,
+      "city": "Konya"
+    },
+    {
+      "id": "osm:way/814906022",
+      "name": "Ömer Halisdemir Parkı",
+      "category": "park",
+      "lat": 37.88164,
+      "lon": 32.46191,
+      "city": "Konya"
+    },
+    {
+      "id": "osm:way/224489790",
+      "name": "Hoca Ahmet Fakih Parkı",
+      "category": "park",
+      "lat": 37.8731,
+      "lon": 32.45845,
+      "city": "Konya"
+    },
+    {
+      "id": "osm:way/453958359",
+      "name": "Gedavet Parkı",
+      "category": "park",
+      "lat": 37.86973,
+      "lon": 32.48641,
+      "city": "Konya"
+    },
+    {
+      "id": "osm:way/265407166",
+      "name": "Gül Parkı",
+      "category": "park",
+      "lat": 37.86708,
+      "lon": 32.46226,
+      "city": "Konya"
+    },
+    {
+      "id": "osm:way/259043878",
+      "name": "Melikşah Aile Dinlenme Ve Trafik Eğitim Parkı",
+      "category": "park",
+      "lat": 37.87003,
+      "lon": 32.45865,
+      "city": "Konya"
+    },
+    {
+      "id": "osm:way/1126427792",
+      "name": "Konya Millet Bahçesi",
+      "category": "park",
+      "lat": 37.86548,
+      "lon": 32.48251,
+      "city": "Konya"
+    },
+    {
+      "id": "osm:way/525697411",
+      "name": "Konya İl Halk Kütüphanesi",
+      "category": "library",
+      "lat": 37.8751,
+      "lon": 32.49016,
+      "city": "Konya",
+      "address": "Alaaddin Bulvarı No:19, Ferhuniye Mahallesi, Selçuklu"
+    },
+    {
+      "id": "osm:way/525412140",
+      "name": "Konya Bölge Yazma Eserler Kütüphane Müdürlüğü",
+      "category": "library",
+      "lat": 37.86766,
+      "lon": 32.48711,
+      "city": "Konya"
+    },
+    {
+      "id": "osm:way/1028480479",
+      "name": "Yusuf Ağa Yazma Eser Kütüphanesi",
+      "category": "library",
+      "lat": 37.87027,
+      "lon": 32.50388,
+      "city": "Konya"
+    },
+    {
+      "id": "osm:way/1548045554",
+      "name": "Meram Cadde AVM",
+      "category": "mall",
+      "lat": 37.86883,
+      "lon": 32.46865,
+      "city": "Konya",
+      "address": "Yeni Meram Caddesi No:54, Melikşah Mahallesi, Meram"
+    },
+    {
+      "id": "osm:way/404065406",
+      "name": "Çelikkayalar Avm",
+      "category": "mall",
+      "lat": 37.88702,
+      "lon": 32.46031,
+      "city": "Konya"
+    },
+    {
+      "id": "osm:way/265382866",
+      "name": "Zafer Çarşısı",
+      "category": "mall",
+      "lat": 37.87056,
+      "lon": 32.49037,
+      "city": "Konya"
+    },
+    {
+      "id": "osm:way/527225237",
+      "name": "Koçtaş",
+      "category": "mall",
+      "lat": 37.89504,
+      "lon": 32.47677,
+      "city": "Konya"
+    },
+    {
+      "id": "osm:way/527241071",
+      "name": "Full Gross",
+      "category": "mall",
+      "lat": 37.87779,
+      "lon": 32.49762,
+      "city": "Konya",
+      "address": "Sultan Mesud Mahallesi - Sultan Veled Caddesi No:42"
+    },
+    {
+      "id": "osm:way/527615714",
+      "name": "Kulesite AVM",
+      "category": "mall",
+      "lat": 37.88958,
+      "lon": 32.49332,
+      "city": "Konya",
+      "address": "Kule Caddesi, Musalla Bağları Mahallesi, Selçuklu"
+    },
+    {
+      "id": "osm:way/527221774",
+      "name": "Kent Plaza AVM",
+      "category": "mall",
+      "lat": 37.90558,
+      "lon": 32.49473,
+      "city": "Konya",
+      "address": "Ataseven Caddesi No:2"
+    },
+    {
+      "id": "osm:way/1384381461",
+      "name": "Hom Story",
+      "category": "mall",
+      "lat": 37.90223,
+      "lon": 32.51186,
+      "city": "Konya",
+      "address": "Ankara Caddesi No:152, Ulubatlıhasan Mahallesi, Karatay"
+    },
+    {
+      "id": "osm:node/3704482752",
+      "name": "Çeşme",
+      "category": "drinking_water",
+      "lat": 37.87706,
+      "lon": 32.48395,
+      "city": "Konya"
+    },
+    {
+      "id": "osm:node/3692926078",
+      "name": "Çeşme",
+      "category": "drinking_water",
+      "lat": 37.87023,
+      "lon": 32.48461,
+      "city": "Konya"
+    },
+    {
+      "id": "osm:node/11951305099",
+      "name": "İçme Suyu Çeşmesi (Konya)",
+      "category": "drinking_water",
+      "lat": 37.87212,
+      "lon": 32.48684,
+      "city": "Konya"
+    },
+    {
+      "id": "osm:node/11951283452",
+      "name": "İçme Suyu Çeşmesi (Konya)",
+      "category": "drinking_water",
+      "lat": 37.87053,
+      "lon": 32.48643,
+      "city": "Konya"
+    },
+    {
+      "id": "osm:node/4310473943",
+      "name": "İçme Suyu Çeşmesi (Konya)",
+      "category": "drinking_water",
+      "lat": 37.87164,
+      "lon": 32.4886,
+      "city": "Konya"
+    },
+    {
+      "id": "osm:node/11951246354",
+      "name": "İçme Suyu Çeşmesi (Konya)",
+      "category": "drinking_water",
+      "lat": 37.86973,
+      "lon": 32.48744,
+      "city": "Konya"
+    },
+    {
+      "id": "osm:node/3921243628",
+      "name": "Çeşme",
+      "category": "drinking_water",
+      "lat": 37.87339,
+      "lon": 32.49487,
+      "city": "Konya"
+    },
+    {
+      "id": "osm:node/11951317289",
+      "name": "İçme Suyu Çeşmesi (Konya)",
+      "category": "drinking_water",
+      "lat": 37.86662,
+      "lon": 32.49198,
+      "city": "Konya"
+    },
+    {
+      "id": "osm:node/2710817192",
+      "name": "Acil Toplanma Alanı / Sığınak (Konya)",
+      "category": "shelter",
+      "lat": 37.86344,
+      "lon": 32.47448,
+      "city": "Konya"
+    },
+    {
+      "id": "osm:node/2826432490",
+      "name": "Acil Toplanma Alanı / Sığınak (Konya)",
+      "category": "shelter",
+      "lat": 37.8854,
+      "lon": 32.4573,
+      "city": "Konya"
+    },
+    {
+      "id": "osm:node/2826432489",
+      "name": "Acil Toplanma Alanı / Sığınak (Konya)",
+      "category": "shelter",
+      "lat": 37.88534,
+      "lon": 32.4571,
+      "city": "Konya"
+    },
+    {
+      "id": "osm:node/2808467200",
+      "name": "Acil Toplanma Alanı / Sığınak (Konya)",
+      "category": "shelter",
+      "lat": 37.8608,
+      "lon": 32.46698,
+      "city": "Konya"
+    },
+    {
+      "id": "osm:node/2808467199",
+      "name": "Acil Toplanma Alanı / Sığınak (Konya)",
+      "category": "shelter",
+      "lat": 37.86066,
+      "lon": 32.46703,
+      "city": "Konya"
+    },
+    {
+      "id": "osm:node/2808467198",
+      "name": "Acil Toplanma Alanı / Sığınak (Konya)",
+      "category": "shelter",
+      "lat": 37.86018,
+      "lon": 32.46665,
+      "city": "Konya"
+    },
+    {
+      "id": "osm:node/2808467401",
+      "name": "Acil Toplanma Alanı / Sığınak (Konya)",
+      "category": "shelter",
+      "lat": 37.85915,
+      "lon": 32.46512,
+      "city": "Konya"
+    },
+    {
+      "id": "osm:node/2908800026",
+      "name": "Acil Toplanma Alanı / Sığınak (Konya)",
+      "category": "shelter",
+      "lat": 37.90692,
+      "lon": 32.47116,
+      "city": "Konya"
+    },
+    {
+      "id": "osm:node/5776440694",
+      "name": "Özel Gaziantep Sevgi Hastanesi",
+      "category": "hospital",
+      "lat": 37.06016,
+      "lon": 37.37914,
+      "city": "Gaziantep"
+    },
+    {
+      "id": "osm:node/10743163828",
+      "name": "Ozel Yılmazer Hastanesi",
+      "category": "hospital",
+      "lat": 37.06007,
+      "lon": 37.37889,
+      "city": "Gaziantep",
+      "address": "Gaziantep"
+    },
+    {
+      "id": "osm:node/4829016022",
+      "name": "Özel Deva Hastanesi",
+      "category": "hospital",
+      "lat": 37.0645,
+      "lon": 37.39493,
+      "city": "Gaziantep",
+      "address": "Hamdi Kutlar Cd. No:98"
+    },
+    {
+      "id": "osm:way/1193547053",
+      "name": "Gaziantep MMT Amerikan Hastanesi",
+      "category": "hospital",
+      "lat": 37.05959,
+      "lon": 37.37353,
+      "city": "Gaziantep",
+      "address": "Emir Sokak No:3/A, Akyol Mah., Şahinbey"
+    },
+    {
+      "id": "osm:node/10717894632",
+      "name": "Tam Med Ozel Hastanesi",
+      "category": "hospital",
+      "lat": 37.05701,
+      "lon": 37.37731,
+      "city": "Gaziantep",
+      "address": "Gaziantep"
+    },
+    {
+      "id": "osm:node/5774531254",
+      "name": "Tam-Med Hastanesi",
+      "category": "hospital",
+      "lat": 37.05703,
+      "lon": 37.37717,
+      "city": "Gaziantep"
+    },
+    {
+      "id": "osm:way/354237773",
+      "name": "Medical Park Hastanesi",
+      "category": "hospital",
+      "lat": 37.07498,
+      "lon": 37.37083,
+      "city": "Gaziantep",
+      "address": "52063. Sokak No:2"
+    },
+    {
+      "id": "osm:way/293682860",
+      "name": "Sanko Ozel Sani Konukoglu Hastanesi",
+      "category": "hospital",
+      "lat": 37.07223,
+      "lon": 37.36806,
+      "city": "Gaziantep",
+      "address": "Gaziantep"
+    },
+    {
+      "id": "osm:node/10694285084",
+      "name": "San Eczanesi",
+      "category": "pharmacy",
+      "lat": 37.05723,
+      "lon": 37.36721,
+      "city": "Gaziantep",
+      "address": "Gaziantep"
+    },
+    {
+      "id": "osm:node/10694258060",
+      "name": "Yore Eczanesi",
+      "category": "pharmacy",
+      "lat": 37.05409,
+      "lon": 37.36706,
+      "city": "Gaziantep",
+      "address": "Gaziantep"
+    },
+    {
+      "id": "osm:node/13744254603",
+      "name": "Düztepe Can Eczanesi",
+      "category": "pharmacy",
+      "lat": 37.048,
+      "lon": 37.38072,
+      "city": "Gaziantep"
+    },
+    {
+      "id": "osm:node/13744254602",
+      "name": "Kardelen Eczanesi",
+      "category": "pharmacy",
+      "lat": 37.04791,
+      "lon": 37.38072,
+      "city": "Gaziantep"
+    },
+    {
+      "id": "osm:node/10694304302",
+      "name": "Serhat Eczanesi",
+      "category": "pharmacy",
+      "lat": 37.05483,
+      "lon": 37.36473,
+      "city": "Gaziantep",
+      "address": "Gaziantep"
+    },
+    {
+      "id": "osm:node/10694622665",
+      "name": "Ozcan Eczanesi",
+      "category": "pharmacy",
+      "lat": 37.0468,
+      "lon": 37.37762,
+      "city": "Gaziantep",
+      "address": "Gaziantep"
+    },
+    {
+      "id": "osm:node/10692567943",
+      "name": "Yeni Saglık Eczanesi",
+      "category": "pharmacy",
+      "lat": 37.04679,
+      "lon": 37.37764,
+      "city": "Gaziantep",
+      "address": "Gaziantep"
+    },
+    {
+      "id": "osm:node/13744254301",
+      "name": "Kozanlı Fethi Eczanesi",
+      "category": "pharmacy",
+      "lat": 37.04614,
+      "lon": 37.38114,
+      "city": "Gaziantep",
+      "address": "Özdemir Bey Caddesi No:94"
+    },
+    {
+      "id": "osm:node/13190202501",
+      "name": "Abdulkadir Geylani Camii Parkı",
+      "category": "park",
+      "lat": 37.06364,
+      "lon": 37.40397,
+      "city": "Gaziantep"
+    },
+    {
+      "id": "osm:way/339913381",
+      "name": "Hoşgör Parkı",
+      "category": "park",
+      "lat": 37.05558,
+      "lon": 37.3646,
+      "city": "Gaziantep"
+    },
+    {
+      "id": "osm:node/10698464809",
+      "name": "Manoğlu Parkı",
+      "category": "park",
+      "lat": 37.06219,
+      "lon": 37.35929,
+      "city": "Gaziantep"
+    },
+    {
+      "id": "osm:way/361192976",
+      "name": "Park",
+      "category": "park",
+      "lat": 37.05579,
+      "lon": 37.35874,
+      "city": "Gaziantep"
+    },
+    {
+      "id": "osm:way/300793685",
+      "name": "Park",
+      "category": "park",
+      "lat": 37.05234,
+      "lon": 37.36095,
+      "city": "Gaziantep"
+    },
+    {
+      "id": "osm:way/300646381",
+      "name": "Park",
+      "category": "park",
+      "lat": 37.04638,
+      "lon": 37.36773,
+      "city": "Gaziantep"
+    },
+    {
+      "id": "osm:way/269794615",
+      "name": "Park İçi Yolu",
+      "category": "park",
+      "lat": 37.04125,
+      "lon": 37.37247,
+      "city": "Gaziantep"
+    },
+    {
+      "id": "osm:way/222640730",
+      "name": "Muhsin Yazıcıoğlu Parkı",
+      "category": "park",
+      "lat": 37.04613,
+      "lon": 37.3599,
+      "city": "Gaziantep"
+    },
+    {
+      "id": "osm:way/424378318",
+      "name": "Münif Paşa İl Halk Kütüphanesi",
+      "category": "library",
+      "lat": 37.06137,
+      "lon": 37.37041,
+      "city": "Gaziantep"
+    },
+    {
+      "id": "osm:node/13190075501",
+      "name": "Mütercim Asım Kütüphanesi",
+      "category": "library",
+      "lat": 37.06378,
+      "lon": 37.4022,
+      "city": "Gaziantep"
+    },
+    {
+      "id": "osm:node/13188227601",
+      "name": "Mehmet Akif Ersoy Gençlik Kütüphanesi",
+      "category": "library",
+      "lat": 37.07052,
+      "lon": 37.41321,
+      "city": "Gaziantep",
+      "address": "73117 Sokak"
+    },
+    {
+      "id": "osm:node/12453521402",
+      "name": "Gaziantep Münif Paşa 100. Yıl İl Halk Kütüphanesi",
+      "category": "library",
+      "lat": 37.06148,
+      "lon": 37.3346,
+      "city": "Gaziantep"
+    },
+    {
+      "id": "osm:way/317890500",
+      "name": "Forum Gaziantep",
+      "category": "mall",
+      "lat": 37.06992,
+      "lon": 37.38095,
+      "city": "Gaziantep",
+      "address": "İstasyon Caddesi, Yaprak Mahallesi"
+    },
+    {
+      "id": "osm:way/237176738",
+      "name": "Tütün Hanî",
+      "category": "mall",
+      "lat": 37.06201,
+      "lon": 37.38714,
+      "city": "Gaziantep"
+    },
+    {
+      "id": "osm:way/237176620",
+      "name": "Şirehan Mall",
+      "category": "mall",
+      "lat": 37.05847,
+      "lon": 37.38607,
+      "city": "Gaziantep"
+    },
+    {
+      "id": "osm:way/237176629",
+      "name": "Şıhcan Yeraltı Çarşısı",
+      "category": "mall",
+      "lat": 37.05775,
+      "lon": 37.3835,
+      "city": "Gaziantep"
+    },
+    {
+      "id": "osm:way/609802241",
+      "name": "Giyland AVM",
+      "category": "mall",
+      "lat": 37.05786,
+      "lon": 37.38051,
+      "city": "Gaziantep"
+    },
+    {
+      "id": "osm:way/379586981",
+      "name": "Olicenter",
+      "category": "mall",
+      "lat": 37.07271,
+      "lon": 37.37534,
+      "city": "Gaziantep"
+    },
+    {
+      "id": "osm:way/354224073",
+      "name": "Çetinkaya",
+      "category": "mall",
+      "lat": 37.07331,
+      "lon": 37.36688,
+      "city": "Gaziantep"
+    },
+    {
+      "id": "osm:way/255545767",
+      "name": "Sankopark Alışveriş Merkezi",
+      "category": "mall",
+      "lat": 37.06305,
+      "lon": 37.36147,
+      "city": "Gaziantep",
+      "address": "Fevzi Çakmak Bulvarı, Sarıgüllük Mahallesi, Şehitkamil"
+    },
+    {
+      "id": "osm:node/14255899506",
+      "name": "İçme Suyu Çeşmesi (Gaziantep)",
+      "category": "drinking_water",
+      "lat": 37.06537,
+      "lon": 37.38438,
+      "city": "Gaziantep"
+    },
+    {
+      "id": "osm:way/1141900788",
+      "name": "Özel Antakya Göz Hastanesi",
+      "category": "hospital",
+      "lat": 36.19684,
+      "lon": 36.1641,
+      "city": "Hatay"
+    },
+    {
+      "id": "osm:way/1139297314",
+      "name": "Özel Mozaik Kadın Hastalıkları ve Doğum Merkezi",
+      "category": "hospital",
+      "lat": 36.19668,
+      "lon": 36.16385,
+      "city": "Hatay"
+    },
+    {
+      "id": "osm:way/392046187",
+      "name": "Antakya Devlet Hastanesi",
+      "category": "hospital",
+      "lat": 36.21452,
+      "lon": 36.13676,
+      "city": "Hatay",
+      "address": "Antakya"
+    },
+    {
+      "id": "osm:node/7928906195",
+      "name": "Özel Antakya Akademi Hastanesi",
+      "category": "hospital",
+      "lat": 36.23584,
+      "lon": 36.16975,
+      "city": "Hatay"
+    },
+    {
+      "id": "osm:way/1226131924",
+      "name": "Kocaeli Büyükşehir Belediyesi Hastanesi",
+      "category": "hospital",
+      "lat": 36.22829,
+      "lon": 36.13055,
+      "city": "Hatay",
+      "address": "Antakya"
+    },
+    {
+      "id": "osm:node/10148103919",
+      "name": "Mengüllüoğlu Eczanesi",
+      "category": "pharmacy",
+      "lat": 36.19609,
+      "lon": 36.1489,
+      "city": "Hatay"
+    },
+    {
+      "id": "osm:node/10692686746",
+      "name": "Altınok Eczanesi",
+      "category": "pharmacy",
+      "lat": 36.19107,
+      "lon": 36.15601,
+      "city": "Hatay",
+      "address": "Hatay"
+    },
+    {
+      "id": "osm:node/10148104117",
+      "name": "Rüya Eczanesi",
+      "category": "pharmacy",
+      "lat": 36.19587,
+      "lon": 36.14851,
+      "city": "Hatay"
+    },
+    {
+      "id": "osm:node/10148104118",
+      "name": "Nadir Eczanesi",
+      "category": "pharmacy",
+      "lat": 36.19999,
+      "lon": 36.14608,
+      "city": "Hatay",
+      "address": "Çekmece Caddesi No:49/D"
+    },
+    {
+      "id": "osm:node/10147943024",
+      "name": "Sümerler Eczanesi",
+      "category": "pharmacy",
+      "lat": 36.1906,
+      "lon": 36.15572,
+      "city": "Hatay",
+      "address": "Hatay"
+    },
+    {
+      "id": "osm:node/10148103920",
+      "name": "Betül Eczanesi",
+      "category": "pharmacy",
+      "lat": 36.19719,
+      "lon": 36.14605,
+      "city": "Hatay"
+    },
+    {
+      "id": "osm:node/10148103718",
+      "name": "Hatay Eczanesi",
+      "category": "pharmacy",
+      "lat": 36.19207,
+      "lon": 36.14892,
+      "city": "Hatay"
+    },
+    {
+      "id": "osm:node/10148104119",
+      "name": "Ece Göçmen Eczanesi",
+      "category": "pharmacy",
+      "lat": 36.1944,
+      "lon": 36.14611,
+      "city": "Hatay"
+    },
+    {
+      "id": "osm:way/335605576",
+      "name": "Yunus Emre Parkı",
+      "category": "park",
+      "lat": 36.19884,
+      "lon": 36.15894,
+      "city": "Hatay",
+      "address": "İnönü Caddesi, Kışlasaray, Antakya"
+    },
+    {
+      "id": "osm:way/258603973",
+      "name": "Atatürk Parkı",
+      "category": "park",
+      "lat": 36.19903,
+      "lon": 36.1571,
+      "city": "Hatay"
+    },
+    {
+      "id": "osm:way/677818450",
+      "name": "Vali Ürgen Parkı",
+      "category": "park",
+      "lat": 36.20994,
+      "lon": 36.15869,
+      "city": "Hatay"
+    },
+    {
+      "id": "osm:node/13417720052",
+      "name": "MAKSİM PARK",
+      "category": "park",
+      "lat": 36.19429,
+      "lon": 36.1573,
+      "city": "Hatay",
+      "address": "Harbiye Bulvarı, Antakya"
+    },
+    {
+      "id": "osm:way/1364934939",
+      "name": "Armutlu türbe parkı",
+      "category": "park",
+      "lat": 36.19301,
+      "lon": 36.15099,
+      "city": "Hatay",
+      "address": "Armutlu Mahallesi"
+    },
+    {
+      "id": "osm:way/1584546679",
+      "name": "Aalen Meydanı",
+      "category": "park",
+      "lat": 36.19009,
+      "lon": 36.15513,
+      "city": "Hatay"
+    },
+    {
+      "id": "osm:way/368724593",
+      "name": "Ali İsmail Korkmaz Parkı ruhu şad olsun",
+      "category": "park",
+      "lat": 36.19908,
+      "lon": 36.14235,
+      "city": "Hatay"
+    },
+    {
+      "id": "osm:way/1149758542",
+      "name": "Kemal Alpar Parkı",
+      "category": "park",
+      "lat": 36.20316,
+      "lon": 36.14169,
+      "city": "Hatay"
+    },
+    {
+      "id": "osm:node/11373227999",
+      "name": "Tahtakale AVM",
+      "category": "mall",
+      "lat": 36.18619,
+      "lon": 36.15319,
+      "city": "Hatay",
+      "address": "Dursunlu, Antakya"
+    },
+    {
+      "id": "osm:way/178019518",
+      "name": "Prime Mall",
+      "category": "mall",
+      "lat": 36.22879,
+      "lon": 36.13656,
+      "city": "Hatay"
+    },
+    {
+      "id": "osm:node/9673966654",
+      "name": "İçme Suyu Çeşmesi (Hatay)",
+      "category": "drinking_water",
+      "lat": 36.20291,
+      "lon": 36.16429,
+      "city": "Hatay"
+    },
+    {
+      "id": "osm:node/9673966652",
+      "name": "İçme Suyu Çeşmesi (Hatay)",
+      "category": "drinking_water",
+      "lat": 36.19861,
+      "lon": 36.16607,
+      "city": "Hatay"
+    },
+    {
+      "id": "osm:node/11373170083",
+      "name": "Hacıömer Alpagot Geçici Çadır Alanı",
+      "category": "shelter",
+      "lat": 36.20989,
+      "lon": 36.17702,
+      "city": "Hatay"
+    },
+    {
+      "id": "osm:way/464327101",
+      "name": "TC Trabzon Kanuni Eğitim ve Araştırma Hastanesi - Numune Kampüsü",
+      "category": "hospital",
+      "lat": 41.00535,
+      "lon": 39.7069,
+      "city": "Trabzon"
+    },
+    {
+      "id": "osm:node/6856412907",
+      "name": "Kuzey Göz Hastalıkları Merkezi",
+      "category": "hospital",
+      "lat": 41.00286,
+      "lon": 39.7042,
+      "city": "Trabzon"
+    },
+    {
+      "id": "osm:way/727132038",
+      "name": "İmperial Hastanesi",
+      "category": "hospital",
+      "lat": 41.0082,
+      "lon": 39.72786,
+      "city": "Trabzon"
+    },
+    {
+      "id": "osm:way/465580225",
+      "name": "Yavuz Selim Kemik Hastalıkları ve Rehabilitasyon Hastanesi",
+      "category": "hospital",
+      "lat": 40.995,
+      "lon": 39.72575,
+      "city": "Trabzon"
+    },
+    {
+      "id": "osm:way/451052822",
+      "name": "TC Trabzon Fatih Devlet Hastanesi",
+      "category": "hospital",
+      "lat": 41.00087,
+      "lon": 39.70186,
+      "city": "Trabzon"
+    },
+    {
+      "id": "osm:way/732228921",
+      "name": "Trabzon Ağız Ve Diş Sağlığı Hastanesi",
+      "category": "hospital",
+      "lat": 41.00531,
+      "lon": 39.70082,
+      "city": "Trabzon"
+    },
+    {
+      "id": "osm:way/463720849",
+      "name": "Medical Park Karadeniz Hastanesi",
+      "category": "hospital",
+      "lat": 40.99953,
+      "lon": 39.70017,
+      "city": "Trabzon",
+      "address": "Yavuz Selim Bulvarı"
+    },
+    {
+      "id": "osm:way/464205590",
+      "name": "Ahi Evren Göğüs Kalp Damar Cerrahisi Eğitim ve Araştırma Hastanesi",
+      "category": "hospital",
+      "lat": 40.98733,
+      "lon": 39.69794,
+      "city": "Trabzon"
+    },
+    {
+      "id": "osm:node/7822807145",
+      "name": "Fatih Eczanesi",
+      "category": "pharmacy",
+      "lat": 41.00168,
+      "lon": 39.70002,
+      "city": "Trabzon"
+    },
+    {
+      "id": "osm:node/4596239336",
+      "name": "Şifa Eczanesi",
+      "category": "pharmacy",
+      "lat": 40.99965,
+      "lon": 39.69985,
+      "city": "Trabzon"
+    },
+    {
+      "id": "osm:node/11214161244",
+      "name": "Serranur Eczanesi",
+      "category": "pharmacy",
+      "lat": 40.99195,
+      "lon": 39.70065,
+      "city": "Trabzon"
+    },
+    {
+      "id": "osm:node/11215148837",
+      "name": "Nihal Eczanesi",
+      "category": "pharmacy",
+      "lat": 41.00052,
+      "lon": 39.69474,
+      "city": "Trabzon"
+    },
+    {
+      "id": "osm:node/11215148737",
+      "name": "Ağasar Eczanesi",
+      "category": "pharmacy",
+      "lat": 40.99959,
+      "lon": 39.69493,
+      "city": "Trabzon"
+    },
+    {
+      "id": "osm:node/4774068933",
+      "name": "Bakkaloğlu Eczanesi",
+      "category": "pharmacy",
+      "lat": 40.99987,
+      "lon": 39.69471,
+      "city": "Trabzon"
+    },
+    {
+      "id": "osm:node/4774068934",
+      "name": "Faruk Eczanesi",
+      "category": "pharmacy",
+      "lat": 40.99974,
+      "lon": 39.69472,
+      "city": "Trabzon"
+    },
+    {
+      "id": "osm:node/4774068946",
+      "name": "Pelin Eczanesi",
+      "category": "pharmacy",
+      "lat": 40.99958,
+      "lon": 39.69463,
+      "city": "Trabzon"
+    },
+    {
+      "id": "osm:way/391989874",
+      "name": "Zağnos Vadisi Parkı",
+      "category": "park",
+      "lat": 40.99965,
+      "lon": 39.71564,
+      "city": "Trabzon"
+    },
+    {
+      "id": "osm:way/463944910",
+      "name": "Lozan Parkı",
+      "category": "park",
+      "lat": 41.00432,
+      "lon": 39.70974,
+      "city": "Trabzon"
+    },
+    {
+      "id": "osm:way/981462085",
+      "name": "Trabzon Avni Aker Millet Bahçesi",
+      "category": "park",
+      "lat": 41.00397,
+      "lon": 39.70612,
+      "city": "Trabzon"
+    },
+    {
+      "id": "osm:way/689772123",
+      "name": "Erdoğdu Parkı",
+      "category": "park",
+      "lat": 40.99702,
+      "lon": 39.70674,
+      "city": "Trabzon"
+    },
+    {
+      "id": "osm:way/497411607",
+      "name": "Şahbazoğlu Parkı",
+      "category": "park",
+      "lat": 41.00844,
+      "lon": 39.70595,
+      "city": "Trabzon"
+    },
+    {
+      "id": "osm:way/468096220",
+      "name": "Şehit Asteğmen Coşkun Davulcu Parkı",
+      "category": "park",
+      "lat": 41.00751,
+      "lon": 39.70349,
+      "city": "Trabzon"
+    },
+    {
+      "id": "osm:way/751011416",
+      "name": "Faroz Parkı",
+      "category": "park",
+      "lat": 41.00663,
+      "lon": 39.70199,
+      "city": "Trabzon"
+    },
+    {
+      "id": "osm:node/10032009777",
+      "name": "Kalepark",
+      "category": "park",
+      "lat": 41.00765,
+      "lon": 39.73481,
+      "city": "Trabzon"
+    },
+    {
+      "id": "osm:way/391989864",
+      "name": "İl Halk Kütüphanesi",
+      "category": "library",
+      "lat": 41.00388,
+      "lon": 39.71555,
+      "city": "Trabzon"
+    },
+    {
+      "id": "osm:way/981462069",
+      "name": "Şehit Pilot Yzb. Burak Gençcelep Millet Kıraathanesi",
+      "category": "library",
+      "lat": 41.00392,
+      "lon": 39.70748,
+      "city": "Trabzon"
+    },
+    {
+      "id": "osm:node/7124215665",
+      "name": "Doğan Avm.",
+      "category": "mall",
+      "lat": 41.00464,
+      "lon": 39.71492,
+      "city": "Trabzon"
+    },
+    {
+      "id": "osm:way/376957661",
+      "name": "Rubenis",
+      "category": "mall",
+      "lat": 41.0051,
+      "lon": 39.71612,
+      "city": "Trabzon"
+    },
+    {
+      "id": "osm:node/4407350996",
+      "name": "Boyner Meydan",
+      "category": "mall",
+      "lat": 41.00468,
+      "lon": 39.73074,
+      "city": "Trabzon"
+    },
+    {
+      "id": "osm:way/157111157",
+      "name": "Forum Trabzon",
+      "category": "mall",
+      "lat": 40.99981,
+      "lon": 39.76129,
+      "city": "Trabzon",
+      "address": "Devlet Sahil Yolu Caddesi"
+    },
+    {
+      "id": "osm:node/6920273285",
+      "name": "İçme Suyu Çeşmesi (Trabzon)",
+      "category": "drinking_water",
+      "lat": 41.00323,
+      "lon": 39.71831,
+      "city": "Trabzon"
+    },
+    {
+      "id": "osm:node/7003996685",
+      "name": "Free taps",
+      "category": "drinking_water",
+      "lat": 41.00618,
+      "lon": 39.7235,
+      "city": "Trabzon"
+    },
+    {
+      "id": "osm:node/6996587007",
+      "name": "Free taps",
+      "category": "drinking_water",
+      "lat": 41.00793,
+      "lon": 39.72169,
+      "city": "Trabzon"
+    },
+    {
+      "id": "osm:node/10831666460",
+      "name": "İçme Suyu Çeşmesi (Trabzon)",
+      "category": "drinking_water",
+      "lat": 41.00478,
+      "lon": 39.70781,
+      "city": "Trabzon"
+    },
+    {
+      "id": "osm:node/10832232454",
+      "name": "İçme Suyu Çeşmesi (Trabzon)",
+      "category": "drinking_water",
+      "lat": 41.00542,
+      "lon": 39.73047,
+      "city": "Trabzon"
+    },
+    {
+      "id": "osm:node/6793599836",
+      "name": "İçme Suyu Çeşmesi (Trabzon)",
+      "category": "drinking_water",
+      "lat": 41.00527,
+      "lon": 39.7312,
+      "city": "Trabzon"
+    },
+    {
+      "id": "osm:node/11100238283",
+      "name": "İçme Suyu Çeşmesi (Trabzon)",
+      "category": "drinking_water",
+      "lat": 41.00066,
+      "lon": 39.69542,
+      "city": "Trabzon"
+    },
+    {
+      "id": "osm:node/4774068995",
+      "name": "İçme Suyu Çeşmesi (Trabzon)",
+      "category": "drinking_water",
+      "lat": 40.99856,
+      "lon": 39.69541,
+      "city": "Trabzon"
+    },
+    {
+      "id": "osm:way/478417248",
+      "name": "Balıkçı Barınakları",
+      "category": "shelter",
+      "lat": 41.00902,
+      "lon": 39.70581,
+      "city": "Trabzon"
+    },
+    {
+      "id": "osm:way/728198257",
+      "name": "Balıkçı Barınakları",
+      "category": "shelter",
+      "lat": 41.00923,
+      "lon": 39.70409,
+      "city": "Trabzon"
+    },
+    {
+      "id": "osm:way/1196056468",
+      "name": "Acil Toplanma Alanı / Sığınak (Trabzon)",
+      "category": "shelter",
+      "lat": 41.01054,
+      "lon": 39.72887,
+      "city": "Trabzon"
+    },
+    {
+      "id": "osm:way/1196045618",
+      "name": "Acil Toplanma Alanı / Sığınak (Trabzon)",
+      "category": "shelter",
+      "lat": 41.0087,
+      "lon": 39.73217,
+      "city": "Trabzon"
+    },
+    {
+      "id": "osm:way/1196045617",
+      "name": "Acil Toplanma Alanı / Sığınak (Trabzon)",
+      "category": "shelter",
+      "lat": 41.00867,
+      "lon": 39.73222,
+      "city": "Trabzon"
+    },
+    {
+      "id": "osm:way/1196045615",
+      "name": "Acil Toplanma Alanı / Sığınak (Trabzon)",
+      "category": "shelter",
+      "lat": 41.00867,
+      "lon": 39.73229,
+      "city": "Trabzon"
+    },
+    {
+      "id": "osm:way/1196045616",
+      "name": "Acil Toplanma Alanı / Sığınak (Trabzon)",
+      "category": "shelter",
+      "lat": 41.00873,
+      "lon": 39.73224,
+      "city": "Trabzon"
+    },
+    {
+      "id": "osm:way/1196056473",
+      "name": "Acil Toplanma Alanı / Sığınak (Trabzon)",
+      "category": "shelter",
+      "lat": 41.01018,
+      "lon": 39.73227,
+      "city": "Trabzon"
+    },
+    {
+      "id": "osm:way/497876577",
+      "name": "Büyük Anadolu Hastanesi Çiftlik Şubesi",
+      "category": "hospital",
+      "lat": 41.28721,
+      "lon": 36.33166,
+      "city": "Samsun"
+    },
+    {
+      "id": "osm:way/890117586",
+      "name": "OMÜ Tıp Fakültesi Sağlık Merkezi",
+      "category": "hospital",
+      "lat": 41.28951,
+      "lon": 36.33101,
+      "city": "Samsun"
+    },
+    {
+      "id": "osm:way/497867621",
+      "name": "Özel İlgi Tıp Merkezi",
+      "category": "hospital",
+      "lat": 41.29085,
+      "lon": 36.33106,
+      "city": "Samsun"
+    },
+    {
+      "id": "osm:way/499615087",
+      "name": "Samsun Gazi Devlet Hastanesi",
+      "category": "hospital",
+      "lat": 41.27978,
+      "lon": 36.33166,
+      "city": "Samsun"
+    },
+    {
+      "id": "osm:way/1558614059",
+      "name": "Samsun Operatör Doktor Kamil Furtun Göğüs Hastalikları ve Cerrahisi Hastanesi",
+      "category": "hospital",
+      "lat": 41.28155,
+      "lon": 36.32082,
+      "city": "Samsun"
+    },
+    {
+      "id": "osm:way/1558614061",
+      "name": "Doktor Mehmet Aydın Sağlık Kompleksi",
+      "category": "hospital",
+      "lat": 41.28129,
+      "lon": 36.32091,
+      "city": "Samsun"
+    },
+    {
+      "id": "osm:way/499851633",
+      "name": "Samsun Fizik Tedavi ve Rehabilitasyon Hastanesi",
+      "category": "hospital",
+      "lat": 41.28167,
+      "lon": 36.3205,
+      "city": "Samsun"
+    },
+    {
+      "id": "osm:way/499335019",
+      "name": "Liman Hastanesi",
+      "category": "hospital",
+      "lat": 41.29646,
+      "lon": 36.3325,
+      "city": "Samsun"
+    },
+    {
+      "id": "osm:node/11694950870",
+      "name": "Efe Eczanesi",
+      "category": "pharmacy",
+      "lat": 41.27753,
+      "lon": 36.33485,
+      "city": "Samsun"
+    },
+    {
+      "id": "osm:node/11694950272",
+      "name": "Derman Eczanesi",
+      "category": "pharmacy",
+      "lat": 41.27744,
+      "lon": 36.3349,
+      "city": "Samsun"
+    },
+    {
+      "id": "osm:node/11694950970",
+      "name": "Canalp Eczanesi",
+      "category": "pharmacy",
+      "lat": 41.27713,
+      "lon": 36.33441,
+      "city": "Samsun"
+    },
+    {
+      "id": "osm:node/11694950271",
+      "name": "Acil Şifa Eczanesi",
+      "category": "pharmacy",
+      "lat": 41.27659,
+      "lon": 36.33479,
+      "city": "Samsun"
+    },
+    {
+      "id": "osm:node/11694950969",
+      "name": "Seven Eczanesi",
+      "category": "pharmacy",
+      "lat": 41.2765,
+      "lon": 36.33491,
+      "city": "Samsun"
+    },
+    {
+      "id": "osm:node/11694950270",
+      "name": "Sahara Eczanesi",
+      "category": "pharmacy",
+      "lat": 41.27635,
+      "lon": 36.33487,
+      "city": "Samsun"
+    },
+    {
+      "id": "osm:node/14141404442",
+      "name": "İlyasköy Eczanesi",
+      "category": "pharmacy",
+      "lat": 41.27603,
+      "lon": 36.32533,
+      "city": "Samsun"
+    },
+    {
+      "id": "osm:node/11691695671",
+      "name": "Gündüz Eczanesi",
+      "category": "pharmacy",
+      "lat": 41.27062,
+      "lon": 36.32567,
+      "city": "Samsun"
+    },
+    {
+      "id": "osm:node/6369780898",
+      "name": "Otopark",
+      "category": "park",
+      "lat": 41.29365,
+      "lon": 36.33393,
+      "city": "Samsun"
+    },
+    {
+      "id": "osm:way/419289490",
+      "name": "Ali Baba Parkı",
+      "category": "park",
+      "lat": 41.27768,
+      "lon": 36.33345,
+      "city": "Samsun"
+    },
+    {
+      "id": "osm:way/499619995",
+      "name": "Gazi Ethem Parkı",
+      "category": "park",
+      "lat": 41.27532,
+      "lon": 36.32902,
+      "city": "Samsun"
+    },
+    {
+      "id": "osm:way/499619996",
+      "name": "Tuna Parkı",
+      "category": "park",
+      "lat": 41.275,
+      "lon": 36.32945,
+      "city": "Samsun"
+    },
+    {
+      "id": "osm:way/499619989",
+      "name": "Süleyman Şah Parkı",
+      "category": "park",
+      "lat": 41.27374,
+      "lon": 36.33329,
+      "city": "Samsun"
+    },
+    {
+      "id": "osm:way/499506575",
+      "name": "Öğretmenler Parkı",
+      "category": "park",
+      "lat": 41.2756,
+      "lon": 36.342,
+      "city": "Samsun"
+    },
+    {
+      "id": "osm:way/498244357",
+      "name": "Selim Ayla Ekolojik Yaşam Alanı",
+      "category": "park",
+      "lat": 41.27797,
+      "lon": 36.3462,
+      "city": "Samsun"
+    },
+    {
+      "id": "osm:way/499471226",
+      "name": "Uğur Mumcu Parkı",
+      "category": "park",
+      "lat": 41.27692,
+      "lon": 36.34561,
+      "city": "Samsun"
+    },
+    {
+      "id": "osm:relation/17821630",
+      "name": "Bulvar AVM",
+      "category": "mall",
+      "lat": 41.28894,
+      "lon": 36.33381,
+      "city": "Samsun"
+    },
+    {
+      "id": "osm:way/268316659",
+      "name": "Piazza AVM",
+      "category": "mall",
+      "lat": 41.2765,
+      "lon": 36.3537,
+      "city": "Samsun"
+    },
+    {
+      "id": "osm:way/1430201172",
+      "name": "DevGross",
+      "category": "mall",
+      "lat": 41.31117,
+      "lon": 36.30156,
+      "city": "Samsun"
+    },
+    {
+      "id": "osm:way/547302479",
+      "name": "Lovelet Outlet Alışveriş Merkezi",
+      "category": "mall",
+      "lat": 41.26469,
+      "lon": 36.37869,
+      "city": "Samsun"
+    },
+    {
+      "id": "osm:node/6984492891",
+      "name": "Free taps",
+      "category": "drinking_water",
+      "lat": 41.29001,
+      "lon": 36.33625,
+      "city": "Samsun"
+    },
+    {
+      "id": "osm:node/14104646765",
+      "name": "İçme Suyu Çeşmesi (Samsun)",
+      "category": "drinking_water",
+      "lat": 41.29086,
+      "lon": 36.33671,
+      "city": "Samsun"
+    },
+    {
+      "id": "osm:node/4173004087",
+      "name": "İçme Suyu Çeşmesi (Samsun)",
+      "category": "drinking_water",
+      "lat": 41.28654,
+      "lon": 36.34645,
+      "city": "Samsun"
+    },
+    {
+      "id": "osm:node/6988172815",
+      "name": "Free taps",
+      "category": "drinking_water",
+      "lat": 41.30273,
+      "lon": 36.33064,
+      "city": "Samsun"
+    },
+    {
+      "id": "osm:node/6988172814",
+      "name": "Free taps",
+      "category": "drinking_water",
+      "lat": 41.32049,
+      "lon": 36.3251,
+      "city": "Samsun"
+    },
+    {
+      "id": "osm:node/6988200486",
+      "name": "İçme Suyu Çeşmesi (Samsun)",
+      "category": "drinking_water",
+      "lat": 41.32059,
+      "lon": 36.32476,
+      "city": "Samsun"
+    },
+    {
+      "id": "osm:node/4172928925",
+      "name": "Acil Toplanma Alanı / Sığınak (Samsun)",
+      "category": "shelter",
+      "lat": 41.28586,
+      "lon": 36.34477,
+      "city": "Samsun"
+    },
+    {
+      "id": "osm:node/4945060123",
+      "name": "Acil Toplanma Alanı / Sığınak (Samsun)",
+      "category": "shelter",
+      "lat": 41.27405,
+      "lon": 36.33379,
+      "city": "Samsun"
+    },
+    {
+      "id": "osm:node/4193876681",
+      "name": "Acil Toplanma Alanı / Sığınak (Samsun)",
+      "category": "shelter",
+      "lat": 41.27765,
+      "lon": 36.3521,
+      "city": "Samsun"
+    },
+    {
+      "id": "osm:way/1125267478",
+      "name": "Acil Toplanma Alanı / Sığınak (Samsun)",
+      "category": "shelter",
+      "lat": 41.31417,
+      "lon": 36.33667,
+      "city": "Samsun"
+    },
+    {
+      "id": "osm:node/13142231873",
+      "name": "Baruthane Tramvay Durağı",
+      "category": "shelter",
+      "lat": 41.32084,
+      "lon": 36.32096,
+      "city": "Samsun"
+    },
+    {
+      "id": "osm:way/475213937",
+      "name": "Palandöken Devlet Hastanesi",
+      "category": "hospital",
+      "lat": 39.90075,
+      "lon": 41.26775,
+      "city": "Erzurum"
+    },
+    {
+      "id": "osm:way/376978171",
+      "name": "Numune Hastanesi",
+      "category": "hospital",
+      "lat": 39.90904,
+      "lon": 41.26692,
+      "city": "Erzurum"
+    },
+    {
+      "id": "osm:way/507482002",
+      "name": "Özel Buhara Hastanesi",
+      "category": "hospital",
+      "lat": 39.89615,
+      "lon": 41.27277,
+      "city": "Erzurum"
+    },
+    {
+      "id": "osm:way/1574769833",
+      "name": "Atatürk Üniversitesi Araştırma Hastanesi",
+      "category": "hospital",
+      "lat": 39.89676,
+      "lon": 41.241,
+      "city": "Erzurum"
+    },
+    {
+      "id": "osm:way/401171482",
+      "name": "Erzurum Bölge Eğitim Ve Araştırma Hastanesi",
+      "category": "hospital",
+      "lat": 39.88761,
+      "lon": 41.23661,
+      "city": "Erzurum"
+    },
+    {
+      "id": "osm:node/10250978113",
+      "name": "Liva İngeç Eczanesi",
+      "category": "pharmacy",
+      "lat": 39.91231,
+      "lon": 41.26136,
+      "city": "Erzurum"
+    },
+    {
+      "id": "osm:node/10250971315",
+      "name": "Bahar Eczanesi",
+      "category": "pharmacy",
+      "lat": 39.90851,
+      "lon": 41.2551,
+      "city": "Erzurum"
+    },
+    {
+      "id": "osm:node/10250978115",
+      "name": "Bayramoğlu Eczanesi",
+      "category": "pharmacy",
+      "lat": 39.91116,
+      "lon": 41.25046,
+      "city": "Erzurum"
+    },
+    {
+      "id": "osm:node/5065812350",
+      "name": "Dadaş Eczanesi",
+      "category": "pharmacy",
+      "lat": 39.88879,
+      "lon": 41.26381,
+      "city": "Erzurum"
+    },
+    {
+      "id": "osm:node/10247786617",
+      "name": "Engin Eczanesi",
+      "category": "pharmacy",
+      "lat": 39.88793,
+      "lon": 41.26339,
+      "city": "Erzurum"
+    },
+    {
+      "id": "osm:node/10247796335",
+      "name": "Dolunay Eczanesi",
+      "category": "pharmacy",
+      "lat": 39.88724,
+      "lon": 41.26257,
+      "city": "Erzurum"
+    },
+    {
+      "id": "osm:node/10253480412",
+      "name": "Derya Eczanesi",
+      "category": "pharmacy",
+      "lat": 39.88468,
+      "lon": 41.27439,
+      "city": "Erzurum"
+    },
+    {
+      "id": "osm:node/10253480411",
+      "name": "Yılmaz Eczanesi",
+      "category": "pharmacy",
+      "lat": 39.88445,
+      "lon": 41.27439,
+      "city": "Erzurum"
+    },
+    {
+      "id": "osm:node/13806649440",
+      "name": "Statue Center",
+      "category": "park",
+      "lat": 39.89815,
+      "lon": 41.26527,
+      "city": "Erzurum",
+      "address": "15 Temmuz Şehitler Caddaesi, Adnan Menderes Mahallesi, Palandöken"
+    },
+    {
+      "id": "osm:way/468247966",
+      "name": "EBB Kentsel Dönüşüm 1. Etap",
+      "category": "park",
+      "lat": 39.90756,
+      "lon": 41.27667,
+      "city": "Erzurum"
+    },
+    {
+      "id": "osm:way/357489085",
+      "name": "100. Yıl Parkı",
+      "category": "park",
+      "lat": 39.90581,
+      "lon": 41.25794,
+      "city": "Erzurum"
+    },
+    {
+      "id": "osm:way/357489040",
+      "name": "Tavşanlı Parkı",
+      "category": "park",
+      "lat": 39.91072,
+      "lon": 41.26112,
+      "city": "Erzurum"
+    },
+    {
+      "id": "osm:way/396002834",
+      "name": "Şefik DADAŞ Parkı",
+      "category": "park",
+      "lat": 39.89964,
+      "lon": 41.27756,
+      "city": "Erzurum"
+    },
+    {
+      "id": "osm:way/307837938",
+      "name": "Muhsin YAZICIOĞLU Parkı",
+      "category": "park",
+      "lat": 39.91376,
+      "lon": 41.26827,
+      "city": "Erzurum"
+    },
+    {
+      "id": "osm:way/392258732",
+      "name": "Mevlana Vadisi Parkı",
+      "category": "park",
+      "lat": 39.89337,
+      "lon": 41.26168,
+      "city": "Erzurum"
+    },
+    {
+      "id": "osm:way/375408435",
+      "name": "Çeçenistan Çay Bahçesi",
+      "category": "park",
+      "lat": 39.88955,
+      "lon": 41.268,
+      "city": "Erzurum"
+    },
+    {
+      "id": "osm:node/1399184773",
+      "name": "Kütüphane",
+      "category": "library",
+      "lat": 39.90119,
+      "lon": 41.2457,
+      "city": "Erzurum"
+    },
+    {
+      "id": "osm:node/14426488162",
+      "name": "ETÜ Kütüphanesi",
+      "category": "library",
+      "lat": 39.91943,
+      "lon": 41.23859,
+      "city": "Erzurum"
+    },
+    {
+      "id": "osm:way/375408676",
+      "name": "Serra City avm",
+      "category": "mall",
+      "lat": 39.90544,
+      "lon": 41.26993,
+      "city": "Erzurum",
+      "address": "Cumhuriyet Cad, muratpaşa, yakutiye"
+    },
+    {
+      "id": "osm:way/395302260",
+      "name": "Dumlu AVM",
+      "category": "mall",
+      "lat": 39.90551,
+      "lon": 41.27149,
+      "city": "Erzurum"
+    },
+    {
+      "id": "osm:way/1059220560",
+      "name": "TEMA AVM",
+      "category": "mall",
+      "lat": 39.90629,
+      "lon": 41.27414,
+      "city": "Erzurum"
+    },
+    {
+      "id": "osm:way/376979903",
+      "name": "Forum Erzurum",
+      "category": "mall",
+      "lat": 39.88995,
+      "lon": 41.26664,
+      "city": "Erzurum"
+    },
+    {
+      "id": "osm:way/543229809",
+      "name": "Güvendik",
+      "category": "mall",
+      "lat": 39.89011,
+      "lon": 41.26463,
+      "city": "Erzurum"
+    },
+    {
+      "id": "osm:way/468233460",
+      "name": "MNG Avm",
+      "category": "mall",
+      "lat": 39.91159,
+      "lon": 41.25147,
+      "city": "Erzurum"
+    },
+    {
+      "id": "osm:node/9806210815",
+      "name": "İçme Suyu Çeşmesi (Erzurum)",
+      "category": "drinking_water",
+      "lat": 39.9063,
+      "lon": 41.27278,
+      "city": "Erzurum"
+    },
+    {
+      "id": "osm:node/9806134724",
+      "name": "İçme Suyu Çeşmesi (Erzurum)",
+      "category": "drinking_water",
+      "lat": 39.90625,
+      "lon": 41.27388,
+      "city": "Erzurum"
+    },
+    {
+      "id": "osm:node/6647615186",
+      "name": "İçme Suyu Çeşmesi (Erzurum)",
+      "category": "drinking_water",
+      "lat": 39.90874,
+      "lon": 41.27382,
+      "city": "Erzurum"
+    },
+    {
+      "id": "osm:node/6647615085",
+      "name": "İçme Suyu Çeşmesi (Erzurum)",
+      "category": "drinking_water",
+      "lat": 39.91073,
+      "lon": 41.27182,
+      "city": "Erzurum"
+    },
+    {
+      "id": "osm:node/6647615087",
+      "name": "İçme Suyu Çeşmesi (Erzurum)",
+      "category": "drinking_water",
+      "lat": 39.90616,
+      "lon": 41.27743,
+      "city": "Erzurum"
+    },
+    {
+      "id": "osm:node/6647615185",
+      "name": "İçme Suyu Çeşmesi (Erzurum)",
+      "category": "drinking_water",
+      "lat": 39.91035,
+      "lon": 41.27379,
+      "city": "Erzurum"
+    },
+    {
+      "id": "osm:node/9806209630",
+      "name": "İçme Suyu Çeşmesi (Erzurum)",
+      "category": "drinking_water",
+      "lat": 39.90761,
+      "lon": 41.27708,
+      "city": "Erzurum"
+    },
+    {
+      "id": "osm:node/12139957139",
+      "name": "İçme Suyu Çeşmesi (Erzurum)",
+      "category": "drinking_water",
+      "lat": 39.91514,
+      "lon": 41.26822,
+      "city": "Erzurum"
+    },
+    {
+      "id": "osm:way/1537755229",
+      "name": "Acil Toplanma Alanı / Sığınak (Erzurum)",
+      "category": "shelter",
+      "lat": 39.89045,
+      "lon": 41.23267,
+      "city": "Erzurum"
+    },
+    {
+      "id": "osm:way/1537755228",
+      "name": "Acil Toplanma Alanı / Sığınak (Erzurum)",
+      "category": "shelter",
+      "lat": 39.89041,
+      "lon": 41.23263,
+      "city": "Erzurum"
+    },
+    {
+      "id": "osm:way/1537755234",
+      "name": "Acil Toplanma Alanı / Sığınak (Erzurum)",
+      "category": "shelter",
+      "lat": 39.89062,
+      "lon": 41.23196,
+      "city": "Erzurum"
+    },
+    {
+      "id": "osm:way/1537755235",
+      "name": "Acil Toplanma Alanı / Sığınak (Erzurum)",
+      "category": "shelter",
+      "lat": 39.89075,
+      "lon": 41.23176,
+      "city": "Erzurum"
+    },
+    {
+      "id": "osm:way/1253246129",
+      "name": "Özel Fora Fizik Tedavi ve Rehabilitasyon Tıp Merkezi",
+      "category": "hospital",
+      "lat": 39.77397,
+      "lon": 30.52088,
+      "city": "Eskişehir"
+    },
+    {
+      "id": "osm:way/263141893",
+      "name": "Yunus Emre Devlet Hastanesi İki Eylül Hizmet Binası (Fiziksel Tıp ve Rehabilitasyon)",
+      "category": "hospital",
+      "lat": 39.77265,
+      "lon": 30.51196,
+      "city": "Eskişehir",
+      "address": "Ercan Sokak No:1, Kırmızıtoprak Mahallesi, Odunpazarı"
+    },
+    {
+      "id": "osm:way/368621252",
+      "name": "Özel Maviay Göz Hastanesi",
+      "category": "hospital",
+      "lat": 39.77,
+      "lon": 30.53076,
+      "city": "Eskişehir"
+    },
+    {
+      "id": "osm:way/297727263",
+      "name": "Özel Eskişehir Anadolu Hastanesi",
+      "category": "hospital",
+      "lat": 39.76725,
+      "lon": 30.51393,
+      "city": "Eskişehir",
+      "address": "Kıbrıs şehitleri caddesi No:55, akarbaşı, odunpazarı"
+    },
+    {
+      "id": "osm:way/276177527",
+      "name": "Acıbadem Eskişehir Hastanesi",
+      "category": "hospital",
+      "lat": 39.78497,
+      "lon": 30.49515,
+      "city": "Eskişehir"
+    },
+    {
+      "id": "osm:way/124431937",
+      "name": "Özel Anadolu Yaşam Hastanesi",
+      "category": "hospital",
+      "lat": 39.79518,
+      "lon": 30.53504,
+      "city": "Eskişehir",
+      "address": "Çevre Yolu No:1, Fevzi Çakmak Mah., Tepebaşı"
+    },
+    {
+      "id": "osm:way/466354357",
+      "name": "Özel Ümit Vişnelik Hastanesi",
+      "category": "hospital",
+      "lat": 39.76238,
+      "lon": 30.49962,
+      "city": "Eskişehir",
+      "address": "Şehit Yusuf Turgut Sokak No:3, Vişnelik Mahallesi, Odunpazarı"
+    },
+    {
+      "id": "osm:way/276239719",
+      "name": "Yunus Emre Devlet Hastanesi",
+      "category": "hospital",
+      "lat": 39.78568,
+      "lon": 30.48901,
+      "city": "Eskişehir",
+      "address": "Fevzi Çakmak Caddesi No:1"
+    },
+    {
+      "id": "osm:node/3729221604",
+      "name": "Şahin Eczanesi",
+      "category": "pharmacy",
+      "lat": 39.76876,
+      "lon": 30.51197,
+      "city": "Eskişehir"
+    },
+    {
+      "id": "osm:node/3270123801",
+      "name": "Handan Eczanesi",
+      "category": "pharmacy",
+      "lat": 39.7686,
+      "lon": 30.50563,
+      "city": "Eskişehir"
+    },
+    {
+      "id": "osm:node/3270123800",
+      "name": "Çobanoğlu Eczanesi",
+      "category": "pharmacy",
+      "lat": 39.7674,
+      "lon": 30.50654,
+      "city": "Eskişehir"
+    },
+    {
+      "id": "osm:node/3270123797",
+      "name": "Nurselin Eczanesi",
+      "category": "pharmacy",
+      "lat": 39.76449,
+      "lon": 30.51004,
+      "city": "Eskişehir"
+    },
+    {
+      "id": "osm:node/3270123799",
+      "name": "Selman Eczanesi",
+      "category": "pharmacy",
+      "lat": 39.76437,
+      "lon": 30.50927,
+      "city": "Eskişehir"
+    },
+    {
+      "id": "osm:node/3270123798",
+      "name": "Erhan Eczanesi",
+      "category": "pharmacy",
+      "lat": 39.76433,
+      "lon": 30.50911,
+      "city": "Eskişehir"
+    },
+    {
+      "id": "osm:node/11035542614",
+      "name": "Ekin Başak Eczanesi",
+      "category": "pharmacy",
+      "lat": 39.76072,
+      "lon": 30.51025,
+      "city": "Eskişehir"
+    },
+    {
+      "id": "osm:node/11035545509",
+      "name": "Yüksel Eczanesi",
+      "category": "pharmacy",
+      "lat": 39.75995,
+      "lon": 30.51197,
+      "city": "Eskişehir"
+    },
+    {
+      "id": "osm:way/1178560320",
+      "name": "Havacılar Parkı",
+      "category": "park",
+      "lat": 39.75619,
+      "lon": 30.51007,
+      "city": "Eskişehir"
+    },
+    {
+      "id": "osm:way/297727261",
+      "name": "75.Yıl Parkı",
+      "category": "park",
+      "lat": 39.75689,
+      "lon": 30.50618,
+      "city": "Eskişehir"
+    },
+    {
+      "id": "osm:way/441333220",
+      "name": "Sultan Önü Park",
+      "category": "park",
+      "lat": 39.75681,
+      "lon": 30.50504,
+      "city": "Eskişehir"
+    },
+    {
+      "id": "osm:way/441333221",
+      "name": "Şehit Alihaydar Kaya Parkı",
+      "category": "park",
+      "lat": 39.75638,
+      "lon": 30.50158,
+      "city": "Eskişehir"
+    },
+    {
+      "id": "osm:way/446514650",
+      "name": "Hacı Bektaşı Veli Parkı",
+      "category": "park",
+      "lat": 39.75392,
+      "lon": 30.50579,
+      "city": "Eskişehir"
+    },
+    {
+      "id": "osm:way/498580481",
+      "name": "Engelsiz Park",
+      "category": "park",
+      "lat": 39.75485,
+      "lon": 30.49662,
+      "city": "Eskişehir"
+    },
+    {
+      "id": "osm:way/751558504",
+      "name": "Meşe Parkı",
+      "category": "park",
+      "lat": 39.75022,
+      "lon": 30.50642,
+      "city": "Eskişehir"
+    },
+    {
+      "id": "osm:way/452399910",
+      "name": "Şehit Serkan Özaydın Parkı",
+      "category": "park",
+      "lat": 39.74858,
+      "lon": 30.51275,
+      "city": "Eskişehir"
+    },
+    {
+      "id": "osm:way/664703259",
+      "name": "Eskişehir İl Halk Kütüphanesi",
+      "category": "library",
+      "lat": 39.77125,
+      "lon": 30.51576,
+      "city": "Eskişehir",
+      "address": "Reşadiye Caddesi No:16, Arifiye Mahallesi, Odunpazarı"
+    },
+    {
+      "id": "osm:way/761605589",
+      "name": "Kütüphane",
+      "category": "library",
+      "lat": 39.79113,
+      "lon": 30.49908,
+      "city": "Eskişehir",
+      "address": "Anadolu Üniversitesi Yunus Emre Kampüsü, Yeşiltepe, Tepebaşı"
+    },
+    {
+      "id": "osm:way/698348928",
+      "name": "Odunpazarı İlçe Halk Kütüphanesi",
+      "category": "library",
+      "lat": 39.76948,
+      "lon": 30.486,
+      "city": "Eskişehir"
+    },
+    {
+      "id": "osm:way/275550317",
+      "name": "Kütüphane",
+      "category": "library",
+      "lat": 39.75092,
+      "lon": 30.48456,
+      "city": "Eskişehir"
+    },
+    {
+      "id": "osm:way/470561914",
+      "name": "Okuma Salonu",
+      "category": "library",
+      "lat": 39.75192,
+      "lon": 30.48143,
+      "city": "Eskişehir"
+    },
+    {
+      "id": "osm:node/12195203050",
+      "name": "Merkez Kütüphane",
+      "category": "library",
+      "lat": 39.81618,
+      "lon": 30.53079,
+      "city": "Eskişehir"
+    },
+    {
+      "id": "osm:way/1374862118",
+      "name": "Saldan Plaza",
+      "category": "mall",
+      "lat": 39.77664,
+      "lon": 30.51966,
+      "city": "Eskişehir",
+      "address": "Şen Sokak No:2, Cumhuriye Mah., Tepebaşı"
+    },
+    {
+      "id": "osm:way/271072865",
+      "name": "Kanatlı AVM",
+      "category": "mall",
+      "lat": 39.77906,
+      "lon": 30.51371,
+      "city": "Eskişehir"
+    },
+    {
+      "id": "osm:node/9405936760",
+      "name": "Hanımeli Sokağı",
+      "category": "mall",
+      "lat": 39.77924,
+      "lon": 30.51373,
+      "city": "Eskişehir",
+      "address": "Nurhan Sokak, Hoşnudiye Mahallesi, TEPEBAŞI"
+    },
+    {
+      "id": "osm:way/207891035",
+      "name": "Espark AVM",
+      "category": "mall",
+      "lat": 39.78259,
+      "lon": 30.51053,
+      "city": "Eskişehir",
+      "address": "Yılmaz Büyükerşen Bulvarı No:21, Eskibağlar Mahallesi, Tepebaşı"
+    },
+    {
+      "id": "osm:way/982798095",
+      "name": "Cassaba Modern",
+      "category": "mall",
+      "lat": 39.78413,
+      "lon": 30.49991,
+      "city": "Eskişehir",
+      "address": "770. Sokak, Hosnudiye Mahallesi, Tepebaşı"
+    },
+    {
+      "id": "osm:way/326694606",
+      "name": "Özdilek Eskişehir AVM",
+      "category": "mall",
+      "lat": 39.78405,
+      "lon": 30.49761,
+      "city": "Eskişehir",
+      "address": "Doğruer No:1, Hoşnudiye, Tepebaşı"
+    },
+    {
+      "id": "osm:way/275252839",
+      "name": "VEGA Outlet",
+      "category": "mall",
+      "lat": 39.78072,
+      "lon": 30.47793,
+      "city": "Eskişehir"
+    },
+    {
+      "id": "osm:node/5262054571",
+      "name": "Tilia City",
+      "category": "mall",
+      "lat": 39.74065,
+      "lon": 30.5313,
+      "city": "Eskişehir"
+    },
+    {
+      "id": "osm:node/4331200157",
+      "name": "İçme Suyu Çeşmesi (Eskişehir)",
+      "category": "drinking_water",
+      "lat": 39.76675,
+      "lon": 30.52374,
+      "city": "Eskişehir"
+    },
+    {
+      "id": "osm:node/4380268524",
+      "name": "Şadırvan",
+      "category": "drinking_water",
+      "lat": 39.76321,
+      "lon": 30.52569,
+      "city": "Eskişehir"
+    },
+    {
+      "id": "osm:node/4380889478",
+      "name": "İçme Suyu Çeşmesi (Eskişehir)",
+      "category": "drinking_water",
+      "lat": 39.76124,
+      "lon": 30.5265,
+      "city": "Eskişehir"
+    },
+    {
+      "id": "osm:node/11061239222",
+      "name": "İçme Suyu Çeşmesi (Eskişehir)",
+      "category": "drinking_water",
+      "lat": 39.75997,
+      "lon": 30.52972,
+      "city": "Eskişehir"
+    },
+    {
+      "id": "osm:node/11061179734",
+      "name": "İçme Suyu Çeşmesi (Eskişehir)",
+      "category": "drinking_water",
+      "lat": 39.7597,
+      "lon": 30.52986,
+      "city": "Eskişehir"
+    },
+    {
+      "id": "osm:node/4380940552",
+      "name": "Çam Çeşmesi",
+      "category": "drinking_water",
+      "lat": 39.75888,
+      "lon": 30.52779,
+      "city": "Eskişehir"
+    },
+    {
+      "id": "osm:node/11061222535",
+      "name": "İçme Suyu Çeşmesi (Eskişehir)",
+      "category": "drinking_water",
+      "lat": 39.75932,
+      "lon": 30.5299,
+      "city": "Eskişehir"
+    },
+    {
+      "id": "osm:node/12145193700",
+      "name": "Acil Toplanma Alanı / Sığınak (Eskişehir)",
+      "category": "shelter",
+      "lat": 39.7807,
+      "lon": 30.52811,
+      "city": "Eskişehir"
+    },
+    {
+      "id": "osm:node/12145193525",
+      "name": "Acil Toplanma Alanı / Sığınak (Eskişehir)",
+      "category": "shelter",
+      "lat": 39.78056,
+      "lon": 30.52943,
+      "city": "Eskişehir"
+    },
+    {
+      "id": "osm:node/12143429044",
+      "name": "Acil Toplanma Alanı / Sığınak (Eskişehir)",
+      "category": "shelter",
+      "lat": 39.78085,
+      "lon": 30.51048,
+      "city": "Eskişehir"
+    },
+    {
+      "id": "osm:node/10058896545",
+      "name": "Muskacı Recep Hoca Durağı",
+      "category": "shelter",
+      "lat": 39.7928,
+      "lon": 30.52332,
+      "city": "Eskişehir"
+    },
+    {
+      "id": "osm:node/12142094190",
+      "name": "Afet ve Acil Durum Toplanma Alanı",
+      "category": "shelter",
+      "lat": 39.799,
+      "lon": 30.51778,
+      "city": "Eskişehir"
+    },
+    {
+      "id": "osm:way/499336906",
+      "name": "Türk Dünyası Dede Korkut Parkı",
+      "category": "shelter",
+      "lat": 39.76546,
+      "lon": 30.49508,
+      "city": "Eskişehir"
+    },
+    {
+      "id": "osm:way/700549509",
+      "name": "Türk Dünyası Dede Korkut Parkı",
+      "category": "shelter",
+      "lat": 39.7647,
+      "lon": 30.49556,
+      "city": "Eskişehir"
+    },
+    {
+      "id": "osm:way/700549508",
+      "name": "Türk Dünyası Dede Korkut Parkı",
+      "category": "shelter",
+      "lat": 39.76509,
+      "lon": 30.4951,
+      "city": "Eskişehir"
+    },
+    {
+      "id": "osm:way/498170611",
+      "name": "Özel Dünyapark Doğum Hastanesi",
+      "category": "hospital",
+      "lat": 37.91677,
+      "lon": 40.23317,
+      "city": "Diyarbakır"
+    },
+    {
+      "id": "osm:way/326541873",
+      "name": "Diyarlife Hastanesi",
+      "category": "hospital",
+      "lat": 37.91649,
+      "lon": 40.23381,
+      "city": "Diyarbakır",
+      "address": "Ali Emiri Caddesi"
+    },
+    {
+      "id": "osm:way/669971026",
+      "name": "Bower Hospital",
+      "category": "hospital",
+      "lat": 37.91701,
+      "lon": 40.2365,
+      "city": "Diyarbakır",
+      "address": "Elazığ Bulvarı No:2, Yenişehir Mah., Yenişehir"
+    },
+    {
+      "id": "osm:way/370821211",
+      "name": "Özel Batı Göz Hastanesi",
+      "category": "hospital",
+      "lat": 37.915,
+      "lon": 40.23747,
+      "city": "Diyarbakır",
+      "address": "Hz. Suleyman Cad."
+    },
+    {
+      "id": "osm:way/366614842",
+      "name": "Diyarbakır Çocuk Hastalıkları Hastanesi",
+      "category": "hospital",
+      "lat": 37.92024,
+      "lon": 40.23638,
+      "city": "Diyarbakır",
+      "address": "Yenişehir"
+    },
+    {
+      "id": "osm:way/327364145",
+      "name": "Diyarbakır Selahaddin Eyyubi Devlet Hastanesi",
+      "category": "hospital",
+      "lat": 37.91861,
+      "lon": 40.23966,
+      "city": "Diyarbakır"
+    },
+    {
+      "id": "osm:way/370526914",
+      "name": "Özel Baglar Hastanesi",
+      "category": "hospital",
+      "lat": 37.91848,
+      "lon": 40.20797,
+      "city": "Diyarbakır",
+      "address": "Bağlar"
+    },
+    {
+      "id": "osm:way/329654410",
+      "name": "Dicle Üniv. Onkoloji Hastanesi",
+      "category": "hospital",
+      "lat": 37.92127,
+      "lon": 40.25719,
+      "city": "Diyarbakır"
+    },
+    {
+      "id": "osm:node/3329680008",
+      "name": "Latifoğlu Eczanesi",
+      "category": "pharmacy",
+      "lat": 37.90874,
+      "lon": 40.21021,
+      "city": "Diyarbakır",
+      "address": "Kılavuz Cd."
+    },
+    {
+      "id": "osm:node/3329680017",
+      "name": "Alipınar Eczanesi",
+      "category": "pharmacy",
+      "lat": 37.90854,
+      "lon": 40.21005,
+      "city": "Diyarbakır"
+    },
+    {
+      "id": "osm:node/3742225570",
+      "name": "Şenay Eczanesi",
+      "category": "pharmacy",
+      "lat": 37.91815,
+      "lon": 40.20862,
+      "city": "Diyarbakır",
+      "address": "Nükhet Coşkun Caddesi, Bağlar"
+    },
+    {
+      "id": "osm:node/3742225563",
+      "name": "Ayşin Eczanesi",
+      "category": "pharmacy",
+      "lat": 37.91775,
+      "lon": 40.20852,
+      "city": "Diyarbakır",
+      "address": "Nükhet Coşkun Caddesi"
+    },
+    {
+      "id": "osm:node/3742237851",
+      "name": "İbn-i Sina Eczanesi",
+      "category": "pharmacy",
+      "lat": 37.91831,
+      "lon": 40.20866,
+      "city": "Diyarbakır",
+      "address": "Nükhet Coşkun Caddesi"
+    },
+    {
+      "id": "osm:node/3742225569",
+      "name": "Dilan Eczanesi",
+      "category": "pharmacy",
+      "lat": 37.91821,
+      "lon": 40.20863,
+      "city": "Diyarbakır",
+      "address": "Nükhet Coşkun Caddesi"
+    },
+    {
+      "id": "osm:node/3742237852",
+      "name": "Yeni Yaşam Eczanesi",
+      "category": "pharmacy",
+      "lat": 37.9184,
+      "lon": 40.20867,
+      "city": "Diyarbakır",
+      "address": "Nükhet Coşkun Caddesi"
+    },
+    {
+      "id": "osm:node/3742237858",
+      "name": "Yekbun Eczanesi",
+      "category": "pharmacy",
+      "lat": 37.91857,
+      "lon": 40.20871,
+      "city": "Diyarbakır",
+      "address": "Nükhet Coşkun Caddesi"
+    },
+    {
+      "id": "osm:way/328552898",
+      "name": "Park",
+      "category": "park",
+      "lat": 37.91704,
+      "lon": 40.22962,
+      "city": "Diyarbakır"
+    },
+    {
+      "id": "osm:way/327363368",
+      "name": "TOB Bahçesi",
+      "category": "park",
+      "lat": 37.9164,
+      "lon": 40.22661,
+      "city": "Diyarbakır"
+    },
+    {
+      "id": "osm:way/327363369",
+      "name": "TOB Bahçesi",
+      "category": "park",
+      "lat": 37.91675,
+      "lon": 40.22629,
+      "city": "Diyarbakır"
+    },
+    {
+      "id": "osm:way/1428455869",
+      "name": "Şemse Allak Parkı",
+      "category": "park",
+      "lat": 37.91916,
+      "lon": 40.23311,
+      "city": "Diyarbakır",
+      "address": "Elazığ Bulvarı, Yenişehir"
+    },
+    {
+      "id": "osm:way/220308670",
+      "name": "Anıt Park",
+      "category": "park",
+      "lat": 37.91668,
+      "lon": 40.22423,
+      "city": "Diyarbakır"
+    },
+    {
+      "id": "osm:way/549002963",
+      "name": "Diyarbakır Millet Bahçesi",
+      "category": "park",
+      "lat": 37.91409,
+      "lon": 40.22064,
+      "city": "Diyarbakır"
+    },
+    {
+      "id": "osm:way/243262072",
+      "name": "Sümer pak",
+      "category": "park",
+      "lat": 37.91159,
+      "lon": 40.21852,
+      "city": "Diyarbakır"
+    },
+    {
+      "id": "osm:way/327198042",
+      "name": "Gülhane Parkı",
+      "category": "park",
+      "lat": 37.90807,
+      "lon": 40.21836,
+      "city": "Diyarbakır"
+    },
+    {
+      "id": "osm:way/243381104",
+      "name": "İl Kütüphanesi",
+      "category": "library",
+      "lat": 37.91724,
+      "lon": 40.21902,
+      "city": "Diyarbakır"
+    },
+    {
+      "id": "osm:way/241614769",
+      "name": "Okuma Salonu",
+      "category": "library",
+      "lat": 37.91759,
+      "lon": 40.26995,
+      "city": "Diyarbakır"
+    },
+    {
+      "id": "osm:way/241614798",
+      "name": "Alî Emîrî Merkez Kütüphanesi",
+      "category": "library",
+      "lat": 37.91853,
+      "lon": 40.27764,
+      "city": "Diyarbakır"
+    },
+    {
+      "id": "osm:way/447660479",
+      "name": "NCity Alışveriş Merkezi",
+      "category": "mall",
+      "lat": 37.92982,
+      "lon": 40.20534,
+      "city": "Diyarbakır"
+    },
+    {
+      "id": "osm:way/243257944",
+      "name": "Ninova Park",
+      "category": "mall",
+      "lat": 37.9344,
+      "lon": 40.20259,
+      "city": "Diyarbakır",
+      "address": "Diyarbakır-Şanlıurfa yolu"
+    },
+    {
+      "id": "osm:way/327374595",
+      "name": "City Park AVM",
+      "category": "mall",
+      "lat": 37.94279,
+      "lon": 40.18665,
+      "city": "Diyarbakır"
+    },
+    {
+      "id": "osm:node/9470555799",
+      "name": "İçme Suyu Çeşmesi (Diyarbakır)",
+      "category": "drinking_water",
+      "lat": 37.91284,
+      "lon": 40.23287,
+      "city": "Diyarbakır"
+    },
+    {
+      "id": "osm:node/12166089868",
+      "name": "İçme Suyu Çeşmesi (Diyarbakır)",
+      "category": "drinking_water",
+      "lat": 37.91356,
+      "lon": 40.23585,
+      "city": "Diyarbakır"
+    },
+    {
+      "id": "osm:node/9470564407",
+      "name": "İçme Suyu Çeşmesi (Diyarbakır)",
+      "category": "drinking_water",
+      "lat": 37.90997,
+      "lon": 40.23463,
+      "city": "Diyarbakır"
+    },
+    {
+      "id": "osm:node/5242358624",
+      "name": "Çeşme",
+      "category": "drinking_water",
+      "lat": 37.91728,
+      "lon": 40.22408,
+      "city": "Diyarbakır"
+    },
+    {
+      "id": "osm:node/12166147025",
+      "name": "İçme Suyu Çeşmesi (Diyarbakır)",
+      "category": "drinking_water",
+      "lat": 37.91065,
+      "lon": 40.23806,
+      "city": "Diyarbakır"
+    },
+    {
+      "id": "osm:node/10120566518",
+      "name": "İçme Suyu Çeşmesi (Diyarbakır)",
+      "category": "drinking_water",
+      "lat": 37.90649,
+      "lon": 40.2355,
+      "city": "Diyarbakır"
+    },
+    {
+      "id": "osm:node/10120566617",
+      "name": "İçme Suyu Çeşmesi (Diyarbakır)",
+      "category": "drinking_water",
+      "lat": 37.91504,
+      "lon": 40.2418,
+      "city": "Diyarbakır"
+    },
+    {
+      "id": "osm:node/10120566618",
+      "name": "İçme Suyu Çeşmesi (Diyarbakır)",
+      "category": "drinking_water",
+      "lat": 37.90962,
+      "lon": 40.24341,
+      "city": "Diyarbakır"
+    },
+    {
+      "id": "osm:node/10701791132",
+      "name": "Acil Toplanma Alanı / Sığınak (Diyarbakır)",
+      "category": "shelter",
+      "lat": 37.91041,
+      "lon": 40.24154,
+      "city": "Diyarbakır"
+    },
+    {
+      "id": "osm:node/10701791133",
+      "name": "Acil Toplanma Alanı / Sığınak (Diyarbakır)",
+      "category": "shelter",
+      "lat": 37.91037,
+      "lon": 40.24181,
+      "city": "Diyarbakır"
+    },
+    {
+      "id": "osm:way/256941501",
+      "name": "Memorial Hastanesi Kayseri",
+      "category": "hospital",
+      "lat": 38.72877,
+      "lon": 35.4795,
+      "city": "Kayseri",
+      "address": "Temizel Sokak"
+    },
+    {
+      "id": "osm:way/957470519",
+      "name": "Kayseri Eğitim Ve Araştırma Hastanesi",
+      "category": "hospital",
+      "lat": 38.72724,
+      "lon": 35.47816,
+      "city": "Kayseri",
+      "address": "Hastane Caddesi No:78"
+    },
+    {
+      "id": "osm:node/10732619974",
+      "name": "System Hospital",
+      "category": "hospital",
+      "lat": 38.72568,
+      "lon": 35.48122,
+      "city": "Kayseri"
+    },
+    {
+      "id": "osm:way/259897984",
+      "name": "Modern Dünyam Hastanesi",
+      "category": "hospital",
+      "lat": 38.72298,
+      "lon": 35.48036,
+      "city": "Kayseri",
+      "address": "Kenarcık Sokak No:10"
+    },
+    {
+      "id": "osm:way/259349832",
+      "name": "Tekden Hastanesi",
+      "category": "hospital",
+      "lat": 38.72268,
+      "lon": 35.48257,
+      "city": "Kayseri",
+      "address": "Gür Sokak No:4"
+    },
+    {
+      "id": "osm:way/259413468",
+      "name": "Ibni Sina Hastanesi",
+      "category": "hospital",
+      "lat": 38.71871,
+      "lon": 35.4927,
+      "city": "Kayseri",
+      "address": "Nuh Naci Yazgan Caddesi No:3, Hunat"
+    },
+    {
+      "id": "osm:node/12550940601",
+      "name": "Uzman Diş Hastanesi",
+      "category": "hospital",
+      "lat": 38.71319,
+      "lon": 35.49014,
+      "city": "Kayseri",
+      "address": "Özer Sokak, Tacettin Veli"
+    },
+    {
+      "id": "osm:way/259418282",
+      "name": "Kayserigöz Hastanesi",
+      "category": "hospital",
+      "lat": 38.71256,
+      "lon": 35.49068,
+      "city": "Kayseri",
+      "address": "Tacettin Veli Bulvarı No:28"
+    },
+    {
+      "id": "osm:node/3274596466",
+      "name": "Mesut Eczanesi",
+      "category": "pharmacy",
+      "lat": 38.71995,
+      "lon": 35.47324,
+      "city": "Kayseri"
+    },
+    {
+      "id": "osm:node/10285792320",
+      "name": "Gonca Eczanesi",
+      "category": "pharmacy",
+      "lat": 38.71956,
+      "lon": 35.46815,
+      "city": "Kayseri"
+    },
+    {
+      "id": "osm:node/10271602210",
+      "name": "Sinem Eczanesi",
+      "category": "pharmacy",
+      "lat": 38.71571,
+      "lon": 35.47754,
+      "city": "Kayseri"
+    },
+    {
+      "id": "osm:node/10271602209",
+      "name": "Hilal Eczanesi",
+      "category": "pharmacy",
+      "lat": 38.71568,
+      "lon": 35.4773,
+      "city": "Kayseri"
+    },
+    {
+      "id": "osm:node/10271571509",
+      "name": "Esma Eczanesi",
+      "category": "pharmacy",
+      "lat": 38.71558,
+      "lon": 35.47666,
+      "city": "Kayseri"
+    },
+    {
+      "id": "osm:node/10271571109",
+      "name": "Salih Eczanesi",
+      "category": "pharmacy",
+      "lat": 38.71554,
+      "lon": 35.4765,
+      "city": "Kayseri"
+    },
+    {
+      "id": "osm:node/3274596477",
+      "name": "Tüfekçi Eczanesi",
+      "category": "pharmacy",
+      "lat": 38.71553,
+      "lon": 35.4763,
+      "city": "Kayseri"
+    },
+    {
+      "id": "osm:node/10285799109",
+      "name": "Zafer Eczanesi",
+      "category": "pharmacy",
+      "lat": 38.71695,
+      "lon": 35.46481,
+      "city": "Kayseri"
+    },
+    {
+      "id": "osm:way/1174016389",
+      "name": "Yunus Parkı",
+      "category": "park",
+      "lat": 38.72033,
+      "lon": 35.46685,
+      "city": "Kayseri"
+    },
+    {
+      "id": "osm:way/637490078",
+      "name": "Melikgazi 1 Parkı",
+      "category": "park",
+      "lat": 38.72801,
+      "lon": 35.45053,
+      "city": "Kayseri"
+    },
+    {
+      "id": "osm:way/892643742",
+      "name": "Kervan Parkı",
+      "category": "park",
+      "lat": 38.70808,
+      "lon": 35.48761,
+      "city": "Kayseri"
+    },
+    {
+      "id": "osm:way/363854175",
+      "name": "Park",
+      "category": "park",
+      "lat": 38.71238,
+      "lon": 35.45766,
+      "city": "Kayseri"
+    },
+    {
+      "id": "osm:way/406213241",
+      "name": "Gençlik Parkı",
+      "category": "park",
+      "lat": 38.71469,
+      "lon": 35.45357,
+      "city": "Kayseri"
+    },
+    {
+      "id": "osm:way/892701258",
+      "name": "Nuri Has Parkı",
+      "category": "park",
+      "lat": 38.70839,
+      "lon": 35.49437,
+      "city": "Kayseri"
+    },
+    {
+      "id": "osm:way/892701257",
+      "name": "Petrol Bahçesi",
+      "category": "park",
+      "lat": 38.70744,
+      "lon": 35.49532,
+      "city": "Kayseri"
+    },
+    {
+      "id": "osm:way/892648726",
+      "name": "Çeçenistan Parkı",
+      "category": "park",
+      "lat": 38.70528,
+      "lon": 35.48913,
+      "city": "Kayseri"
+    },
+    {
+      "id": "osm:way/868658351",
+      "name": "Abdullah Gül Kütüphanesi",
+      "category": "library",
+      "lat": 38.73821,
+      "lon": 35.47205,
+      "city": "Kayseri"
+    },
+    {
+      "id": "osm:way/846908619",
+      "name": "Raşid Efendi Kütüphanesi",
+      "category": "library",
+      "lat": 38.71983,
+      "lon": 35.486,
+      "city": "Kayseri"
+    },
+    {
+      "id": "osm:way/406992010",
+      "name": "Kayseri Büyükşehir Belediyesi Merkez Kütüphanesi",
+      "category": "library",
+      "lat": 38.7249,
+      "lon": 35.49587,
+      "city": "Kayseri"
+    },
+    {
+      "id": "osm:way/254469303",
+      "name": "Meryem Ana Kilisesi (Kütüphane)",
+      "category": "library",
+      "lat": 38.71755,
+      "lon": 35.48973,
+      "city": "Kayseri"
+    },
+    {
+      "id": "osm:node/10143520396",
+      "name": "Şehir Kütüphanesi",
+      "category": "library",
+      "lat": 38.71746,
+      "lon": 35.48955,
+      "city": "Kayseri"
+    },
+    {
+      "id": "osm:node/14453510101",
+      "name": "Fevzi Çakmak Sinan Kütüphane",
+      "category": "library",
+      "lat": 38.73109,
+      "lon": 35.50221,
+      "city": "Kayseri",
+      "address": "Billur Caddesi"
+    },
+    {
+      "id": "osm:way/847483960",
+      "name": "75. Yıl Halk Kütüphanesi",
+      "category": "library",
+      "lat": 38.71655,
+      "lon": 35.49856,
+      "city": "Kayseri"
+    },
+    {
+      "id": "osm:node/11019665105",
+      "name": "Melikgazi Belediyesi Kütüphane",
+      "category": "library",
+      "lat": 38.72217,
+      "lon": 35.51724,
+      "city": "Kayseri"
+    },
+    {
+      "id": "osm:way/406466543",
+      "name": "Forum Kayseri",
+      "category": "mall",
+      "lat": 38.72302,
+      "lon": 35.49713,
+      "city": "Kayseri"
+    },
+    {
+      "id": "osm:way/40438068",
+      "name": "Kayseri Park",
+      "category": "mall",
+      "lat": 38.72696,
+      "lon": 35.51787,
+      "city": "Kayseri",
+      "address": "Eşref Bitlis Bulvarı No:10"
+    },
+    {
+      "id": "osm:way/326352686",
+      "name": "Köşk Sosyete Pazarı",
+      "category": "mall",
+      "lat": 38.72125,
+      "lon": 35.51793,
+      "city": "Kayseri"
+    },
+    {
+      "id": "osm:node/970697279",
+      "name": "İpeksaray AVM",
+      "category": "mall",
+      "lat": 38.73204,
+      "lon": 35.52573,
+      "city": "Kayseri"
+    },
+    {
+      "id": "osm:way/896147224",
+      "name": "Mix",
+      "category": "mall",
+      "lat": 38.72365,
+      "lon": 35.52649,
+      "city": "Kayseri"
+    },
+    {
+      "id": "osm:way/534266449",
+      "name": "Adam avm",
+      "category": "mall",
+      "lat": 38.6905,
+      "lon": 35.47502,
+      "city": "Kayseri"
+    },
+    {
+      "id": "osm:node/6009665355",
+      "name": "Kuzucular Hayratı",
+      "category": "drinking_water",
+      "lat": 38.72048,
+      "lon": 35.49003,
+      "city": "Kayseri"
+    },
+    {
+      "id": "osm:node/6009465231",
+      "name": "Çeşme",
+      "category": "drinking_water",
+      "lat": 38.71686,
+      "lon": 35.48941,
+      "city": "Kayseri"
+    },
+    {
+      "id": "osm:node/6009672736",
+      "name": "Mürüvvet Tekiner Hayratı",
+      "category": "drinking_water",
+      "lat": 38.71737,
+      "lon": 35.49054,
+      "city": "Kayseri"
+    },
+    {
+      "id": "osm:node/8986032197",
+      "name": "İsmail Yükseker Hayratı",
+      "category": "drinking_water",
+      "lat": 38.71644,
+      "lon": 35.48974,
+      "city": "Kayseri"
+    },
+    {
+      "id": "osm:node/7187890350",
+      "name": "Çeşme",
+      "category": "drinking_water",
+      "lat": 38.7173,
+      "lon": 35.49179,
+      "city": "Kayseri"
+    },
+    {
+      "id": "osm:node/6009467024",
+      "name": "Çeşme",
+      "category": "drinking_water",
+      "lat": 38.71618,
+      "lon": 35.48973,
+      "city": "Kayseri"
+    },
+    {
+      "id": "osm:node/7908305105",
+      "name": "Lala Paşa Çeşmesi",
+      "category": "drinking_water",
+      "lat": 38.71573,
+      "lon": 35.49023,
+      "city": "Kayseri"
+    },
+    {
+      "id": "osm:node/8299679587",
+      "name": "Han Cami Çeşmesi",
+      "category": "drinking_water",
+      "lat": 38.71699,
+      "lon": 35.49332,
+      "city": "Kayseri"
+    },
+    {
+      "id": "osm:node/11895657253",
+      "name": "Sümer Yeni Mahallesi Afet Acil Toplanma Merkezi",
+      "category": "shelter",
+      "lat": 38.73781,
+      "lon": 35.47998,
+      "city": "Kayseri"
+    },
+    {
+      "id": "osm:node/11895657252",
+      "name": "Mevlana Parkı Afet Acil Toplanma Alanı",
+      "category": "shelter",
+      "lat": 38.73495,
+      "lon": 35.48937,
+      "city": "Kayseri"
+    },
+    {
+      "id": "osm:node/11895657256",
+      "name": "Gül Parkı Afet Acil Toplanma Alanı",
+      "category": "shelter",
+      "lat": 38.73951,
+      "lon": 35.47066,
+      "city": "Kayseri"
+    },
+    {
+      "id": "osm:node/11895657242",
+      "name": "Sümer Yeni Mahallesi Afet Acil Toplanma Alanı",
+      "category": "shelter",
+      "lat": 38.7447,
+      "lon": 35.48185,
+      "city": "Kayseri"
+    },
+    {
+      "id": "osm:node/11895657243",
+      "name": "Pervane Parkı Afet Acil Toplanma Alanı",
+      "category": "shelter",
+      "lat": 38.74291,
+      "lon": 35.49075,
+      "city": "Kayseri"
+    },
+    {
+      "id": "osm:node/11895657254",
+      "name": "Şirinevler Mahallesi Afet Acil Toplanma Alanı",
+      "category": "shelter",
+      "lat": 38.74647,
+      "lon": 35.47501,
+      "city": "Kayseri"
+    },
+    {
+      "id": "osm:node/11895657251",
+      "name": "Yakut Mahallesi Afet Acil Toplanma Alanı",
+      "category": "shelter",
+      "lat": 38.74237,
+      "lon": 35.49563,
+      "city": "Kayseri"
+    },
+    {
+      "id": "osm:way/534116813",
+      "name": "Acil Toplanma Alanı / Sığınak (Kayseri)",
+      "category": "shelter",
+      "lat": 38.74722,
+      "lon": 35.49385,
+      "city": "Kayseri"
+    },
+    {
+      "id": "osm:way/437713361",
+      "name": "Mersin Toros Devlet Hastanesi",
+      "category": "hospital",
+      "lat": 36.80624,
+      "lon": 34.63438,
+      "city": "Mersin"
+    },
+    {
+      "id": "osm:way/656425053",
+      "name": "SU Hastanesi",
+      "category": "hospital",
+      "lat": 36.80783,
+      "lon": 34.61839,
+      "city": "Mersin"
+    },
+    {
+      "id": "osm:way/1573450403",
+      "name": "Mersin Tüp Bebek Merkezi",
+      "category": "hospital",
+      "lat": 36.80788,
+      "lon": 34.61763,
+      "city": "Mersin",
+      "address": "4918. Sokak No:4, İhsaniye Mahallesi, Akdeniz"
+    },
+    {
+      "id": "osm:way/645580926",
+      "name": "Doğuş Hastanesi",
+      "category": "hospital",
+      "lat": 36.79488,
+      "lon": 34.62361,
+      "city": "Mersin"
+    },
+    {
+      "id": "osm:way/396129314",
+      "name": "İmc Hastanesi",
+      "category": "hospital",
+      "lat": 36.79433,
+      "lon": 34.61587,
+      "city": "Mersin",
+      "address": "İstiklal Caddesi No:196, Turgutreis, Akdeniz"
+    },
+    {
+      "id": "osm:way/396129311",
+      "name": "Vizyon Göz Hastanesi",
+      "category": "hospital",
+      "lat": 36.79351,
+      "lon": 34.61503,
+      "city": "Mersin",
+      "address": "4119. Sokak, Turgutreis, Akdeniz"
+    },
+    {
+      "id": "osm:node/4355544627",
+      "name": "Damla Eczanesi",
+      "category": "pharmacy",
+      "lat": 36.80115,
+      "lon": 34.6271,
+      "city": "Mersin"
+    },
+    {
+      "id": "osm:node/10187878521",
+      "name": "Doğuş Eczanesi",
+      "category": "pharmacy",
+      "lat": 36.79882,
+      "lon": 34.62755,
+      "city": "Mersin"
+    },
+    {
+      "id": "osm:node/6227164685",
+      "name": "Yamaç Eczanesi",
+      "category": "pharmacy",
+      "lat": 36.79902,
+      "lon": 34.62671,
+      "city": "Mersin"
+    },
+    {
+      "id": "osm:node/10187878520",
+      "name": "Serhat Eczanesi",
+      "category": "pharmacy",
+      "lat": 36.79851,
+      "lon": 34.62638,
+      "city": "Mersin"
+    },
+    {
+      "id": "osm:node/10187878522",
+      "name": "Özlem Eczanesi",
+      "category": "pharmacy",
+      "lat": 36.80072,
+      "lon": 34.62357,
+      "city": "Mersin"
+    },
+    {
+      "id": "osm:node/10187878621",
+      "name": "Canan Eczanesi",
+      "category": "pharmacy",
+      "lat": 36.8008,
+      "lon": 34.62347,
+      "city": "Mersin"
+    },
+    {
+      "id": "osm:node/10187878523",
+      "name": "Nilüfer Eczanesi",
+      "category": "pharmacy",
+      "lat": 36.80084,
+      "lon": 34.62319,
+      "city": "Mersin"
+    },
+    {
+      "id": "osm:node/10187878524",
+      "name": "Tarkan Bir Eczanesi",
+      "category": "pharmacy",
+      "lat": 36.80094,
+      "lon": 34.62307,
+      "city": "Mersin"
+    },
+    {
+      "id": "osm:node/6282569602",
+      "name": "23 Evler Parkı",
+      "category": "park",
+      "lat": 36.80998,
+      "lon": 34.62521,
+      "city": "Mersin"
+    },
+    {
+      "id": "osm:node/6282576549",
+      "name": "23 Evler Parkı",
+      "category": "park",
+      "lat": 36.8095,
+      "lon": 34.62442,
+      "city": "Mersin"
+    },
+    {
+      "id": "osm:node/14264490696",
+      "name": "Sarıçiçek Parkı",
+      "category": "park",
+      "lat": 36.79912,
+      "lon": 34.63165,
+      "city": "Mersin"
+    },
+    {
+      "id": "osm:way/664587866",
+      "name": "75. Yıl Cumhuriyet Parkı",
+      "category": "park",
+      "lat": 36.8076,
+      "lon": 34.61608,
+      "city": "Mersin"
+    },
+    {
+      "id": "osm:node/6200866554",
+      "name": "Akdeniz Belediyesi Ziyaret Parkı",
+      "category": "park",
+      "lat": 36.79805,
+      "lon": 34.62148,
+      "city": "Mersin"
+    },
+    {
+      "id": "osm:way/522555047",
+      "name": "Toroslar Sait Çivi Parkı",
+      "category": "park",
+      "lat": 36.80201,
+      "lon": 34.61411,
+      "city": "Mersin"
+    },
+    {
+      "id": "osm:way/1067129301",
+      "name": "Mersin Millet Bahçesi Akdeniz",
+      "category": "park",
+      "lat": 36.78868,
+      "lon": 34.62824,
+      "city": "Mersin",
+      "address": "Mersin Millet Bahçesi, Kültür Mahallesi, Akdeniz"
+    },
+    {
+      "id": "osm:node/6292891258",
+      "name": "Toroslar Sevgi Parkı",
+      "category": "park",
+      "lat": 36.80099,
+      "lon": 34.60827,
+      "city": "Mersin"
+    },
+    {
+      "id": "osm:way/1215360204",
+      "name": "Mersin İl Halk Kütüphanesi Binası",
+      "category": "library",
+      "lat": 36.80183,
+      "lon": 34.63365,
+      "city": "Mersin",
+      "address": "İstiklal Caddesi, Akdeniz"
+    },
+    {
+      "id": "osm:node/11357754216",
+      "name": "Hal Mahallesi Kütüphanesi",
+      "category": "library",
+      "lat": 36.82292,
+      "lon": 34.65181,
+      "city": "Mersin",
+      "address": "6025. Sokak, Hal, Akdeniz"
+    },
+    {
+      "id": "osm:way/1361939677",
+      "name": "Ülkü Ongun Kütüphanesi",
+      "category": "library",
+      "lat": 36.78897,
+      "lon": 34.61296,
+      "city": "Mersin"
+    },
+    {
+      "id": "osm:way/1068164422",
+      "name": "Mersin Ayşe Ecevit Anadolu Masal Evi",
+      "category": "library",
+      "lat": 36.78467,
+      "lon": 34.61864,
+      "city": "Mersin"
+    },
+    {
+      "id": "osm:node/6149545381",
+      "name": "Güler AVM",
+      "category": "mall",
+      "lat": 36.82314,
+      "lon": 34.61463,
+      "city": "Mersin"
+    },
+    {
+      "id": "osm:way/396129309",
+      "name": "Çetinkaya AVM",
+      "category": "mall",
+      "lat": 36.79437,
+      "lon": 34.61404,
+      "city": "Mersin"
+    },
+    {
+      "id": "osm:way/402126793",
+      "name": "Palm City AVM",
+      "category": "mall",
+      "lat": 36.80143,
+      "lon": 34.59551,
+      "city": "Mersin",
+      "address": "36. Cadde, Limonluk Mahallesi, Yenişehir"
+    },
+    {
+      "id": "osm:node/13860365763",
+      "name": "İçme Suyu Çeşmesi (Mersin)",
+      "category": "drinking_water",
+      "lat": 36.81006,
+      "lon": 34.63492,
+      "city": "Mersin"
+    },
+    {
+      "id": "osm:node/11955275999",
+      "name": "Acil Toplanma Alanı / Sığınak (Mersin)",
+      "category": "shelter",
+      "lat": 36.79174,
+      "lon": 34.61917,
+      "city": "Mersin"
+    }
+  ]
+}

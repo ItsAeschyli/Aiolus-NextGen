@@ -1,0 +1,77 @@
+{
+  "generatedAt": "2026-12-20T04:15:35.168572Z",
+  "version": "1.0.0",
+  "sources": [
+    {
+      "name": "Natural Earth 1:50m Admin-0 Countries",
+      "license": "Public Domain",
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_0_countries.geojson"
+    },
+    {
+      "name": "Natural Earth 1:10m Populated Places",
+      "license": "Public Domain",
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_populated_places_simple.geojson"
+    },
+    {
+      "name": "geoBoundaries gbOpen TUR ADM1 (81 Provinces)",
+      "license": "Creative Commons Attribution-ShareAlike 2.0",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/TUR/ADM1/"
+    },
+    {
+      "name": "geoBoundaries gbOpen TUR ADM2 (973 Districts)",
+      "license": "Open Data Commons Open Database License 1.0",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/TUR/ADM2/"
+    },
+    {
+      "name": "geoBoundaries gbOpen USA ADM1",
+      "license": "Public Domain",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/USA/ADM1/"
+    },
+    {
+      "name": "geoBoundaries gbOpen DEU ADM1",
+      "license": "Data license Germany - Attribution - Version 2.0",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/DEU/ADM1/"
+    },
+    {
+      "name": "geoBoundaries gbOpen FRA ADM1",
+      "license": "Etalab Open License 2.0",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/FRA/ADM1/"
+    },
+    {
+      "name": "geoBoundaries gbOpen GBR ADM1",
+      "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GBR/ADM1/"
+    },
+    {
+      "name": "geoBoundaries gbOpen ITA ADM1",
+      "license": "Creative Commons Attribution 3.0 License",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ITA/ADM1/"
+    },
+    {
+      "name": "geoBoundaries gbOpen ESP ADM1",
+      "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM1/"
+    },
+    {
+      "name": "geoBoundaries gbOpen GRC ADM1",
+      "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/GRC/ADM1/"
+    }
+  ],
+  "counts": {
+    "adm0": 236,
+    "adm1": 197,
+    "adm2": 973
+  },
+  "files": {
+    "adm0": "adm0.pmtiles",
+    "adm1": "adm1.pmtiles",
+    "adm2_tr": "adm2_tr.pmtiles"
+  },
+  "checksums": {
+    "adm0.pmtiles": "e43476e5772ac4ab4ce99ebee3d28b95ae6b74eccb85349f552475207fce9678",
+    "adm1.pmtiles": "7fde0514bed978fe094c2a36305346d8926f9066b1697f0df2e0dc056800c68a",
+    "adm2_tr.pmtiles": "f16f1973bcdc557b701278d6005421ed4e013efaed661f8050eb88775d78b226",
+    "admin-index.json": "ca1e815d3f82c5e403e3c068cb851d1c711f95a74d27c581c0e3b8f852efff30"
+  }
+}

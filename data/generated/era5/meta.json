@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "generatedAt": "2026-12-20T04:58:12Z",
+  "referencePeriod": "1991-2020",
+  "cellCount": 166,
+  "turkeyProvinceCount": 81,
+  "globalReferenceCount": 85,
+  "source": "ERA5 via Open-Meteo Historical Weather API + NASA POWER MERRA-2 Reanalysis",
+  "license": "CC BY 4.0 (Open-Meteo non-commercial free tier) / Public Domain (NASA POWER)",
+  "providerBreakdown": {
+    "openMeteoEra5": 32,
+    "nasaPowerMerra2": 134
+  }
+}

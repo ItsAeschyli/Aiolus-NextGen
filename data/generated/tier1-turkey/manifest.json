@@ -1,0 +1,73 @@
+{
+  "generatedAt": "2026-12-20T06:43:06Z",
+  "coverage": "TR",
+  "bounds": [
+    25.5,
+    35.8,
+    44.8,
+    42.2
+  ],
+  "layers": [
+    {
+      "id": "dem_slope",
+      "name": "Copernicus DEM Elevation & Slope",
+      "availability": "available",
+      "coverage": "TR",
+      "generatedAt": "2026-12-20T06:43:06Z",
+      "source": "Copernicus DEM GLO-30/90 via Open-Meteo Elevation",
+      "tileTemplate": "/api/v1/tiles/raster/dem_slope/{z}/{x}/{y}.png",
+      "minZoom": 4,
+      "maxZoom": 6,
+      "bounds": [
+        25.5,
+        35.8,
+        44.8,
+        42.2
+      ]
+    },
+    {
+      "id": "osm_context",
+      "name": "OSM Cooling, Shelter & Infrastructure",
+      "availability": "available",
+      "coverage": "TR",
+      "generatedAt": "2026-12-20T06:43:06Z",
+      "source": "OpenStreetMap contributors (ODbL)"
+    },
+    {
+      "id": "worldcover",
+      "name": "ESA WorldCover Impervious & Green Fraction",
+      "availability": "available",
+      "coverage": "TR",
+      "generatedAt": "2026-12-20T06:43:06Z",
+      "source": "ESA WorldCover 2021 v200 (10m AWS Open Data COG, CC BY 4.0)"
+    },
+    {
+      "id": "sentinel3_lst",
+      "name": "Sentinel-3 SLSTR Land Surface Temp",
+      "availability": "available",
+      "coverage": "TR",
+      "generatedAt": "2026-12-20T06:43:06Z",
+      "source": "Copernicus Data Space Ecosystem (Sentinel-3 SLSTR 14-day Clear-Sky Composite)",
+      "tileTemplate": "/api/v1/tiles/raster/sentinel3_lst/{z}/{x}/{y}.png",
+      "minZoom": 4,
+      "maxZoom": 6,
+      "bounds": [
+        25.5,
+        35.8,
+        44.8,
+        42.2
+      ]
+    },
+    {
+      "id": "nasa_gibs_lst",
+      "name": "NASA GIBS MODIS Daytime LST",
+      "availability": "available",
+      "coverage": "global",
+      "generatedAt": "2026-12-19T00:00:00Z",
+      "source": "NASA GIBS / MODIS Terra Land Surface Temperature (Public Domain)",
+      "tileTemplate": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/MODIS_Terra_Land_Surface_Temp_Day/default/default/GoogleMapsCompatible_Level7/{z}/{y}/{x}.png",
+      "minZoom": 1,
+      "maxZoom": 7
+    }
+  ]
+}

@@ -16,9 +16,10 @@ coverage/
 playwright-report/
 test-results/
 
-# Generated data artifacts (keep directory anchor)
-data/generated/*
-!data/generated/.gitkeep
+# Generated data artifacts (boundaries, ERA5, Tier-1) are committed so
+# fresh clones and cloud deployments run out of the box.
+data/generated/*.tmp
+data/generated/**/*.tmp
 
 # OS & editor artifacts
 .DS_Store
