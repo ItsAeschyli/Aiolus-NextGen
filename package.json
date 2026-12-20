@@ -1,0 +1,30 @@
+{
+  "name": "aeolus-monorepo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Aeolus (Aiolus-Anka) multi-hazard environmental risk intelligence platform",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "build": "npm run build -w @aeolus/shared-types && npm run build -w @aeolus/scoring && npm run build -w @aeolus/api && npm run build -w @aeolus/web",
+    "test": "npm run test -w @aeolus/shared-types && npm run test -w @aeolus/scoring && npm run test -w @aeolus/api && npm run test -w @aeolus/web",
+    "test:e2e": "playwright test",
+    "lint": "npm run typecheck && npm run check:contrast",
+    "typecheck": "npm run typecheck -w @aeolus/shared-types --if-present && npm run typecheck -w @aeolus/scoring --if-present && npm run typecheck -w @aeolus/api --if-present && npm run typecheck -w @aeolus/web --if-present",
+    "check:contrast": "node scripts/check-contrast.mjs",
+    "dev:api": "npm run dev -w @aeolus/api",
+    "dev:web": "npm run dev -w @aeolus/web"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.10.2",
+    "@playwright/test": "^1.51.0",
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.0",
+    "vitest": "^3.1.0"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "@aeolus/scoring",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@aeolus/shared-types": "*",
+    "fast-check": "^3.23.2",
+    "typescript": "^5.8.0",
+    "vitest": "^3.1.0"
+  }
+}

@@ -1,0 +1,55 @@
+.sparkline {
+  --spark-color: var(--primary);
+  display: block;
+  overflow: visible;
+  flex-shrink: 0;
+}
+
+.sparkline--level-1 {
+  --spark-color: var(--risk-1);
+}
+
+.sparkline--level-2 {
+  --spark-color: var(--risk-2);
+}
+
+.sparkline--level-3 {
+  --spark-color: var(--risk-3);
+}
+
+.sparkline--level-4 {
+  --spark-color: var(--risk-4);
+}
+
+.sparkline--level-5 {
+  --spark-color: var(--risk-5);
+}
+
+.sparkline--unavailable {
+  --spark-color: var(--unavailable);
+}
+
+.sparkline__line {
+  fill: none;
+  stroke: var(--spark-color);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.sparkline__area {
+  fill: var(--spark-color);
+  fill-opacity: 0.14;
+}
+
+.sparkline__dot {
+  fill: var(--spark-color);
+  stroke: var(--surface);
+  stroke-width: 1.5;
+}
+
+.sparkline__empty-line {
+  stroke: var(--unavailable);
+  stroke-width: 1.75;
+  stroke-dasharray: 4 4;
+}

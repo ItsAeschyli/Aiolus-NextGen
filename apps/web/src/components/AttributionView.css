@@ -1,0 +1,122 @@
+.attribution-view {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.attribution-view__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+  padding: var(--space-4);
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--border);
+  background-color: var(--surface);
+  box-shadow: var(--shadow-sm);
+}
+
+.attribution-view__title {
+  font-size: var(--text-xl);
+  font-weight: 800;
+  color: var(--text);
+}
+
+.attribution-view__subtitle {
+  font-size: var(--text-sm);
+  color: var(--text-muted);
+}
+
+.attribution-view__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--touch-min);
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--primary);
+  background-color: var(--primary);
+  color: var(--primary-ink);
+  font-size: var(--text-xs);
+  font-weight: 700;
+}
+
+.attribution-view__notice {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  padding: var(--space-4);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--risk-2);
+  background-color: var(--risk-2-bg);
+  color: var(--risk-2);
+  font-size: var(--text-sm);
+}
+
+.attribution-view__section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.attribution-view__heading {
+  font-size: var(--text-base);
+  font-weight: 700;
+  color: var(--text);
+}
+
+.attribution-view__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(20rem, 1fr));
+  gap: var(--space-3);
+}
+
+.attribution-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  padding: var(--space-4);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-subtle);
+  background-color: var(--surface);
+  box-shadow: var(--shadow-sm);
+}
+
+.attribution-card__name {
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--text);
+}
+
+.attribution-card__license {
+  font-size: var(--text-xs);
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.attribution-card__role,
+.attribution-card__note {
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+}
+
+.attribution-view__fonts {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.attribution-view__font-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+  background-color: var(--surface);
+  font-size: var(--text-xs);
+  color: var(--text);
+}

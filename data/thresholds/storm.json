@@ -1,0 +1,53 @@
+{
+  "hazard": "storm",
+  "version": "1.1.0",
+  "sources": [
+    {
+      "id": "nws-severe-thunderstorm",
+      "citation": "U.S. National Weather Service (NWS) Storm Prediction Center. Severe Thunderstorm Warning criteria: damaging wind gusts >= 58 mph (~93 km/h, 25.9 m/s) or hail >= 1 inch (2.54 cm).",
+      "url": "https://www.spc.noaa.gov/misc/about.html"
+    },
+    {
+      "id": "estofex-wmo-convective",
+      "citation": "European Storm Forecast Experiment (ESTOFEX) & WMO Severe Weather Forecasting Programme convective parameter guidance (CAPE, Lifted Index, CIN, 0-6 km bulk wind shear, freezing-level hail proxy).",
+      "url": "https://www.estofex.org/guide/"
+    }
+  ],
+  "wind_gust_kmh": [
+    { "category": "calm_to_fresh", "min": 0, "max": 50, "aeolus_level": 1 },
+    { "category": "strong_breeze", "min": 50, "max": 70, "aeolus_level": 2 },
+    { "category": "gale_force", "min": 70, "max": 93, "aeolus_level": 3 },
+    { "category": "nws_severe_wind", "min": 93, "max": 121, "aeolus_level": 4 },
+    { "category": "significant_severe_destructive", "min": 121, "max": null, "aeolus_level": 5 }
+  ],
+  "cape_j_kg": [
+    { "category": "weak", "min": 0, "max": 500, "aeolus_level": 1 },
+    { "category": "marginal", "min": 500, "max": 1000, "aeolus_level": 2 },
+    { "category": "moderate", "min": 1000, "max": 2500, "aeolus_level": 3 },
+    { "category": "strong", "min": 2500, "max": 3500, "aeolus_level": 4 },
+    { "category": "extreme", "min": 3500, "max": null, "aeolus_level": 5 }
+  ],
+  "lifted_index_celsius": [
+    { "category": "stable", "min": 0, "max": null, "aeolus_level": 1 },
+    { "category": "marginally_unstable", "min": -3, "max": 0, "aeolus_level": 2 },
+    { "category": "moderately_unstable", "min": -6, "max": -3, "aeolus_level": 3 },
+    { "category": "very_unstable", "min": -9, "max": -6, "aeolus_level": 4 },
+    { "category": "extremely_unstable", "min": null, "max": -9, "aeolus_level": 5 }
+  ],
+  "cin_j_kg": {
+    "weak_cap_min": -25,
+    "moderate_cap_range": [-100, -25],
+    "strong_cap_range": [-200, -100],
+    "suppressing_below": -200,
+    "note": "Strong convective inhibition (CIN < -100 J/kg) suppresses thunderstorm initiation despite high CAPE unless strong synoptic forcing is present."
+  },
+  "bulk_shear_0_6km_ms": [
+    { "category": "weak_pulse", "min": 0, "max": 10 },
+    { "category": "moderate_multicell", "min": 10, "max": 18 },
+    { "category": "strong_supercell", "min": 18, "max": 25 },
+    { "category": "extreme_organized", "min": 25, "max": null }
+  ],
+  "caveat_policy": {
+    "supportive_environment": "Severe storm and tornado indicators represent a supportive atmospheric environment (wind gusts, CAPE, shear, freezing level) rather than confirmed funnel/touchdown detection. Always defer to official meteorological warnings (MGM, Meteoalarm, NWS)."
+  }
+}

@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+*.tsbuildinfo
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Test & coverage outputs
+coverage/
+playwright-report/
+test-results/
+
+# Generated data artifacts (keep directory anchor)
+data/generated/*
+!data/generated/.gitkeep
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*

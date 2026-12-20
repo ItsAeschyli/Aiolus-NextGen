@@ -1,0 +1,76 @@
+{
+  "hazard": "heat",
+  "version": "1.1.0",
+  "sources": [
+    {
+      "id": "utci-brode-2012",
+      "citation": "Bröde, P., Fiala, D., Błażejczyk, K., Holmér, I., Jendritzky, G., Kampmann, B., Tinz, B., & Havenith, G. (2012). Deriving the operational procedure for the Universal Thermal Climate Index (UTCI). International Journal of Biometeorology, 56(3), 481-494.",
+      "url": "https://doi.org/10.1007/s00484-011-0454-1"
+    },
+    {
+      "id": "stull-2011-wetbulb",
+      "citation": "Stull, R. (2011). Wet-Bulb Temperature from Relative Humidity and Air Temperature. Journal of Applied Meteorology and Climatology, 50(11), 2267-2269.",
+      "url": "https://doi.org/10.1175/JAMC-D-11-0143.1"
+    },
+    {
+      "id": "iso-7243-2017",
+      "citation": "ISO 7243:2017 Ergonomics of the thermal environment — Assessment of heat stress using the WBGT (wet bulb globe temperature) index (outdoor shade approximation: 0.7 * Tw + 0.3 * Ta).",
+      "url": "https://www.iso.org/standard/67188.html"
+    },
+    {
+      "id": "nws-rothfusz-1990",
+      "citation": "Rothfusz, L. P. (1990). The Heat Index Equation (or, More Than You Ever Wanted to Know About Heat Index). NWS Technical Attachment SR 90-23.",
+      "url": "https://www.weather.gov/media/ffc/ta_htindx.PDF"
+    },
+    {
+      "id": "wmo-etccdi-tropical-nights",
+      "citation": "WMO Expert Team on Climate Change Detection and Indices (ETCCDI): Tropical Nights (TR, daily minimum temperature >= 20 °C) and ERA5 1991-2020 monthly percentile anomaly guidelines (p90 / p95 / p99).",
+      "url": "https://community.wmo.int/en/activity-areas/climate/climate-indices"
+    }
+  ],
+  "utci_celsius": [
+    { "category": "no_thermal_stress", "min": 9, "max": 26, "aeolus_level": 1 },
+    { "category": "moderate_heat_stress", "min": 26, "max": 32, "aeolus_level": 2 },
+    { "category": "strong_heat_stress", "min": 32, "max": 38, "aeolus_level": 3 },
+    { "category": "very_strong_heat_stress", "min": 38, "max": 46, "aeolus_level": 4 },
+    { "category": "extreme_heat_stress", "min": 46, "max": null, "aeolus_level": 5 }
+  ],
+  "wbgt_celsius": {
+    "iso_7243_reference_limits": {
+      "acclimatized": {
+        "resting_115W": 33,
+        "low_180W": 30,
+        "moderate_300W": 28,
+        "high_415W": 26,
+        "very_high_520W": 25
+      },
+      "unacclimatized": {
+        "resting_115W": 32,
+        "low_180W": 29,
+        "moderate_300W": 26,
+        "high_415W": 23,
+        "very_high_520W": 20
+      }
+    },
+    "outdoor_screening_bands": [
+      { "category": "low", "min": null, "max": 25, "aeolus_level": 1 },
+      { "category": "moderate", "min": 25, "max": 28, "aeolus_level": 2 },
+      { "category": "elevated", "min": 28, "max": 30, "aeolus_level": 3 },
+      { "category": "high", "min": 30, "max": 32, "aeolus_level": 4 },
+      { "category": "extreme", "min": 32, "max": null, "aeolus_level": 5 }
+    ]
+  },
+  "tropical_nights_celsius": {
+    "wmo_tropical_night_tmin": 20.0,
+    "severe_warm_night_tmin": 25.0,
+    "extreme_warm_night_tmin": 28.0
+  },
+  "era5_climatology_percentiles": {
+    "reference_period": "1991-2020",
+    "badges": {
+      "p90": { "percentile": 90, "meaning": "Unusually warm for this month (>= 90th percentile)" },
+      "p95": { "percentile": 95, "meaning": "Very warm for this month (>= 95th percentile)" },
+      "p99": { "percentile": 99, "meaning": "Extreme historical heat for this month (>= 99th percentile)" }
+    }
+  }
+}

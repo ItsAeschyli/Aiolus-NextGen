@@ -1,0 +1,250 @@
+.profile-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-toast);
+  display: grid;
+  place-items: center;
+  padding: var(--space-4);
+  background-color: color-mix(in oklab, var(--text) 48%, transparent);
+}
+
+.profile-modal {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  width: min(38rem, 100%);
+  max-height: calc(100dvh - var(--space-8));
+  padding: var(--space-5);
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--border);
+  background-color: var(--surface);
+  color: var(--text);
+  box-shadow: var(--shadow-lg);
+  overflow-y: auto;
+}
+
+.profile-modal__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.profile-modal__title {
+  font-size: var(--text-lg);
+  font-weight: 800;
+  color: var(--text);
+}
+
+.profile-modal__close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: var(--touch-min);
+  min-height: var(--touch-min);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  background-color: var(--surface-2);
+  color: var(--text);
+  font-weight: 700;
+}
+
+.profile-modal__privacy {
+  padding: var(--space-3);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--risk-1);
+  background-color: var(--risk-1-bg);
+  color: var(--risk-1);
+  font-size: var(--text-xs);
+  font-weight: 600;
+}
+
+.profile-modal__warn {
+  padding: var(--space-3);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--risk-3);
+  background-color: var(--risk-3-bg);
+  color: var(--risk-3);
+  font-size: var(--text-xs);
+  font-weight: 600;
+}
+
+.profile-modal__profiles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.profile-modal__pill {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--touch-min);
+  padding: var(--space-1) var(--space-3);
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border);
+  background-color: var(--surface-2);
+  color: var(--text);
+  font-size: var(--text-xs);
+  font-weight: 700;
+}
+
+.profile-modal__pill--active {
+  border-color: var(--primary);
+  background-color: var(--primary);
+  color: var(--primary-ink);
+}
+
+.profile-modal__steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-1);
+  padding: var(--space-1);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-subtle);
+  background-color: var(--surface-2);
+}
+
+.profile-modal__step {
+  min-height: var(--touch-min);
+  padding: var(--space-2);
+  border-radius: var(--radius-md);
+  border: 1px solid transparent;
+  background-color: transparent;
+  color: var(--text);
+  font-size: var(--text-xs);
+  font-weight: 700;
+}
+
+.profile-modal__step--active {
+  background-color: var(--surface);
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.profile-modal__body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.profile-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.profile-row-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-3);
+}
+
+.profile-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.profile-field label,
+.profile-fieldset legend {
+  font-size: var(--text-xs);
+  font-weight: 700;
+  color: var(--text);
+}
+
+.profile-input,
+.profile-select {
+  width: 100%;
+  min-height: var(--touch-min);
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  background-color: var(--surface-2);
+  color: var(--text);
+  font-size: var(--text-sm);
+}
+
+.profile-fieldset {
+  margin: 0;
+  padding: var(--space-3);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+}
+
+.profile-checks {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.profile-check {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--touch-min);
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-sm);
+  font-size: var(--text-sm);
+  color: var(--text);
+  cursor: pointer;
+}
+
+.profile-check input[type='checkbox'] {
+  width: 1.25rem;
+  height: 1.25rem;
+  flex-shrink: 0;
+}
+
+.profile-modal__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--border-subtle);
+}
+
+.profile-modal__footer-left,
+.profile-modal__footer-right {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.profile-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--touch-min);
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  background-color: var(--surface-2);
+  color: var(--text);
+  font-size: var(--text-xs);
+  font-weight: 700;
+}
+
+.profile-btn--primary {
+  border-color: var(--primary);
+  background-color: var(--primary);
+  color: var(--primary-ink);
+}
+
+.profile-btn--primary:hover {
+  background-color: var(--primary-hover);
+  border-color: var(--primary-hover);
+}
+
+.profile-btn--danger {
+  border-color: var(--risk-4);
+  background-color: var(--risk-4-bg);
+  color: var(--risk-4);
+}
+
+@media (max-width: 540px) {
+  .profile-row-2 {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

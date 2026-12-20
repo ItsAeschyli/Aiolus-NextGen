@@ -1,0 +1,42 @@
+{
+  "hazard": "air",
+  "version": "1.1.0",
+  "sources": [
+    {
+      "id": "us-epa-2024-pm25-aqi",
+      "citation": "U.S. Environmental Protection Agency (2024). Reconsideration of the National Ambient Air Quality Standards for Particulate Matter (89 FR 16202), revised PM2.5 AQI breakpoints effective May 6, 2024.",
+      "url": "https://www.epa.gov/pm-pollution/national-ambient-air-quality-standards-naaqs-pm"
+    },
+    {
+      "id": "who-2021-aqg",
+      "citation": "World Health Organization (2021). WHO global air quality guidelines: particulate matter (PM2.5 and PM10), ozone, nitrogen dioxide, sulfur dioxide and carbon monoxide.",
+      "url": "https://www.who.int/publications/i/item/9789240034228"
+    }
+  ],
+  "us_epa_2024_pm25_ug_m3_24h": [
+    { "category": "good", "aqi_min": 0, "aqi_max": 50, "conc_min": 0.0, "conc_max": 9.0, "aeolus_level": 1 },
+    { "category": "moderate", "aqi_min": 51, "aqi_max": 100, "conc_min": 9.1, "conc_max": 35.4, "aeolus_level": 2 },
+    { "category": "unhealthy_for_sensitive_groups", "aqi_min": 101, "aqi_max": 150, "conc_min": 35.5, "conc_max": 55.4, "aeolus_level": 3 },
+    { "category": "unhealthy", "aqi_min": 151, "aqi_max": 200, "conc_min": 55.5, "conc_max": 125.4, "aeolus_level": 4 },
+    { "category": "very_unhealthy", "aqi_min": 201, "aqi_max": 300, "conc_min": 125.5, "conc_max": 225.4, "aeolus_level": 5 },
+    { "category": "hazardous", "aqi_min": 301, "aqi_max": 500, "conc_min": 225.5, "conc_max": 325.4, "aeolus_level": 5 }
+  ],
+  "who_2021_aqg_ug_m3": {
+    "pm25": { "avg_24h": 15, "annual": 5 },
+    "pm10": { "avg_24h": 45, "annual": 15 },
+    "o3": { "avg_8h": 100, "peak_season": 60 },
+    "no2": { "avg_24h": 25, "annual": 10 },
+    "so2": { "avg_24h": 40 }
+  },
+  "indoor_solid_fuel_pm25_delta_ug_m3": {
+    "fuels": ["wood", "coal"],
+    "baseline_delta": 22,
+    "with_hepa_purifier_delta": 8,
+    "note": "Applied additively to PM2.5 before H_effective mapping in on-device personal mode so clean outdoor air still reflects indoor solid-fuel stove exposure."
+  },
+  "horizon_honesty_policy": {
+    "max_forecast_hours": 120,
+    "beyond_max_availability": "unavailable_at_horizon",
+    "note": "Chemical transport air-quality forecasts (e.g. CAMS / Open-Meteo AQ) are limited to ~5 days; +7d horizon must be marked unavailable_at_horizon rather than extrapolated."
+  }
+}

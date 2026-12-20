@@ -1,0 +1,52 @@
+{
+  "hazard": "flood",
+  "version": "1.1.0",
+  "sources": [
+    {
+      "id": "mgm-rainfall-classes",
+      "citation": "Turkish State Meteorological Service (Meteoroloji Genel Müdürlüğü — MGM). Yağış Şiddeti Sınıflandırması (12-hour precipitation warning classes).",
+      "url": "https://www.mgm.gov.tr/site/yardim1.aspx?=YagisSiddeti"
+    },
+    {
+      "id": "wmo-flash-flood-guidance",
+      "citation": "World Meteorological Organization (WMO). Flash Flood Guidance System (FFGS) and Guide to Hydrological Practices (WMO-No. 168).",
+      "url": "https://community.wmo.int/en/activity-areas/hydrology-and-water-resources"
+    },
+    {
+      "id": "glofas-return-periods",
+      "citation": "Copernicus Emergency Management Service — Global Flood Awareness System (GloFAS). River discharge return-period thresholds (2-year, 5-year, 20-year) and discharge-to-median ratios.",
+      "url": "https://global-flood.emergency.copernicus.eu/"
+    }
+  ],
+  "mgm_rainfall_12h_mm": [
+    { "class_tr": "Hafif Yağış", "class_en": "Light Rain", "min": 0.1, "max": 5.0, "aeolus_level": 1 },
+    { "class_tr": "Orta Kuvvette Yağış", "class_en": "Moderate Rain", "min": 5.1, "max": 20.0, "aeolus_level": 2 },
+    { "class_tr": "Kuvvetli Yağış", "class_en": "Heavy Rain", "min": 20.1, "max": 50.0, "aeolus_level": 3 },
+    { "class_tr": "Çok Kuvvetli Yağış", "class_en": "Very Heavy Rain", "min": 50.1, "max": 75.0, "aeolus_level": 4 },
+    { "class_tr": "Şiddetli Yağış", "class_en": "Severe Rain", "min": 75.1, "max": 100.0, "aeolus_level": 5 },
+    { "class_tr": "Aşırı Yağış", "class_en": "Extreme Rain", "min": 100.1, "max": null, "aeolus_level": 5 }
+  ],
+  "short_duration_rainfall_1h_mm": [
+    { "category": "normal", "min": 0, "max": 10, "aeolus_level": 1 },
+    { "category": "ponding_possible", "min": 10, "max": 20, "aeolus_level": 2 },
+    { "category": "urban_flash_flood_watch", "min": 20, "max": 35, "aeolus_level": 3 },
+    { "category": "flash_flood_high", "min": 35, "max": 50, "aeolus_level": 4 },
+    { "category": "flash_flood_extreme", "min": 50, "max": null, "aeolus_level": 5 }
+  ],
+  "multi_day_rainfall_24h_mm": [
+    { "category": "low", "min": 0, "max": 20, "aeolus_level": 1 },
+    { "category": "moderate", "min": 20, "max": 50, "aeolus_level": 2 },
+    { "category": "heavy", "min": 50, "max": 85, "aeolus_level": 3 },
+    { "category": "very_heavy", "min": 85, "max": 130, "aeolus_level": 4 },
+    { "category": "extreme", "min": 130, "max": null, "aeolus_level": 5 }
+  ],
+  "glofas_return_periods_years": [
+    { "category": "below_bankfull", "min_years": null, "max_years": 2, "aeolus_level": 1 },
+    { "category": "yellow_2yr", "min_years": 2, "max_years": 5, "aeolus_level": 3 },
+    { "category": "red_5yr", "min_years": 5, "max_years": 20, "aeolus_level": 4 },
+    { "category": "purple_20yr_plus", "min_years": 20, "max_years": null, "aeolus_level": 5 }
+  ],
+  "caveat_policy": {
+    "flash_flood_favorability": "Flash-flood indices indicate hydrometeorological favorability from rainfall, soil moisture, and river discharge; local drainage and terrain bottlenecks can intensify impacts rapidly. Always defer to official MGM/AFAD/civil-defense alerts."
+  }
+}

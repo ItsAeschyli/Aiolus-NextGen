@@ -1,0 +1,309 @@
+.hazard-card {
+  --card-accent: var(--unavailable);
+  --card-accent-bg: var(--unavailable-bg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-subtle);
+  border-inline-start: 4px solid var(--card-accent);
+  background-color: var(--surface);
+  box-shadow: var(--shadow-sm);
+  transition:
+    border-color var(--duration-fast) var(--ease-standard),
+    box-shadow var(--duration-fast) var(--ease-standard);
+}
+
+.hazard-card--level-1 {
+  --card-accent: var(--risk-1);
+  --card-accent-bg: var(--risk-1-bg);
+}
+
+.hazard-card--level-2 {
+  --card-accent: var(--risk-2);
+  --card-accent-bg: var(--risk-2-bg);
+}
+
+.hazard-card--level-3 {
+  --card-accent: var(--risk-3);
+  --card-accent-bg: var(--risk-3-bg);
+}
+
+.hazard-card--level-4 {
+  --card-accent: var(--risk-4);
+  --card-accent-bg: var(--risk-4-bg);
+}
+
+.hazard-card--level-5 {
+  --card-accent: var(--risk-5);
+  --card-accent-bg: var(--risk-5-bg);
+}
+
+.hazard-card--level-unavailable {
+  --card-accent: var(--unavailable);
+  --card-accent-bg: var(--unavailable-bg);
+  border-style: dashed;
+  border-inline-start-style: solid;
+}
+
+.hazard-card--highlighted {
+  border-color: var(--primary);
+  box-shadow: var(--shadow-md);
+}
+
+.hazard-card__top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+}
+
+.hazard-card__title-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  min-width: 0;
+  flex: 1;
+}
+
+.hazard-card__heading-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+}
+
+.hazard-card__title {
+  font-size: var(--text-base);
+  font-weight: 700;
+  color: var(--text);
+}
+
+.hazard-card__sample-tag {
+  padding: 2px var(--space-2);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background-color: var(--surface-2);
+  color: var(--text-muted);
+  font-size: var(--text-xs);
+  font-weight: 600;
+}
+
+.hazard-card__badge-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+}
+
+.hazard-card__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-subtle);
+  background-color: var(--card-accent-bg);
+  color: var(--card-accent);
+  font-size: var(--text-xs);
+  font-weight: 700;
+}
+
+.hazard-card__badge-score {
+  font-size: var(--text-sm);
+}
+
+.hazard-card__confidence {
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.hazard-card__pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+}
+
+.hazard-card__metric-pill {
+  padding: 2px var(--space-2);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg);
+  color: var(--text-muted);
+  font-size: var(--text-xs);
+  font-weight: 600;
+}
+
+.hazard-card__metric-pill--warn {
+  border-color: var(--risk-3);
+  background-color: var(--risk-3-bg);
+  color: var(--risk-3);
+}
+
+.hazard-card__sparkline {
+  display: flex;
+  align-items: center;
+}
+
+.hazard-card__unavailable-box {
+  padding: var(--space-3);
+  border-radius: var(--radius-md);
+  border: 1px dashed var(--unavailable);
+  background-color: var(--unavailable-bg);
+  color: var(--text);
+}
+
+.hazard-card__unavailable-title {
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--unavailable);
+}
+
+.hazard-card__unavailable-reason {
+  margin-top: var(--space-1);
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+  line-height: var(--leading-normal);
+}
+
+.hazard-card__summary-tip {
+  font-size: var(--text-sm);
+  color: var(--text);
+  line-height: var(--leading-normal);
+}
+
+.hazard-card__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+  padding-top: var(--space-2);
+  border-top: 1px solid var(--border-subtle);
+}
+
+.hazard-card__meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+}
+
+.hazard-card__meta-item {
+  display: flex;
+  gap: var(--space-1);
+  flex-wrap: wrap;
+}
+
+.hazard-card__meta-item dt {
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.hazard-card__toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--touch-min);
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  background-color: var(--surface-2);
+  color: var(--text);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  transition: background-color var(--duration-fast) var(--ease-standard);
+}
+
+.hazard-card__toggle:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.hazard-card__chevron {
+  font-size: 0.65rem;
+}
+
+.hazard-card__breakdown {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-3);
+  border-radius: var(--radius-md);
+  background-color: var(--surface-2);
+  border: 1px solid var(--border-subtle);
+}
+
+.hazard-card__section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.hazard-card__section--advice {
+  padding-top: var(--space-2);
+  border-top: 1px solid var(--border-subtle);
+}
+
+.hazard-card__section-title {
+  font-size: var(--text-xs);
+  font-weight: 700;
+  color: var(--text);
+}
+
+.hazard-card__drivers {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.hazard-card__driver-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--space-3);
+  font-size: var(--text-xs);
+}
+
+.hazard-card__driver-label {
+  color: var(--text);
+  font-weight: 500;
+}
+
+.hazard-card__driver-val {
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.hazard-card__uncertainty,
+.hazard-card__missing-list,
+.hazard-card__no-drivers {
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+}
+
+.hazard-card__bullets {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  padding-inline-start: var(--space-4);
+  list-style: disc;
+  font-size: var(--text-xs);
+  color: var(--text);
+  line-height: var(--leading-normal);
+}
+
+@media (forced-colors: active) {
+  .hazard-card {
+    border: 1px solid ButtonBorder;
+    border-inline-start: 4px solid Highlight;
+  }
+
+  .hazard-card__badge {
+    border: 1px solid ButtonBorder;
+  }
+}

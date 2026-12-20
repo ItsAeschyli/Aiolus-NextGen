@@ -1,0 +1,87 @@
+.skeleton {
+  padding: var(--space-4);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-subtle);
+  background-color: var(--surface);
+}
+
+.skeleton__ring-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.skeleton__card-wrap,
+.skeleton__lines-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.skeleton__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.skeleton__circle,
+.skeleton__bar,
+.skeleton__pill {
+  background-color: var(--surface-2);
+  border: 1px solid var(--border-subtle);
+  animation: aeolus-skeleton-pulse 1.5s var(--ease-standard) infinite;
+}
+
+.skeleton__circle {
+  width: 5.5rem;
+  height: 5.5rem;
+  border-radius: var(--radius-pill);
+}
+
+.skeleton__pill {
+  width: 4.5rem;
+  height: 1.5rem;
+  border-radius: var(--radius-pill);
+}
+
+.skeleton__bar {
+  height: 0.875rem;
+  border-radius: var(--radius-sm);
+}
+
+.skeleton__bar--title {
+  width: 48%;
+  height: 1.125rem;
+}
+
+.skeleton__bar--full {
+  width: 100%;
+}
+
+.skeleton__bar--medium {
+  width: 72%;
+}
+
+.skeleton__bar--short {
+  width: 5rem;
+}
+
+@keyframes aeolus-skeleton-pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.55;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skeleton__circle,
+  .skeleton__bar,
+  .skeleton__pill {
+    animation: none;
+  }
+}

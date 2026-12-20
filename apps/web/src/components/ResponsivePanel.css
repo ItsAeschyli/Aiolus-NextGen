@@ -1,0 +1,115 @@
+.responsive-panel {
+  display: flex;
+  flex-direction: column;
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--border);
+  background-color: var(--surface);
+  box-shadow: var(--shadow-md);
+  overflow: hidden;
+}
+
+.responsive-panel__grabber {
+  display: none;
+}
+
+.responsive-panel__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  border-bottom: 1px solid var(--border-subtle);
+  background-color: var(--surface);
+}
+
+.responsive-panel__titles {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.responsive-panel__title {
+  font-size: var(--text-lg);
+  font-weight: 700;
+  color: var(--text);
+}
+
+.responsive-panel__subtitle {
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+}
+
+.responsive-panel__controls {
+  display: none;
+  align-items: center;
+  gap: var(--space-1);
+  flex-shrink: 0;
+}
+
+.responsive-panel__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: var(--touch-min);
+  min-height: var(--touch-min);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  background-color: var(--surface-2);
+  color: var(--text);
+  font-size: var(--text-base);
+  font-weight: 700;
+}
+
+.responsive-panel__btn:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.responsive-panel__body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  padding: var(--space-4);
+}
+
+/* Mobile bottom-sheet presentation */
+@media (max-width: 959px) {
+  .responsive-panel {
+    position: relative;
+    border-radius: var(--radius-xl) var(--radius-xl) var(--radius-lg) var(--radius-lg);
+    box-shadow: var(--shadow-lg);
+    transition: max-height var(--duration-normal) var(--ease-standard);
+  }
+
+  .responsive-panel__grabber {
+    display: flex;
+    justify-content: center;
+    padding-top: var(--space-2);
+  }
+
+  .responsive-panel__grabber-bar {
+    width: 2.5rem;
+    height: 4px;
+    border-radius: var(--radius-pill);
+    background-color: var(--border);
+  }
+
+  .responsive-panel__controls {
+    display: inline-flex;
+  }
+
+  .responsive-panel--collapsed .responsive-panel__body {
+    display: none;
+  }
+
+  .responsive-panel--expanded {
+    border-color: var(--primary);
+  }
+}
+
+@media (forced-colors: active) {
+  .responsive-panel {
+    border: 2px solid ButtonBorder;
+  }
+}

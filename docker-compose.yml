@@ -1,0 +1,29 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: api
+    env_file:
+      - .env
+    environment:
+      PORT: ${PORT:-3001}
+      DATA_DIR: /app/data/generated
+    ports:
+      - "${PORT:-3001}:3001"
+    volumes:
+      - ./data/generated:/app/data/generated:ro
+    restart: unless-stopped
+
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: web
+    env_file:
+      - .env
+    ports:
+      - "5173:5173"
+    depends_on:
+      - api
+    restart: unless-stopped

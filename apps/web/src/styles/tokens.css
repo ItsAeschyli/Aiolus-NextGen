@@ -1,0 +1,203 @@
+/* ==========================================================================
+   Aeolus Design System Tokens (M1)
+   Two themes only: Light and Dark.
+   All component colors MUST reference custom properties defined here.
+   ========================================================================== */
+
+:root,
+:root[data-theme="light"] {
+  color-scheme: light;
+
+  /* Core surfaces & text (WCAG 2.2 AA verified) */
+  --bg: #F4F7FA;
+  --surface: #FFFFFF;
+  --surface-2: #EBF1F6;
+  --border: #7B8FA6;
+  --border-subtle: #D0DCE8;
+  --text: #102030;
+  --text-muted: #465B70;
+
+  /* Interactive & focus */
+  --primary: #185195;
+  --primary-hover: #113E75;
+  --primary-ink: #FFFFFF;
+  --focus-ring: #185195;
+
+  /* 5-level risk scale + unavailable */
+  --risk-1: #1B6E50;
+  --risk-1-bg: #E6F5EE;
+  --risk-2: #8A5A00;
+  --risk-2-bg: #FEF5DC;
+  --risk-3: #B34300;
+  --risk-3-bg: #FDECE2;
+  --risk-4: #B81D32;
+  --risk-4-bg: #FDE8EB;
+  --risk-5: #7A1B6C;
+  --risk-5-bg: #F7E7F5;
+  --unavailable: #546475;
+  --unavailable-bg: #EDF1F5;
+
+  /* Typography */
+  --font-sans: 'Google Sans Flex Variable', 'Google Sans', 'Inter Variable', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono Variable', 'JetBrains Mono', ui-monospace, 'Cascadia Code', Consolas, monospace;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 2rem;
+
+  --leading-tight: 1.2;
+  --leading-snug: 1.35;
+  --leading-normal: 1.55;
+
+  /* Spacing scale (4px base) */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+
+  /* Radii */
+  --radius-sm: 0.375rem;
+  --radius-md: 0.625rem;
+  --radius-lg: 0.875rem;
+  --radius-xl: 1.25rem;
+  --radius-pill: 9999px;
+
+  /* Touch & layout metrics */
+  --touch-min: 44px;
+  --header-height: 4rem;
+  --panel-width: 26rem;
+  --container-max: 86rem;
+
+  /* Elevation shadows derived strictly from tokens */
+  --shadow-sm: 0 1px 2px color-mix(in oklab, var(--text) 8%, transparent);
+  --shadow-md: 0 4px 14px color-mix(in oklab, var(--text) 10%, transparent);
+  --shadow-lg: 0 12px 32px color-mix(in oklab, var(--text) 14%, transparent);
+
+  /* Z-index layers */
+  --z-sticky: 20;
+  --z-panel: 30;
+  --z-toast: 50;
+
+  /* Motion */
+  --duration-fast: 120ms;
+  --duration-normal: 220ms;
+  --duration-slow: 340ms;
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg: #0B121B;
+  --surface: #121D2B;
+  --surface-2: #1A293C;
+  --border: #667D96;
+  --border-subtle: #27394F;
+  --text: #EAF1F8;
+  --text-muted: #9BB0C7;
+
+  --primary: #62C0F8;
+  --primary-hover: #8BD2FA;
+  --primary-ink: #071726;
+  --focus-ring: #62C0F8;
+
+  --risk-1: #4CC997;
+  --risk-1-bg: #113026;
+  --risk-2: #E6B84C;
+  --risk-2-bg: #332810;
+  --risk-3: #F58F42;
+  --risk-3-bg: #3B2110;
+  --risk-4: #FF6B7B;
+  --risk-4-bg: #3D151D;
+  --risk-5: #DF82D2;
+  --risk-5-bg: #341732;
+  --unavailable: #9AAABB;
+  --unavailable-bg: #1E2A38;
+
+  --shadow-sm: 0 1px 2px color-mix(in oklab, var(--bg) 55%, transparent);
+  --shadow-md: 0 6px 18px color-mix(in oklab, var(--bg) 65%, transparent);
+  --shadow-lg: 0 14px 36px color-mix(in oklab, var(--bg) 75%, transparent);
+}
+
+/* No-JS fallback when OS prefers dark and no explicit data-theme attribute is present */
+@media (prefers-color-scheme: dark) {
+  html:not([data-theme]) {
+    color-scheme: dark;
+
+    --bg: #0B121B;
+    --surface: #121D2B;
+    --surface-2: #1A293C;
+    --border: #667D96;
+    --border-subtle: #27394F;
+    --text: #EAF1F8;
+    --text-muted: #9BB0C7;
+
+    --primary: #62C0F8;
+    --primary-hover: #8BD2FA;
+    --primary-ink: #071726;
+    --focus-ring: #62C0F8;
+
+    --risk-1: #4CC997;
+    --risk-1-bg: #113026;
+    --risk-2: #E6B84C;
+    --risk-2-bg: #332810;
+    --risk-3: #F58F42;
+    --risk-3-bg: #3B2110;
+    --risk-4: #FF6B7B;
+    --risk-4-bg: #3D151D;
+    --risk-5: #DF82D2;
+    --risk-5-bg: #341732;
+    --unavailable: #9AAABB;
+    --unavailable-bg: #1E2A38;
+  }
+}
+
+/* Reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+  body {
+    --duration-fast: 0.01ms;
+    --duration-normal: 0.01ms;
+    --duration-slow: 0.01ms;
+  }
+}
+
+/* Windows High Contrast / Forced Colors Mode support */
+@media (forced-colors: active) {
+  body {
+    --bg: Canvas;
+    --surface: Canvas;
+    --surface-2: Canvas;
+    --border: ButtonBorder;
+    --border-subtle: ButtonBorder;
+    --text: CanvasText;
+    --text-muted: CanvasText;
+    --primary: Highlight;
+    --primary-hover: Highlight;
+    --primary-ink: HighlightText;
+    --focus-ring: Highlight;
+    --risk-1: CanvasText;
+    --risk-1-bg: Canvas;
+    --risk-2: CanvasText;
+    --risk-2-bg: Canvas;
+    --risk-3: CanvasText;
+    --risk-3-bg: Canvas;
+    --risk-4: CanvasText;
+    --risk-4-bg: Canvas;
+    --risk-5: CanvasText;
+    --risk-5-bg: Canvas;
+    --unavailable: GrayText;
+    --unavailable-bg: Canvas;
+    --shadow-sm: none;
+    --shadow-md: none;
+    --shadow-lg: none;
+  }
+}
