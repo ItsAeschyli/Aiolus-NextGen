@@ -1,4 +1,4 @@
-# Reproducible production container for Aeolus M2 Boundaries Pipeline
+# Reproducible production container for Aiolus M2 Boundaries Pipeline
 # Includes Python 3.11, GDAL/OGR, felt/tippecanoe (PMTiles v3 native output), and Node.js 22 (verifier)
 
 FROM python:3.11-slim-bookworm AS builder

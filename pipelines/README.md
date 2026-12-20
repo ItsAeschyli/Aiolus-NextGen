@@ -1,6 +1,6 @@
-# Aeolus Offline Data Pipelines
+# Aiolus Offline Data Pipelines
 
-This directory houses offline geospatial and climatological ETL workflows that build static, versioned artifacts consumed by `@aeolus/api` and `@aeolus/web` from `data/generated/` (git-ignored except `.gitkeep`).
+This directory houses offline geospatial and climatological ETL workflows that build static, versioned artifacts consumed by `@aiolus/api` and `@aiolus/web` from `data/generated/` (git-ignored except `.gitkeep`).
 
 > **Scope note (M1):** Pipelines are documented and scaffolded here for upcoming milestones. Runtime API/Web services never run heavy geospatial jobs on request; they read pre-built artifacts from `DATA_DIR` (`./data/generated`).
 

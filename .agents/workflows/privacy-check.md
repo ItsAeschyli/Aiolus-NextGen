@@ -4,17 +4,17 @@ description: Audit apps/web and apps/api for zero server-side PII, ~1-2 km coord
 
 # /privacy-check — Privacy, Coordinate Quantization & Secret Isolation Audit
 
-Run this workflow before any milestone sign-off or release to prove Aeolus's privacy and secret-handling invariants hold across `apps/web/` and `apps/api/`.
+Run this workflow before any milestone sign-off or release to prove Aiolus's privacy and secret-handling invariants hold across `apps/web/` and `apps/api/`.
 
 ## Audit Checklist
 
 1. **Zero Personal Profile Fields in API Payloads, URLs, or Logs**
    - Inspect `apps/web/src/` for all references to `PersonalProfile` and personal sensitivity fields (`ageGroup`, `respiratorySensitivity`, `cardiovascularSensitivity`, `heatSensitivity`, `outdoorExposure`, `homeFloodVulnerability`, `coolingAccess`, `airFiltrationAccess`).
-   - Verify these fields are ONLY read/written in on-device browser state (`localStorage` / Zustand / client-side `@aeolus/scoring`) and are NEVER passed to `fetch`, `URLSearchParams`, query strings, request headers, or request bodies sent to `/api/*`.
+   - Verify these fields are ONLY read/written in on-device browser state (`localStorage` / Zustand / client-side `@aiolus/scoring`) and are NEVER passed to `fetch`, `URLSearchParams`, query strings, request headers, or request bodies sent to `/api/*`.
    - Inspect `apps/api/src/` to confirm no endpoint accepts, validates, stores, or logs personal profile fields.
 
 2. **Coordinate Quantization (~1–2 km Grid)**
-   - Verify every point-based endpoint in `apps/api/src/` (e.g., `/api/v1/hazard/point`) snaps incoming `lat`/`lon` using `quantizeCoord` from `@aeolus/shared-types` (default `0.015°` ≈ 1.5 km) BEFORE caching, logging, or forwarding to any upstream provider.
+   - Verify every point-based endpoint in `apps/api/src/` (e.g., `/api/v1/hazard/point`) snaps incoming `lat`/`lon` using `quantizeCoord` from `@aiolus/shared-types` (default `0.015°` ≈ 1.5 km) BEFORE caching, logging, or forwarding to any upstream provider.
    - Verify no raw user coordinates are persisted to disk, cache keys, or external requests.
 
 3. **Server Log Redaction**

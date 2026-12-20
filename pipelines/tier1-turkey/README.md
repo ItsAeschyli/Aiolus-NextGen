@@ -1,4 +1,4 @@
-# Aeolus M6 Offline Pipeline — Tier 1 Türkiye Context Layers
+# Aiolus M6 Offline Pipeline — Tier 1 Türkiye Context Layers
 
 Reproducible offline Python 3.11 pipeline that builds timestamped slow-changing geospatial context layers, cooling/shelter POIs, and native MapLibre RGBA raster overlay tiles for **Tier 1 Türkiye** (`bounds: [25.5, 35.8, 44.8, 42.2]`) plus global NASA GIBS MODIS LST metadata.
 
@@ -20,7 +20,7 @@ Zero external Python packages are required for standard runs (pure Python 3.11 s
    - Valid transparent 256×256 RGBA PNG slippy-map raster tiles for zooms `z = 4, 5, 6` covering `[25.5, 35.8, 44.8, 42.2]`, rendered from real Copernicus DEM (0.5° grid) and live CDSE Sentinel-3 SLSTR 2 km clear-sky composites with smooth coastal land masking. Each tile folder stays under 500 KB.
 
 4. **`manifest.json`**
-   - Layer catalog consumed by `@aeolus/api` (`GET /api/v1/tier1/context`, `GET /api/v1/status`) and `@aeolus/web` MapLibre raster overlay controls, including:
+   - Layer catalog consumed by `@aiolus/api` (`GET /api/v1/tier1/context`, `GET /api/v1/status`) and `@aiolus/web` MapLibre raster overlay controls, including:
      - `dem_slope` (`TR`), `osm_context` (`TR`), `worldcover` (`TR`), `sentinel3_lst` (`TR`), and keyless global `nasa_gibs_lst` (`global`, NASA GIBS MODIS Terra Daytime LST WMTS).
 
 ## Quickstart (Local Python 3.11)
@@ -40,10 +40,10 @@ python pipelines/tier1-turkey/build_tier1.py --no-cache
 
 ### Standard Docker Build (Zero External Deps)
 ```bash
-docker build -t aeolus-tier1-turkey pipelines/tier1-turkey
+docker build -t aiolus-tier1-turkey pipelines/tier1-turkey
 docker run --rm \
   -v "$(pwd)/data/generated:/app/data/generated" \
-  aeolus-tier1-turkey
+  aiolus-tier1-turkey
 ```
 
 ### With Copernicus Data Space Ecosystem (Sentinel-3 SLSTR LST)
@@ -52,17 +52,17 @@ docker run --rm \
   -e CDSE_CLIENT_ID="your-cdse-client-id" \
   -e CDSE_CLIENT_SECRET="your-cdse-client-secret" \
   -v "$(pwd)/data/generated:/app/data/generated" \
-  aeolus-tier1-turkey
+  aiolus-tier1-turkey
 ```
 
 ### With Geofabrik `turkey-latest.osm.pbf` Full-Country Batch Extraction
 ```bash
 curl -L -o /tmp/turkey-latest.osm.pbf https://download.geofabrik.de/europe/turkey-latest.osm.pbf
-docker build --build-arg INSTALL_OSMIUM=true -t aeolus-tier1-turkey-full pipelines/tier1-turkey
+docker build --build-arg INSTALL_OSMIUM=true -t aiolus-tier1-turkey-full pipelines/tier1-turkey
 docker run --rm \
   -v /tmp:/data:ro \
   -v "$(pwd)/data/generated:/app/data/generated" \
-  aeolus-tier1-turkey-full \
+  aiolus-tier1-turkey-full \
   --admin-index /app/data/generated/boundaries/admin-index.json \
   --out-dir /app/data/generated/tier1-turkey \
   --osm-pbf /data/turkey-latest.osm.pbf

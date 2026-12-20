@@ -1,9 +1,9 @@
 {
-  "name": "aeolus-boundaries-packer",
+  "name": "aiolus-boundaries-packer",
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Self-contained PMTiles v3 MVT packer and verifier for Aeolus M2 boundaries pipeline",
+  "description": "Self-contained PMTiles v3 MVT packer and verifier for Aiolus M2 boundaries pipeline",
   "dependencies": {
     "@mapbox/vector-tile": "^2.0.3",
     "geojson-vt": "^3.2.1",

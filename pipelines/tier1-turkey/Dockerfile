@@ -1,4 +1,4 @@
-# Reproducible offline container for Aeolus M6 Tier-1 Türkiye Context Pipeline
+# Reproducible offline container for Aiolus M6 Tier-1 Türkiye Context Pipeline
 # Default mode uses Python 3.11 standard library only (zero external runtime dependencies).
 # Optional build arg INSTALL_OSMIUM=true installs `osmium` for full-country Geofabrik
 # `turkey-latest.osm.pbf` batch processing (`--osm-pbf /data/turkey-latest.osm.pbf`).
@@ -25,12 +25,12 @@ VOLUME ["/app/data/generated/boundaries", "/app/data/generated/tier1-turkey"]
 
 # Optional CDSE credentials (leave unset for honest availability='unavailable' on satellite layers):
 #   docker run --rm -e CDSE_CLIENT_ID=... -e CDSE_CLIENT_SECRET=... \
-#     -v "$(pwd)/data/generated:/app/data/generated" aeolus-tier1-turkey
+#     -v "$(pwd)/data/generated:/app/data/generated" aiolus-tier1-turkey
 #
 # Optional full-country Geofabrik PBF run (build with --build-arg INSTALL_OSMIUM=true):
 #   curl -L -o /tmp/turkey-latest.osm.pbf https://download.geofabrik.de/europe/turkey-latest.osm.pbf
 #   docker run --rm -v /tmp:/data -v "$(pwd)/data/generated:/app/data/generated" \
-#     aeolus-tier1-turkey --osm-pbf /data/turkey-latest.osm.pbf
+#     aiolus-tier1-turkey --osm-pbf /data/turkey-latest.osm.pbf
 
 ENTRYPOINT ["python3", "build_tier1.py"]
 CMD ["--admin-index", "/app/data/generated/boundaries/admin-index.json", "--out-dir", "/app/data/generated/tier1-turkey"]

@@ -9,7 +9,7 @@ Run this workflow to validate build health, unit/integration tests, WCAG 2.2 AA 
 ## Steps
 
 1. **Workspace Build & Unit/Integration Tests**
-   - Run `npm run build` at the workspace root and confirm zero TypeScript or bundler errors across `@aeolus/shared-types`, `@aeolus/scoring`, `@aeolus/api`, and `@aeolus/web`.
+   - Run `npm run build` at the workspace root and confirm zero TypeScript or bundler errors across `@aiolus/shared-types`, `@aiolus/scoring`, `@aiolus/api`, and `@aiolus/web`.
    - Run `npm test` (Vitest) across all workspaces and confirm 100% of test suites pass.
 
 2. **WCAG 2.2 AA Contrast & Hard-Coded Color CI Gate**

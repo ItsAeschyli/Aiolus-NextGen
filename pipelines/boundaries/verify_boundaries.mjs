@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Independent PMTiles v3 + Admin Index Verification Script for Aeolus M2.
+ * Independent PMTiles v3 + Admin Index Verification Script for Aiolus M2.
  *
  * Uses the official `pmtiles` v4 reader + `@mapbox/vector-tile` MVT decoder
  * to verify real binary tile decoding, header validity, required units,

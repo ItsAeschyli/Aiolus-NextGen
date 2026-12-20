@@ -1,6 +1,6 @@
 # Administrative Boundaries Policy
 
-Aeolus renders multi-scale administrative boundaries (`World -> Country -> Province -> District`) purely as spatial aggregation units for environmental risk visualization and official meteorological warning matching.
+Aiolus renders multi-scale administrative boundaries (`World -> Country -> Province -> District`) purely as spatial aggregation units for environmental risk visualization and official meteorological warning matching.
 
 ## Primary Authoritative Sources
 1. **Natural Earth (1:50m / 1:110m Admin-0, Admin-1, and Populated Places)**
@@ -20,7 +20,7 @@ Every administrative unit carries a stable, deterministic `unitId` shared identi
 | `ADM1` (`level: 1`) | Tier-2 major regions / states | `{ISO2}:{code_or_slug}` | `US:CA`, `DE:BY` |
 | `ADM2` (`level: 2`) | Tier-1 Türkiye districts (~973) | `TR:{plaka}:{turkish_folded_slug}` | `TR:06:cankaya` (Çankaya), `TR:34:kadikoy` (Kadıköy), `TR:35:konak` (Konak) |
 
-- Slugs and `searchKey` values are folded using `foldTurkish` from `@aeolus/shared-types` (`İ/I/ı -> i`, `Ç -> c`, `Ğ -> g`, `Ö -> o`, `Ş -> s`, `Ü -> u`, `Â/Î/Û -> a/i/u`, lowercase ASCII).
+- Slugs and `searchKey` values are folded using `foldTurkish` from `@aiolus/shared-types` (`İ/I/ı -> i`, `Ç -> c`, `Ğ -> g`, `Ö -> o`, `Ş -> s`, `Ü -> u`, `Â/Î/Û -> a/i/u`, lowercase ASCII).
 - Localized level labels follow administrative conventions:
   - Türkiye: `ADM1` = `İl` / `Province`, `ADM2` = `İlçe` / `District`.
   - United States: `ADM1` = `Eyalet` / `State`.
@@ -49,8 +49,8 @@ Each `AdminUnitRecord` stores a single `[lon, lat]` representative point used fo
 
 ## Specific Cartographic & Regional Conventions
 - **Türkiye (`TR`) ADM1 / Hatay:** Standard ISO 3166-2 / geoBoundaries `TR` ADM1 boundaries are used unmodified; Hatay province is `TR:31` inside Türkiye, matching official MGM warning zones and census districts.
-- **Cyprus:** Rendered as a separate `ADM0` island entity (`CY`, NOT a Türkiye `ADM1` province) consistent with Natural Earth / geoBoundaries open datasets. Where Northern Cyprus appears in source sub-boundary metadata or regional notes, Aeolus displays a neutral de facto administrative note without taking political positions.
-- **Maritime & EEZ Boundaries Excluded:** Aeolus models terrestrial environmental exposure for human populations. Maritime borders, Exclusive Economic Zones (EEZs), and disputed sea zones are intentionally excluded from all vector tile layers and choropleth aggregations.
+- **Cyprus:** Rendered as a separate `ADM0` island entity (`CY`, NOT a Türkiye `ADM1` province) consistent with Natural Earth / geoBoundaries open datasets. Where Northern Cyprus appears in source sub-boundary metadata or regional notes, Aiolus displays a neutral de facto administrative note without taking political positions.
+- **Maritime & EEZ Boundaries Excluded:** Aiolus models terrestrial environmental exposure for human populations. Maritime borders, Exclusive Economic Zones (EEZs), and disputed sea zones are intentionally excluded from all vector tile layers and choropleth aggregations.
 
 ## Geometry Hygiene & Attribution
 - All polygons are validated (`ST_MakeValid` / `shapely.make_valid`) and simplified per zoom tier offline in `pipelines/boundaries/`.

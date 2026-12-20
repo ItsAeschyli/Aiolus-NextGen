@@ -1,6 +1,6 @@
-# Aeolus M3 — Pre-Baked ERA5 Climatology Pipeline (`pipelines/era5/`)
+# Aiolus M3 — Pre-Baked ERA5 Climatology Pipeline (`pipelines/era5/`)
 
-Offline, reproducible Python 3.11 pipeline that builds static monthly temperature percentile reference tables (**1991–2020 WMO standard climate normal period**) from **real meteorological reanalysis data** so the runtime API (`@aeolus/api`) **never** queries historical archives live per request.
+Offline, reproducible Python 3.11 pipeline that builds static monthly temperature percentile reference tables (**1991–2020 WMO standard climate normal period**) from **real meteorological reanalysis data** so the runtime API (`@aiolus/api`) **never** queries historical archives live per request.
 
 ## Data Sources & Licensing
 
@@ -45,11 +45,11 @@ python pipelines/era5/build_era5.py --verify
 ### Docker
 
 ```bash
-docker build -t aeolus-era5-etl pipelines/era5
+docker build -t aiolus-era5-etl pipelines/era5
 docker run --rm \
   -v "$(pwd)/data/generated/boundaries:/app/data/generated/boundaries:ro" \
   -v "$(pwd)/data/generated/era5:/app/data/generated/era5" \
-  aeolus-era5-etl
+  aiolus-era5-etl
 ```
 
 ## Verification Checks (`--verify`)

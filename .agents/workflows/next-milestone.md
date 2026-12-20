@@ -10,7 +10,7 @@ Use this workflow to implement **strictly one milestone at a time** without raci
 
 1. **Locate the Approved Implementation Plan & Milestone Tracker**
    - Read the active implementation plan and identify the **single next incomplete milestone** (e.g., M1, M2, M3, …) and its exact **Acceptance Criteria**.
-   - Read `.agents/rules/aeolus-rules.md` to confirm all privacy, data-honesty, token, and licensing invariants.
+   - Read `.agents/rules/aiolus-rules.md` to confirm all privacy, data-honesty, token, and licensing invariants.
    - If the milestone scope is ambiguous or unapproved, STOP and ask the user before editing any files.
 
 2. **Declare Strict Milestone Scope**

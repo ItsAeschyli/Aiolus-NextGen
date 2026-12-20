@@ -1,4 +1,4 @@
-# Aeolus Administrative Boundaries Pipeline (M2)
+# Aiolus Administrative Boundaries Pipeline (M2)
 
 Reproducible offline ETL pipeline that downloads open administrative boundary datasets and builds compact, spec-compliant **PMTiles v3** vector tile archives, representative points, and the Turkish-aware `admin-index.json` lookup table in [`data/generated/boundaries/`](../../data/generated/boundaries/).
 
@@ -48,10 +48,10 @@ Flags for `build_boundaries.py`:
 ## Running with Docker (Python + GDAL + tippecanoe)
 
 ```bash
-docker build -t aeolus-boundaries-etl pipelines/boundaries
+docker build -t aiolus-boundaries-etl pipelines/boundaries
 docker run --rm \
   -v "$(pwd)/data/generated/boundaries:/app/data/generated/boundaries" \
-  aeolus-boundaries-etl
+  aiolus-boundaries-etl
 ```
 
 When `tippecanoe` is present on `PATH` (as in the Docker image), `build_boundaries.py` invokes `tippecanoe` natively; otherwise it falls back seamlessly to `pack_pmtiles.mjs` (`geojson-vt` + `vt-pbf` + spec-compliant PMTiles v3 writer).

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Aeolus M2 Offline Administrative Boundaries Pipeline
+Aiolus M2 Offline Administrative Boundaries Pipeline
 ====================================================
 
 Downloads authoritative open administrative boundary datasets:
@@ -45,7 +45,7 @@ CACHE_DIR = SCRIPT_DIR / ".cache"
 TMP_DIR = SCRIPT_DIR / "tmp"
 DEFAULT_OUT_DIR = REPO_ROOT / "data" / "generated" / "boundaries"
 
-USER_AGENT = "AeolusBoundariesPipeline/1.0 (+https://github.com/aiolus-anka)"
+USER_AGENT = "AiolusBoundariesPipeline/1.0 (+https://github.com/aiolus-anka)"
 
 NE_ADM0_URL = (
     "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/"
@@ -1015,7 +1015,7 @@ def sha256_file(path: Path) -> str:
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Build Aeolus M2 administrative boundaries.")
+    parser = argparse.ArgumentParser(description="Build Aiolus M2 administrative boundaries.")
     parser.add_argument("--out-dir", type=Path, default=DEFAULT_OUT_DIR)
     parser.add_argument("--refresh-cache", action="store_true")
     parser.add_argument("--prefer-node", action="store_true")
@@ -1125,7 +1125,7 @@ def main() -> int:
         layer="adm0",
         min_zoom=0,
         max_zoom=5,
-        name="Aeolus ADM0 Countries",
+        name="Aiolus ADM0 Countries",
         attribution="Natural Earth (Public Domain)",
         prefer_node=args.prefer_node,
     )
@@ -1135,7 +1135,7 @@ def main() -> int:
         layer="adm1",
         min_zoom=0,
         max_zoom=7,
-        name="Aeolus ADM1 Provinces & States",
+        name="Aiolus ADM1 Provinces & States",
         attribution="geoBoundaries gbOpen (CC BY 4.0); Natural Earth",
         prefer_node=args.prefer_node,
     )
@@ -1145,7 +1145,7 @@ def main() -> int:
         layer="adm2",
         min_zoom=3,
         max_zoom=9,
-        name="Aeolus ADM2 Türkiye Districts",
+        name="Aiolus ADM2 Türkiye Districts",
         attribution="geoBoundaries gbOpen (CC BY 4.0)",
         prefer_node=args.prefer_node,
     )

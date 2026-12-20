@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Aeolus M6 Offline Pipeline — Tier 1 Türkiye Slow Satellite & OSM Context Layers
+Aiolus M6 Offline Pipeline — Tier 1 Türkiye Slow Satellite & OSM Context Layers
 
 Builds reproducible, timestamped static context artifacts for Türkiye into
 `data/generated/tier1-turkey/`:
@@ -37,8 +37,8 @@ Builds reproducible, timestamped static context artifacts for Türkiye into
   4. manifest.json
      - Layer catalog with explicit `generatedAt`, source attribution, availability,
        coverage (`TR` / `global`), and raster tile templates (including keyless
-       global NASA GIBS MODIS Terra Daytime LST WMTS) consumed by `@aeolus/api`
-       and `@aeolus/web`.
+       global NASA GIBS MODIS Terra Daytime LST WMTS) consumed by `@aiolus/api`
+       and `@aiolus/web`.
 
 Usage:
   python pipelines/tier1-turkey/build_tier1.py
@@ -101,7 +101,7 @@ NASA_GIBS_LST_TILE_TEMPLATE = (
     "GoogleMapsCompatible_Level7/{z}/{y}/{x}.png"
 )
 
-USER_AGENT = "Aeolus-Tier1-Turkey-ETL/1.1 (+https://github.com/aeolus)"
+USER_AGENT = "Aiolus-Tier1-Turkey-ETL/1.1 (+https://github.com/aiolus)"
 
 VALID_POI_CATEGORIES: tuple[str, ...] = (
     "hospital",
@@ -2396,7 +2396,7 @@ def verify_artifacts(admin_index_path: Path, out_dir: Path) -> None:
 def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     repo_root = Path(__file__).resolve().parents[2]
     parser = argparse.ArgumentParser(
-        description="Aeolus M6 Offline Pipeline — Tier 1 Türkiye Slow Satellite & OSM Context Layers"
+        description="Aiolus M6 Offline Pipeline — Tier 1 Türkiye Slow Satellite & OSM Context Layers"
     )
     parser.add_argument(
         "--admin-index",

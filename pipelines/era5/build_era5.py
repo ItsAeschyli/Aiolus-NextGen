@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Aeolus M3 Offline ERA5 Climatology Pipeline (1991-2020 Reference Period)
+Aiolus M3 Offline ERA5 Climatology Pipeline (1991-2020 Reference Period)
 
 Builds pre-baked monthly daily-temperature percentile lookup artifacts from
 REAL 1991-2020 daily meteorological reanalysis data so runtime API requests
@@ -64,7 +64,7 @@ SOURCE_META_COMBINED = "ERA5 via Open-Meteo Historical Weather API + NASA POWER 
 LICENSE_META = "CC BY 4.0 (Open-Meteo non-commercial free tier) / Public Domain (NASA POWER)"
 LICENSE_OPEN_METEO_ONLY = "CC BY 4.0 (Open-Meteo non-commercial free tier)"
 
-USER_AGENT = "Aeolus-ERA5-Climatology-ETL/1.0 (+https://github.com/aeolus)"
+USER_AGENT = "Aiolus-ERA5-Climatology-ETL/1.0 (+https://github.com/aiolus)"
 
 TURKEY_RADIUS_KM = 60
 GLOBAL_RADIUS_KM = 180
@@ -749,7 +749,7 @@ def verify_artifacts(out_dir: Path, admin_index_path: Path) -> None:
 def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     repo_root = Path(__file__).resolve().parents[2]
     parser = argparse.ArgumentParser(
-        description="Build and verify Aeolus M3 pre-baked ERA5 1991-2020 climatology artifacts."
+        description="Build and verify Aiolus M3 pre-baked ERA5 1991-2020 climatology artifacts."
     )
     parser.add_argument(
         "--admin-index",

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Self-contained PMTiles v3 + MVT v2 packer for Aeolus M2 Boundaries Pipeline.
+ * Self-contained PMTiles v3 + MVT v2 packer for Aiolus M2 Boundaries Pipeline.
  *
  * Converts a simplified GeoJSON FeatureCollection into a spec-compliant
  * PMTiles v3 archive containing gzipped Mapbox Vector Tiles (MVT v2),
@@ -13,7 +13,7 @@
  *     --layer adm0 \
  *     --minzoom 0 \
  *     --maxzoom 5 \
- *     --name "Aeolus ADM0 Countries" \
+ *     --name "Aiolus ADM0 Countries" \
  *     --attribution "Natural Earth (Public Domain)"
  */
 
@@ -50,7 +50,7 @@ function parseArgs(argv) {
     minZoom: Number.parseInt(args.minzoom, 10),
     maxZoom: Number.parseInt(args.maxzoom, 10),
     name: args.name || args.layer,
-    description: args.description || `Aeolus administrative boundaries (${args.layer})`,
+    description: args.description || `Aiolus administrative boundaries (${args.layer})`,
     attribution: args.attribution || "Natural Earth; geoBoundaries (CC BY 4.0)",
     tolerance: args.tolerance !== undefined ? Number.parseFloat(args.tolerance) : 3,
   };

@@ -28,7 +28,7 @@ Run this workflow whenever adding, modifying, or auditing an external provider a
    - Confirm horizon honesty rules (e.g., Air Quality beyond 5 days returns `unavailable_at_horizon`).
 
 3. **Run Adapter Contract & Schema Tests**
-   - Run `npm test -w @aeolus/api` and verify Zod response validation rejects malformed upstream payloads cleanly without crashing or leaking stack traces.
+   - Run `npm test -w @aiolus/api` and verify Zod response validation rejects malformed upstream payloads cleanly without crashing or leaking stack traces.
    - Confirm coordinates forwarded to providers are snapped via `quantizeCoord` (~1.5 km grid).
 
 4. **Verify Circuit-Breaker & Stale-Fallback Resilience**

@@ -1,17 +1,17 @@
-# Aeolus Architecture Overview
+# Aiolus Architecture Overview
 
-Aeolus is a privacy-first, multi-hazard environmental risk intelligence platform covering **Heat**, **Flood**, **Air Quality**, and **Storm** hazards across global and Tier-1 Türkiye scales.
+Aiolus is a privacy-first, multi-hazard environmental risk intelligence platform covering **Heat**, **Flood**, **Air Quality**, and **Storm** hazards across global and Tier-1 Türkiye scales.
 
 ## Monorepo Layout
 
 ```text
 aiolus-anka/
 ├── apps/
-│   ├── api/                 # @aeolus/api — Express + Zod + Pino + Redis-ready cache proxy
-│   └── web/                 # @aeolus/web — React 19 + Vite 6 + Zustand + PWA + MapLibre SPA
+│   ├── api/                 # @aiolus/api — Express + Zod + Pino + Redis-ready cache proxy
+│   └── web/                 # @aiolus/web — React 19 + Vite 6 + Zustand + PWA + MapLibre SPA
 ├── packages/
-│   ├── shared-types/        # @aeolus/shared-types — Domain contracts, Turkish folding & coord quantization
-│   └── scoring/             # @aeolus/scoring — Zero-dependency deterministic risk math + rule-based advice
+│   ├── shared-types/        # @aiolus/shared-types — Domain contracts, Turkish folding & coord quantization
+│   └── scoring/             # @aiolus/scoring — Zero-dependency deterministic risk math + rule-based advice
 ├── data/
 │   ├── thresholds/          # Cited scientific threshold tables (UTCI, Stull/WBGT, EPA 2024, WHO 2021, MGM, NWS)
 │   └── generated/           # Offline ETL artifacts (boundaries PMTiles, ERA5 climatology, Tier-1 Türkiye context/tiles)
@@ -22,19 +22,19 @@ aiolus-anka/
 ```
 
 ## Privacy & Security Invariants (KVKK / GDPR)
-1. **Zero Server-Side PII (M5 IndexedDB Architecture):** All `PersonalProfile` records, `SavedPlace` bookmarks, `SavedPlaceSnapshot` caches, `LocalAlertRule` thresholds, and `TriggeredLocalAlert` entries are stored strictly on-device in browser IndexedDB (`aeolus_ondevice_v1`). Personal fields are **NEVER** serialized into API request bodies, query strings, headers, URLs, or server logs. Users can export all on-device data as JSON or wipe everything in one action (`deleteAllOnDeviceData()`).
-2. **Client-Side Web Worker Personal Scoring (M5):** All general and personal scoring runs client-side using the zero-runtime-dependency `@aeolus/scoring` engine. When batch-scoring choropleth regions (`> 50` units), `apps/web/src/workers/batchScorer.ts` automatically offloads `evaluateAllHazards()` to a dedicated module Web Worker (`scoring.worker.ts`) so the UI stays smooth without ever sending profiles to a server.
-3. **Coordinate Quantization (~1.5 km Grid):** Every point, batch, Tier-1 context, and POI lookup snaps coordinates via `quantizeCoord(lat, lon, 0.015)` (`@aeolus/shared-types`) on both client and server before caching or calling upstream providers. Exact user coordinates are never logged or forwarded.
-4. **Structured Log Redaction:** `@aeolus/api` configures Pino redaction across authorization headers, cookies, query strings (`q`/`query`), coordinates, IP addresses, API keys, and tokens.
-5. **Server-Only Secrets:** Provider API keys (`OWM_API_KEY`, `OPENAQ_API_KEY`, `NASA_FIRMS_MAP_KEY`, `CDSE_CLIENT_ID`, `CDSE_CLIENT_SECRET`) are read solely by `@aeolus/api` and offline pipelines, and never bundled into `@aeolus/web`.
+1. **Zero Server-Side PII (M5 IndexedDB Architecture):** All `PersonalProfile` records, `SavedPlace` bookmarks, `SavedPlaceSnapshot` caches, `LocalAlertRule` thresholds, and `TriggeredLocalAlert` entries are stored strictly on-device in browser IndexedDB (`aiolus_ondevice_v1`). Personal fields are **NEVER** serialized into API request bodies, query strings, headers, URLs, or server logs. Users can export all on-device data as JSON or wipe everything in one action (`deleteAllOnDeviceData()`).
+2. **Client-Side Web Worker Personal Scoring (M5):** All general and personal scoring runs client-side using the zero-runtime-dependency `@aiolus/scoring` engine. When batch-scoring choropleth regions (`> 50` units), `apps/web/src/workers/batchScorer.ts` automatically offloads `evaluateAllHazards()` to a dedicated module Web Worker (`scoring.worker.ts`) so the UI stays smooth without ever sending profiles to a server.
+3. **Coordinate Quantization (~1.5 km Grid):** Every point, batch, Tier-1 context, and POI lookup snaps coordinates via `quantizeCoord(lat, lon, 0.015)` (`@aiolus/shared-types`) on both client and server before caching or calling upstream providers. Exact user coordinates are never logged or forwarded.
+4. **Structured Log Redaction:** `@aiolus/api` configures Pino redaction across authorization headers, cookies, query strings (`q`/`query`), coordinates, IP addresses, API keys, and tokens.
+5. **Server-Only Secrets:** Provider API keys (`OWM_API_KEY`, `OPENAQ_API_KEY`, `NASA_FIRMS_MAP_KEY`, `CDSE_CLIENT_ID`, `CDSE_CLIENT_SECRET`) are read solely by `@aiolus/api` and offline pipelines, and never bundled into `@aiolus/web`.
 
 ## Regular vs. Expert Mode (`DetailMode`)
-Aeolus separates everyday readability from meteorological diagnostics via a persisted `detailMode: 'regular' | 'expert'` preference (`localStorage: aeolus_detail_mode`, default `'regular'`):
+Aiolus separates everyday readability from meteorological diagnostics via a persisted `detailMode: 'regular' | 'expert'` preference (`localStorage: aiolus_detail_mode`, default `'regular'`):
 - **Regular Mode (`regular`):** Clean daily-driver view powered by Google Sans Flex typography — Overall risk ring, plain-language dominant hazard summary, active official warning banner, 4 concise hazard cards with actionable rule-based guidance, nearby cooling/shelter POIs, and persistent `112` emergency disclaimer.
 - **Expert Mode (`expert`):** Exposes full technical transparency — `"Why this score?"` driver breakdown with converted units (`°C`/`°F`, `km/h`/`mph`, `mm`/`in`, `m`/`ft`), UTCI/WBGT/EPA 2024 AQI/WHO 2021 ratio/CAPE/CIN/0–6 km bulk shear metrics, uncertainty bands, missing input lists, OWM/OpenAQ/MGM cross-check results, ERA5 exact monthly percentiles, quantized coordinate readouts, Tier-1 satellite/DEM raster overlay diagnostics, and links to `/status` circuit-breaker telemetry.
 
-## Scoring Engine Invariants (`@aeolus/scoring`)
-`@aeolus/scoring` has **zero runtime dependencies** and **zero I/O**, executing identically in browser main thread, Web Worker, and Node/Vitest:
+## Scoring Engine Invariants (`@aiolus/scoring`)
+`@aiolus/scoring` has **zero runtime dependencies** and **zero I/O**, executing identically in browser main thread, Web Worker, and Node/Vitest:
 
 1. **Score-to-Level Banding (`scoreToRiskLevel`):** `0–19` → Level 1, `20–39` → Level 2, `40–59` → Level 3, `60–79` → Level 4, `80–100` → Level 5.
 2. **Personal Score Compression (`compressPersonalScore`):** Linear on `[0, 80]`; smooth exponential saturation `80 + 20 * (1 - exp(-(raw - 80) / 25))` above `80`.
@@ -54,7 +54,7 @@ Aeolus separates everyday readability from meteorological diagnostics via a pers
 ## M7 Installable PWA & Offline Saved-Place Strategy
 - Built with `vite-plugin-pwa`, generating a standalone web manifest (`manifest.webmanifest`) and Workbox service worker (`sw.js`) caching **only the application shell, self-hosted fonts, and static assets**.
 - **Basemap vector tiles are intentionally NOT cached offline** to respect tile-provider terms and keep storage lean.
-- Whenever a user views a saved place online, its `PointHazardResponse` is persisted as a `SavedPlaceSnapshot` in IndexedDB. When `navigator.onLine` drops or the API is unreachable, Aeolus displays a prominent Offline Banner and transparently evaluates saved places from their last-known local snapshot with an explicit offline timestamp badge, using on-device `@aeolus/scoring` and local profiles.
+- Whenever a user views a saved place online, its `PointHazardResponse` is persisted as a `SavedPlaceSnapshot` in IndexedDB. When `navigator.onLine` drops or the API is unreachable, Aiolus displays a prominent Offline Banner and transparently evaluates saved places from their last-known local snapshot with an explicit offline timestamp badge, using on-device `@aiolus/scoring` and local profiles.
 
 ## Accessibility & Design System Invariants
 - **WCAG 2.2 AA CI Gate:** Light and Dark themes only, zero hard-coded colors outside `apps/web/src/styles/tokens.css`, enforced in CI via `npm run check:contrast` (48/48 pairs) and `@axe-core/playwright` (0 critical / 0 serious).

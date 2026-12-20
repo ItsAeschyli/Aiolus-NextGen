@@ -1,4 +1,4 @@
-# Reproducible offline container for Aeolus M3 ERA5 Climatology Pipeline
+# Reproducible offline container for Aiolus M3 ERA5 Climatology Pipeline
 # Uses Python 3.11 standard library only (zero external runtime dependencies).
 
 FROM python:3.11-slim-bookworm
