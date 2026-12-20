@@ -1,0 +1,28 @@
+# Local dependencies & build output
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+build/
+*.tsbuildinfo
+.pipelines-cache/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# VCS & editor artifacts
+.git/
+.gitignore
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+
+# Test & coverage outputs
+coverage/
+playwright-report/
+test-results/
+
+# Unified server should keep the committed generated artifacts in data/generated.

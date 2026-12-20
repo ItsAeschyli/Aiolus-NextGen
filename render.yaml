@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: aiolus
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/v1/health
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: SERVE_WEB
+        value: "true"
+      - key: DATA_DIR
+        value: /app/data/generated
+      - key: ENABLE_MGM_PROXY
+        value: "true"

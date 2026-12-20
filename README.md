@@ -134,68 +134,99 @@
 
 ---
 
-## Running Locally & Self-Hosting (Developers & LAN Multi-Device Access)
+## Running Locally & Self-Hosting (One Command, Docker & Free Cloud)
 
 ### Prerequisites
 
-- **Node.js 20+** (tested on Node.js 22 LTS & 26) and **npm 10+**
-- **Python 3.11+** (standard library only — needed only to regenerate offline data pipelines on a fresh clone)
-- **Docker & Docker Compose** *(optional, for containerized deployment)*
+- **Node.js 22+** and **npm 10+**
+- **Docker & Docker Compose** *(optional — for containerized deployment)*
+- **Python 3.11+** *(optional — needed only to regenerate offline data pipelines)*
 
-### 1. Local Setup (Windows PowerShell, macOS, Linux)
+---
+
+### 1. One-Command Local Run (Recommended)
+
+The easiest way to run Aiolus is a single server that hosts both the built web app and the API on one port:
 
 ```bash
 # 1. Clone the repository and enter the workspace
-git clone <your-repo-url> aiolus-anka
-cd aiolus-anka
+git clone https://github.com/ItsAeschyli/Aiolus-NextGen.git
+cd Aiolus-NextGen
 
-# 2. Copy the environment template (optional — Aiolus works keyless out of the box!)
-cp .env.example .env
-
-# 3. Install workspace dependencies and build shared packages + apps
+# 2. Install dependencies
 npm install
-npm run build
+
+# 3. Build everything and start the unified server
+npm start
 ```
 
-> **Windows PowerShell note:** If `npm.ps1` is blocked by execution policy, use `npm.cmd` (or ensure `C:\Program Files\nodejs` is on `PATH`). Copy the env template with `Copy-Item .env.example .env`.
+Open **`http://localhost:3001`** in your browser. No `.env` file or API keys are required — Aiolus runs keyless out of the box, and the generated map/climatology artifacts under `data/generated/` are already committed.
 
-Start the API (`http://localhost:3001`) and Web app (`http://localhost:5173`) in two terminals:
+- **Optional configuration:** copy `.env.example` to `.env` only if you want to change ports, add optional provider API keys, or override data paths.
+- **Re-run without rebuilding:** `npm run serve` (after `npm run build` or `npm start` has already produced the build).
+- **Windows PowerShell note:** If `npm.ps1` is blocked by execution policy, use `npm.cmd` (or ensure `C:\Program Files\nodejs` is on `PATH`). Copy the env template with `Copy-Item .env.example .env`.
+
+#### Live Development Mode (Two Terminals)
+
+For hot-reloading web development, run the API and Vite dev server separately:
 
 ```bash
-# Terminal 1 — API server
+# Terminal 1 — API server (http://localhost:3001)
 npm run dev:api
 
-# Terminal 2 — Web dev server (proxies /api -> http://localhost:3001)
+# Terminal 2 — Vite dev server (proxies /api -> http://localhost:3001)
 npm run dev:web
 ```
 
-Open **`http://localhost:5173`** in your browser. (You can also run the built API via `node apps/api/dist/server.js` and built Web preview via `npm run preview -w @aiolus/web -- --port 4173 --strictPort`.)
+Open **`http://localhost:5173`** for the live-reloading web app.
 
 ---
 
-### 2. Accessing from a Phone or Tablet on the Same Wi-Fi / LAN
+### 2. Docker Compose (One Container, One Port)
 
-To test or use Aiolus on a phone or tablet connected to the same local network:
+The Docker image bundles the API, built PWA frontend, and committed `data/generated/` artifacts into a single runtime container:
 
-1. Find your computer's local LAN IP address (e.g., `192.168.1.42`):
+```bash
+docker compose up --build
+```
+
+Open **`http://localhost:3001`**. `.env` is optional; `docker compose` passes through the optional provider keys (`OWM_API_KEY`, `OPENAQ_API_KEY`, `NASA_FIRMS_MAP_KEY`, `CDSE_CLIENT_ID`, `CDSE_CLIENT_SECRET`) if you set them in your shell or `.env`.
+
+---
+
+### 3. Deploy Free on Render (Cloud)
+
+A [`render.yaml`](render.yaml) Blueprint is included for a **free Render Web Service** (Docker runtime, no credit card required):
+
+1. Push the repository to GitHub (private repos are supported).
+2. In the [Render Dashboard](https://dashboard.render.com/), choose **New → Blueprint**, connect this repository, and apply `render.yaml`.
+   - Or choose **New → Web Service**, pick this repo, select **Docker** runtime, and set:
+     - Build: uses the repository `Dockerfile`
+     - Health check path: `/api/v1/health`
+     - Environment: `NODE_ENV=production`, `SERVE_WEB=true`, `DATA_DIR=/app/data/generated`
+3. Select the **Free** instance plan and deploy. Render provides an HTTPS URL such as `https://aiolus.onrender.com`.
+4. Optional provider API keys can be added later under the service's **Environment** settings.
+
+> **Render Free tier notes:** Free web services provide 512 MB RAM / 0.1 CPU, 750 instance-hours per month, TLS, and a free `*.onrender.com` URL. They spin down after **15 minutes without traffic** and wake on the next request (typically ~1 minute cold start). Because all user profiles, saved places, and offline snapshots live in browser IndexedDB, no persistent server disk or database is needed. For an always-on server, use a paid Render instance (from $7/month) or run the Docker container on any VPS.
+
+---
+
+### 4. Accessing from a Phone or Tablet on the Same Wi-Fi / LAN
+
+Because the unified server serves the frontend and API from the same origin, LAN access needs no CORS changes:
+
+1. Start Aiolus with `npm start` (or `docker compose up --build`) on your computer.
+2. Find your computer's local LAN IP address (e.g., `192.168.1.42`):
    - **Windows PowerShell:** `ipconfig` (look for `IPv4 Address` under your Wi-Fi adapter)
    - **macOS / Linux:** `ipconfig getifaddr en0` or `hostname -I`
-2. Allow your LAN origin in `.env`:
-   ```env
-   CORS_ORIGIN=http://localhost:5173,http://192.168.1.42:5173
-   ```
-3. Start the API (`npm run dev:api`) and start Vite bound to all network interfaces (`--host`):
-   ```bash
-   npm run dev -w @aiolus/web -- --host 0.0.0.0 --port 5173
-   ```
-4. Open **`http://192.168.1.42:5173`** on your phone or tablet. (Allow TCP port `5173` in Windows Defender Firewall / macOS Firewall if prompted; API calls go through Vite's `/api` proxy automatically.)
+3. Open **`http://192.168.1.42:3001`** on your phone or tablet. Allow TCP port `3001` in Windows Defender Firewall / macOS Firewall if prompted.
 
 > **Important HTTPS Note for Mobile Geolocation & PWA Install:**
-> Modern mobile browsers (Chrome on Android, Safari on iOS) only enable **Geolocation (`navigator.geolocation`)** and **PWA Service Worker / Install to Home Screen** on **secure contexts** (`https://...` or `http://localhost`). Over plain `http://192.168.x.x`, the map, search, profiles, and risk scores all work, while Geolocation and PWA install require HTTPS — e.g., via a local HTTPS reverse proxy (Caddy, Nginx + `mkcert`, Tailscale HTTPS, or Cloudflare Tunnel) pointing to Aiolus.
+> Modern mobile browsers (Chrome on Android, Safari on iOS) only enable **Geolocation (`navigator.geolocation`)** and **PWA Service Worker / Install to Home Screen** on **secure contexts** (`https://...` or `http://localhost`). Over plain `http://192.168.x.x`, the map, search, profiles, and risk scores all work, while Geolocation and PWA install require HTTPS — use the Render HTTPS URL, or a local HTTPS reverse proxy (Caddy, Nginx + `mkcert`, Tailscale HTTPS, or Cloudflare Tunnel) pointing to Aiolus.
 
 ---
 
-### 3. Keyless Mode vs. Optional `.env` API Keys
+### 5. Keyless Mode vs. Optional `.env` API Keys
 
 Aiolus works **out of the box with zero API keys** using open, keyless scientific feeds:
 
@@ -209,9 +240,9 @@ Aiolus works **out of the box with zero API keys** using open, keyless scientifi
 
 ---
 
-### 4. Regenerating Offline Data Pipelines (Fresh Clone Order)
+### 6. Regenerating Offline Data Pipelines (Optional)
 
-Generated geospatial/climatological artifacts live under `data/generated/` (gitignored except `.gitkeep`). On a fresh clone, run the three offline pipelines **in this exact order** (each downstream step reads `data/generated/boundaries/admin-index.json`):
+Pre-built geospatial/climatological artifacts under `data/generated/` (approximately 3.7 MB) are **committed to the repository** so local runs and cloud deployments work immediately. If you want to regenerate them (for example after changing thresholds or extending coverage), run the three offline pipelines **in this exact order** (each downstream step reads `data/generated/boundaries/admin-index.json`):
 
 ```bash
 # Step 1 — Administrative boundaries PMTiles v3 + Turkish-aware admin-index.json
@@ -232,7 +263,7 @@ python pipelines/tier1-turkey/build_tier1.py --verify
 
 ---
 
-### 5. Verification Commands & Docker Compose
+### 7. Verification Commands
 
 ```bash
 # Build all workspaces (shared-types -> scoring -> api -> web)
@@ -249,12 +280,6 @@ npm run lint
 
 # Run Playwright E2E + @axe-core/playwright accessibility tests
 npm run test:e2e
-```
-
-To run with **Docker Compose** (after generating `data/generated/` and creating `.env`):
-
-```bash
-docker compose up --build
 ```
 
 ---
